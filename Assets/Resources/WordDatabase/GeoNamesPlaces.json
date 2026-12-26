@@ -1,0 +1,4401 @@
+{
+  "version": 1,
+  "source": "GeoNames countryInfo.txt and cities15000.zip",
+  "sourceUrl": "https://download.geonames.org/export/dump/",
+  "attribution": "Contains modified place names from GeoNames (https://www.geonames.org/).",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "entries": [
+    {
+      "id": "geonames:2293538",
+      "category": "Cities",
+      "name": "Abidjan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:292968",
+      "category": "Cities",
+      "name": "Abu Dhabi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2352778",
+      "category": "Cities",
+      "name": "Abuja",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2306104",
+      "category": "Cities",
+      "name": "Accra",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4030723",
+      "category": "Cities",
+      "name": "Adamstown",
+      "aliases": []
+    },
+    {
+      "id": "geonames:325363",
+      "category": "Cities",
+      "name": "Adana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:344979",
+      "category": "Cities",
+      "name": "Addis Ababa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1279233",
+      "category": "Cities",
+      "name": "Ahmedabad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:99071",
+      "category": "Cities",
+      "name": "Al Mawşil al Jadīdah",
+      "aliases": [
+        "Al Mawsil al Jadidah"
+      ]
+    },
+    {
+      "id": "geonames:170063",
+      "category": "Cities",
+      "name": "Aleppo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:361058",
+      "category": "Cities",
+      "name": "Alexandria",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2507480",
+      "category": "Cities",
+      "name": "Algiers",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1526384",
+      "category": "Cities",
+      "name": "Almaty",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4036284",
+      "category": "Cities",
+      "name": "Alofi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:250441",
+      "category": "Cities",
+      "name": "Amman",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2759794",
+      "category": "Cities",
+      "name": "Amsterdam",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3041563",
+      "category": "Cities",
+      "name": "Andorra la Vella",
+      "aliases": []
+    },
+    {
+      "id": "geonames:323786",
+      "category": "Cities",
+      "name": "Ankara",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2038632",
+      "category": "Cities",
+      "name": "Anshan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1070940",
+      "category": "Cities",
+      "name": "Antananarivo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4035413",
+      "category": "Cities",
+      "name": "Apia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:162183",
+      "category": "Cities",
+      "name": "Ashgabat",
+      "aliases": []
+    },
+    {
+      "id": "geonames:343300",
+      "category": "Cities",
+      "name": "Asmara",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1526273",
+      "category": "Cities",
+      "name": "Astana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3439389",
+      "category": "Cities",
+      "name": "Asunción",
+      "aliases": [
+        "Asuncion"
+      ]
+    },
+    {
+      "id": "geonames:264371",
+      "category": "Cities",
+      "name": "Athens",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4035715",
+      "category": "Cities",
+      "name": "Avarua",
+      "aliases": []
+    },
+    {
+      "id": "geonames:98182",
+      "category": "Cities",
+      "name": "Baghdad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:587084",
+      "category": "Cities",
+      "name": "Baku",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2460596",
+      "category": "Cities",
+      "name": "Bamako",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1820906",
+      "category": "Cities",
+      "name": "Bandar Seri Begawan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1650357",
+      "category": "Cities",
+      "name": "Bandung",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1609350",
+      "category": "Cities",
+      "name": "Bangkok",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2389853",
+      "category": "Cities",
+      "name": "Bangui",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2413876",
+      "category": "Cities",
+      "name": "Banjul",
+      "aliases": []
+    },
+    {
+      "id": "geonames:13308620",
+      "category": "Cities",
+      "name": "Bao'an",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1816971",
+      "category": "Cities",
+      "name": "Baoding",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1816917",
+      "category": "Cities",
+      "name": "Baoshan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2038432",
+      "category": "Cities",
+      "name": "Baotou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3128760",
+      "category": "Cities",
+      "name": "Barcelona",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3579732",
+      "category": "Cities",
+      "name": "Basse-Terre",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3575551",
+      "category": "Cities",
+      "name": "Basseterre",
+      "aliases": []
+    },
+    {
+      "id": "geonames:11838258",
+      "category": "Cities",
+      "name": "Bayan Nur",
+      "aliases": []
+    },
+    {
+      "id": "geonames:11995100",
+      "category": "Cities",
+      "name": "Bazhong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1816670",
+      "category": "Cities",
+      "name": "Beijing",
+      "aliases": []
+    },
+    {
+      "id": "geonames:276781",
+      "category": "Cities",
+      "name": "Beirut",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1649378",
+      "category": "Cities",
+      "name": "Bekasi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:792680",
+      "category": "Cities",
+      "name": "Belgrade",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3582672",
+      "category": "Cities",
+      "name": "Belmopan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3470127",
+      "category": "Cities",
+      "name": "Belo Horizonte",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1277333",
+      "category": "Cities",
+      "name": "Bengaluru",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2347283",
+      "category": "Cities",
+      "name": "Benin City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2950159",
+      "category": "Cities",
+      "name": "Berlin",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2661552",
+      "category": "Cities",
+      "name": "Bern",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1275841",
+      "category": "Cities",
+      "name": "Bhopal",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1528675",
+      "category": "Cities",
+      "name": "Bishkek",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2374775",
+      "category": "Cities",
+      "name": "Bissau",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3688689",
+      "category": "Cities",
+      "name": "Bogotá",
+      "aliases": [
+        "Bogota"
+      ]
+    },
+    {
+      "id": "geonames:4930956",
+      "category": "Cities",
+      "name": "Boston",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3469058",
+      "category": "Cities",
+      "name": "Brasília",
+      "aliases": [
+        "Brasilia"
+      ]
+    },
+    {
+      "id": "geonames:3060972",
+      "category": "Cities",
+      "name": "Bratislava",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2260535",
+      "category": "Cities",
+      "name": "Brazzaville",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3374036",
+      "category": "Cities",
+      "name": "Bridgetown",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2174003",
+      "category": "Cities",
+      "name": "Brisbane",
+      "aliases": []
+    },
+    {
+      "id": "geonames:5110302",
+      "category": "Cities",
+      "name": "Brooklyn",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2800866",
+      "category": "Cities",
+      "name": "Brussels",
+      "aliases": []
+    },
+    {
+      "id": "geonames:683506",
+      "category": "Cities",
+      "name": "Bucharest",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3054643",
+      "category": "Cities",
+      "name": "Budapest",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3435910",
+      "category": "Cities",
+      "name": "Buenos Aires",
+      "aliases": []
+    },
+    {
+      "id": "geonames:750269",
+      "category": "Cities",
+      "name": "Bursa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1838524",
+      "category": "Cities",
+      "name": "Busan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:360630",
+      "category": "Cities",
+      "name": "Cairo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3687925",
+      "category": "Cities",
+      "name": "Cali",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1720151",
+      "category": "Cities",
+      "name": "Caloocan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2422488",
+      "category": "Cities",
+      "name": "Camayenne",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2172517",
+      "category": "Cities",
+      "name": "Canberra",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3369157",
+      "category": "Cities",
+      "name": "Cape Town",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3646738",
+      "category": "Cities",
+      "name": "Caracas",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2553604",
+      "category": "Cities",
+      "name": "Casablanca",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3576812",
+      "category": "Cities",
+      "name": "Castries",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3382160",
+      "category": "Cities",
+      "name": "Cayenne",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2038180",
+      "category": "Cities",
+      "name": "Changchun",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1815577",
+      "category": "Cities",
+      "name": "Changsha",
+      "aliases": []
+    },
+    {
+      "id": "geonames:7283386",
+      "category": "Cities",
+      "name": "Changshu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1815456",
+      "category": "Cities",
+      "name": "Changzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1815395",
+      "category": "Cities",
+      "name": "Chaozhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4795467",
+      "category": "Cities",
+      "name": "Charlotte Amalie",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1205733",
+      "category": "Cities",
+      "name": "Chattogram",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1815286",
+      "category": "Cities",
+      "name": "Chengdu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1793036",
+      "category": "Cities",
+      "name": "Chengtangcun",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1264527",
+      "category": "Cities",
+      "name": "Chennai",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4887398",
+      "category": "Cities",
+      "name": "Chicago",
+      "aliases": []
+    },
+    {
+      "id": "geonames:618426",
+      "category": "Cities",
+      "name": "Chisinau",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1814906",
+      "category": "Cities",
+      "name": "Chongqing",
+      "aliases": []
+    },
+    {
+      "id": "geonames:12226438",
+      "category": "Cities",
+      "name": "Ciudad de la Paz",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3576994",
+      "category": "Cities",
+      "name": "Cockburn Town",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1273865",
+      "category": "Cities",
+      "name": "Coimbatore",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1248991",
+      "category": "Cities",
+      "name": "Colombo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2422465",
+      "category": "Cities",
+      "name": "Conakry",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2618425",
+      "category": "Cities",
+      "name": "Copenhagen",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3464975",
+      "category": "Cities",
+      "name": "Curitiba",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3860259",
+      "category": "Cities",
+      "name": "Córdoba",
+      "aliases": [
+        "Cordoba"
+      ]
+    },
+    {
+      "id": "geonames:1835329",
+      "category": "Cities",
+      "name": "Daegu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2253354",
+      "category": "Cities",
+      "name": "Dakar",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1814087",
+      "category": "Cities",
+      "name": "Dalian",
+      "aliases": []
+    },
+    {
+      "id": "geonames:170654",
+      "category": "Cities",
+      "name": "Damascus",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2037860",
+      "category": "Cities",
+      "name": "Daqing",
+      "aliases": []
+    },
+    {
+      "id": "geonames:160263",
+      "category": "Cities",
+      "name": "Dar es Salaam",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2037799",
+      "category": "Cities",
+      "name": "Datong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1715348",
+      "category": "Cities",
+      "name": "Davao",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1273294",
+      "category": "Cities",
+      "name": "Delhi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1645524",
+      "category": "Cities",
+      "name": "Depok",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1185241",
+      "category": "Cities",
+      "name": "Dhaka",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1645457",
+      "category": "Cities",
+      "name": "Dili",
+      "aliases": []
+    },
+    {
+      "id": "geonames:316541",
+      "category": "Cities",
+      "name": "Diyarbakır",
+      "aliases": [
+        "Diyarbakir"
+      ]
+    },
+    {
+      "id": "geonames:223817",
+      "category": "Cities",
+      "name": "Djibouti",
+      "aliases": []
+    },
+    {
+      "id": "geonames:160196",
+      "category": "Cities",
+      "name": "Dodoma",
+      "aliases": []
+    },
+    {
+      "id": "geonames:290030",
+      "category": "Cities",
+      "name": "Doha",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1812545",
+      "category": "Cities",
+      "name": "Dongguan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3042237",
+      "category": "Cities",
+      "name": "Douglas",
+      "aliases": []
+    },
+    {
+      "id": "geonames:292223",
+      "category": "Cities",
+      "name": "Dubai",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2964574",
+      "category": "Cities",
+      "name": "Dublin",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1007311",
+      "category": "Cities",
+      "name": "Durban",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1221874",
+      "category": "Cities",
+      "name": "Dushanbe",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3529612",
+      "category": "Cities",
+      "name": "Ecatepec de Morelos",
+      "aliases": []
+    },
+    {
+      "id": "geonames:95446",
+      "category": "Cities",
+      "name": "Erbil",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1179400",
+      "category": "Cities",
+      "name": "Faisalabad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2078127",
+      "category": "Cities",
+      "name": "Flying Fish Cove",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3570675",
+      "category": "Cities",
+      "name": "Fort-de-France",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3399415",
+      "category": "Cities",
+      "name": "Fortaleza",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1811103",
+      "category": "Cities",
+      "name": "Foshan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2409306",
+      "category": "Cities",
+      "name": "Freetown",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1863967",
+      "category": "Cities",
+      "name": "Fukuoka",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2110394",
+      "category": "Cities",
+      "name": "Funafuti",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1810845",
+      "category": "Cities",
+      "name": "Fuyang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1810821",
+      "category": "Cities",
+      "name": "Fuzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:933773",
+      "category": "Cities",
+      "name": "Gaborone",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1810638",
+      "category": "Cities",
+      "name": "Ganzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:314830",
+      "category": "Cities",
+      "name": "Gaziantep",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1200109",
+      "category": "Cities",
+      "name": "Gazipur",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3580661",
+      "category": "Cities",
+      "name": "George Town",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3378644",
+      "category": "Cities",
+      "name": "Georgetown",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2411585",
+      "category": "Cities",
+      "name": "Gibraltar",
+      "aliases": []
+    },
+    {
+      "id": "geonames:426272",
+      "category": "Cities",
+      "name": "Gitega",
+      "aliases": []
+    },
+    {
+      "id": "geonames:360995",
+      "category": "Cities",
+      "name": "Giza",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3426466",
+      "category": "Cities",
+      "name": "Grytviken",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1809858",
+      "category": "Cities",
+      "name": "Guangzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3598132",
+      "category": "Cities",
+      "name": "Guatemala City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3657509",
+      "category": "Cities",
+      "name": "Guayaquil",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1809461",
+      "category": "Cities",
+      "name": "Guiyang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1177662",
+      "category": "Cities",
+      "name": "Gujranwala",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3579132",
+      "category": "Cities",
+      "name": "Gustavia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4044012",
+      "category": "Cities",
+      "name": "Hagåtña",
+      "aliases": [
+        "Hagatna"
+      ]
+    },
+    {
+      "id": "geonames:1809078",
+      "category": "Cities",
+      "name": "Haikou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1581298",
+      "category": "Cities",
+      "name": "Haiphong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2911298",
+      "category": "Cities",
+      "name": "Hamburg",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3573197",
+      "category": "Cities",
+      "name": "Hamilton",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1808926",
+      "category": "Cities",
+      "name": "Hangzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1581130",
+      "category": "Cities",
+      "name": "Hanoi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:890299",
+      "category": "Cities",
+      "name": "Harare",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2037013",
+      "category": "Cities",
+      "name": "Harbin",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3553478",
+      "category": "Cities",
+      "name": "Havana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1808722",
+      "category": "Cities",
+      "name": "Hefei",
+      "aliases": []
+    },
+    {
+      "id": "geonames:658225",
+      "category": "Cities",
+      "name": "Helsinki",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1566083",
+      "category": "Cities",
+      "name": "Ho Chi Minh City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2036892",
+      "category": "Cities",
+      "name": "Hohhot",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1819729",
+      "category": "Cities",
+      "name": "Hong Kong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2108502",
+      "category": "Cities",
+      "name": "Honiara",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4699066",
+      "category": "Cities",
+      "name": "Houston",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1797873",
+      "category": "Cities",
+      "name": "Huai'an",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1807681",
+      "category": "Cities",
+      "name": "Huainan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1806776",
+      "category": "Cities",
+      "name": "Huizhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1269843",
+      "category": "Cities",
+      "name": "Hyderabad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2339354",
+      "category": "Cities",
+      "name": "Ibadan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1843564",
+      "category": "Cities",
+      "name": "Incheon",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1269743",
+      "category": "Cities",
+      "name": "Indore",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1176615",
+      "category": "Cities",
+      "name": "Islamabad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:745044",
+      "category": "Cities",
+      "name": "Istanbul",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3526683",
+      "category": "Cities",
+      "name": "Iztapalapa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:311046",
+      "category": "Cities",
+      "name": "İzmir",
+      "aliases": [
+        "Izmir"
+      ]
+    },
+    {
+      "id": "geonames:1269515",
+      "category": "Cities",
+      "name": "Jaipur",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1642911",
+      "category": "Cities",
+      "name": "Jakarta",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3370903",
+      "category": "Cities",
+      "name": "Jamestown",
+      "aliases": []
+    },
+    {
+      "id": "geonames:105343",
+      "category": "Cities",
+      "name": "Jeddah",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1806508",
+      "category": "Cities",
+      "name": "Jiading",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1806299",
+      "category": "Cities",
+      "name": "Jiangmen",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1815251",
+      "category": "Cities",
+      "name": "Jiangyin",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1797121",
+      "category": "Cities",
+      "name": "Jieyang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2036502",
+      "category": "Cities",
+      "name": "Jilin",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1805753",
+      "category": "Cities",
+      "name": "Jinan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:993800",
+      "category": "Cities",
+      "name": "Johannesburg",
+      "aliases": []
+    },
+    {
+      "id": "geonames:373303",
+      "category": "Cities",
+      "name": "Juba",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1138958",
+      "category": "Cities",
+      "name": "Kabul",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2335727",
+      "category": "Cities",
+      "name": "Kaduna",
+      "aliases": []
+    },
+    {
+      "id": "geonames:195272",
+      "category": "Cities",
+      "name": "Kakamega",
+      "aliases": []
+    },
+    {
+      "id": "geonames:12165956",
+      "category": "Cities",
+      "name": "Kallakurichi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:232422",
+      "category": "Cities",
+      "name": "Kampala",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2335204",
+      "category": "Cities",
+      "name": "Kano",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1267995",
+      "category": "Cities",
+      "name": "Kanpur",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1673820",
+      "category": "Cities",
+      "name": "Kaohsiung",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1174872",
+      "category": "Cities",
+      "name": "Karachi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1283240",
+      "category": "Cities",
+      "name": "Kathmandu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:379252",
+      "category": "Cities",
+      "name": "Khartoum",
+      "aliases": []
+    },
+    {
+      "id": "geonames:202061",
+      "category": "Cities",
+      "name": "Kigali",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3489854",
+      "category": "Cities",
+      "name": "Kingston",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3577887",
+      "category": "Cities",
+      "name": "Kingstown",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2314302",
+      "category": "Cities",
+      "name": "Kinshasa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1275004",
+      "category": "Cities",
+      "name": "Kolkata",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1819609",
+      "category": "Cities",
+      "name": "Kowloon",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3513563",
+      "category": "Cities",
+      "name": "Kralendijk",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1735161",
+      "category": "Cities",
+      "name": "Kuala Lumpur",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2298890",
+      "category": "Cities",
+      "name": "Kumasi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1804651",
+      "category": "Cities",
+      "name": "Kunming",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1785623",
+      "category": "Cities",
+      "name": "Kunshan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:285787",
+      "category": "Cities",
+      "name": "Kuwait City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:703448",
+      "category": "Cities",
+      "name": "Kyiv",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3911925",
+      "category": "Cities",
+      "name": "La Paz",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2332459",
+      "category": "Cities",
+      "name": "Lagos",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1172451",
+      "category": "Cities",
+      "name": "Lahore",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1804430",
+      "category": "Cities",
+      "name": "Lanzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:10859300",
+      "category": "Cities",
+      "name": "Lianyungang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2399697",
+      "category": "Cities",
+      "name": "Libreville",
+      "aliases": []
+    },
+    {
+      "id": "geonames:927967",
+      "category": "Cities",
+      "name": "Lilongwe",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3936456",
+      "category": "Cities",
+      "name": "Lima",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1803318",
+      "category": "Cities",
+      "name": "Linyi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2267057",
+      "category": "Cities",
+      "name": "Lisbon",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3196359",
+      "category": "Cities",
+      "name": "Ljubljana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2365267",
+      "category": "Cities",
+      "name": "Lomé",
+      "aliases": [
+        "Lome"
+      ]
+    },
+    {
+      "id": "geonames:2643743",
+      "category": "Cities",
+      "name": "London",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2729907",
+      "category": "Cities",
+      "name": "Longyearbyen",
+      "aliases": []
+    },
+    {
+      "id": "geonames:5368361",
+      "category": "Cities",
+      "name": "Los Angeles",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1802206",
+      "category": "Cities",
+      "name": "Lu’an",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2240449",
+      "category": "Cities",
+      "name": "Luanda",
+      "aliases": []
+    },
+    {
+      "id": "geonames:922704",
+      "category": "Cities",
+      "name": "Lubumbashi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1264733",
+      "category": "Cities",
+      "name": "Lucknow",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1264728",
+      "category": "Cities",
+      "name": "Ludhiana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:909137",
+      "category": "Cities",
+      "name": "Lusaka",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2960316",
+      "category": "Cities",
+      "name": "Luxembourg",
+      "aliases": []
+    },
+    {
+      "id": "geonames:13512505",
+      "category": "Cities",
+      "name": "Lüliang",
+      "aliases": [
+        "Lueliang"
+      ]
+    },
+    {
+      "id": "geonames:1821274",
+      "category": "Cities",
+      "name": "Macau",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3117735",
+      "category": "Cities",
+      "name": "Madrid",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2113779",
+      "category": "Cities",
+      "name": "Majuro",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1282027",
+      "category": "Cities",
+      "name": "Male",
+      "aliases": []
+    },
+    {
+      "id": "geonames:921815",
+      "category": "Cities",
+      "name": "Mamoudzou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3617763",
+      "category": "Cities",
+      "name": "Managua",
+      "aliases": []
+    },
+    {
+      "id": "geonames:290340",
+      "category": "Cities",
+      "name": "Manama",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3663517",
+      "category": "Cities",
+      "name": "Manaus",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1701668",
+      "category": "Cities",
+      "name": "Manila",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1040652",
+      "category": "Cities",
+      "name": "Maputo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3633009",
+      "category": "Cities",
+      "name": "Maracaibo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3041732",
+      "category": "Cities",
+      "name": "Mariehamn",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3578851",
+      "category": "Cities",
+      "name": "Marigot",
+      "aliases": []
+    },
+    {
+      "id": "geonames:932505",
+      "category": "Cities",
+      "name": "Maseru",
+      "aliases": []
+    },
+    {
+      "id": "geonames:124665",
+      "category": "Cities",
+      "name": "Mashhad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4034821",
+      "category": "Cities",
+      "name": "Mata-Utu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:934985",
+      "category": "Cities",
+      "name": "Mbabane",
+      "aliases": []
+    },
+    {
+      "id": "geonames:209228",
+      "category": "Cities",
+      "name": "Mbuji-Mayi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1214520",
+      "category": "Cities",
+      "name": "Medan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3674962",
+      "category": "Cities",
+      "name": "Medellín",
+      "aliases": [
+        "Medellin"
+      ]
+    },
+    {
+      "id": "geonames:2158177",
+      "category": "Cities",
+      "name": "Melbourne",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3530597",
+      "category": "Cities",
+      "name": "Mexico City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1800480",
+      "category": "Cities",
+      "name": "Minhang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:625144",
+      "category": "Cities",
+      "name": "Minsk",
+      "aliases": []
+    },
+    {
+      "id": "geonames:53654",
+      "category": "Cities",
+      "name": "Mogadishu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2993458",
+      "category": "Cities",
+      "name": "Monaco",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2274895",
+      "category": "Cities",
+      "name": "Monrovia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3441575",
+      "category": "Cities",
+      "name": "Montevideo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6077243",
+      "category": "Cities",
+      "name": "Montréal",
+      "aliases": [
+        "Montreal"
+      ]
+    },
+    {
+      "id": "geonames:921772",
+      "category": "Cities",
+      "name": "Moroni",
+      "aliases": []
+    },
+    {
+      "id": "geonames:524901",
+      "category": "Cities",
+      "name": "Moscow",
+      "aliases": []
+    },
+    {
+      "id": "geonames:99072",
+      "category": "Cities",
+      "name": "Mosul",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1169825",
+      "category": "Cities",
+      "name": "Multan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1275339",
+      "category": "Cities",
+      "name": "Mumbai",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2867714",
+      "category": "Cities",
+      "name": "Munich",
+      "aliases": []
+    },
+    {
+      "id": "geonames:287286",
+      "category": "Cities",
+      "name": "Muscat",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2427123",
+      "category": "Cities",
+      "name": "N'Djamena",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1856057",
+      "category": "Cities",
+      "name": "Nagoya",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1262180",
+      "category": "Cities",
+      "name": "Nagpur",
+      "aliases": []
+    },
+    {
+      "id": "geonames:184745",
+      "category": "Cities",
+      "name": "Nairobi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1800163",
+      "category": "Cities",
+      "name": "Nanchang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1800146",
+      "category": "Cities",
+      "name": "Nanchong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1912214",
+      "category": "Cities",
+      "name": "Nanhai",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1799962",
+      "category": "Cities",
+      "name": "Nanjing",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1799869",
+      "category": "Cities",
+      "name": "Nanning",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1799722",
+      "category": "Cities",
+      "name": "Nantong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1799629",
+      "category": "Cities",
+      "name": "Nanyang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3571824",
+      "category": "Cities",
+      "name": "Nassau",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6619347",
+      "category": "Cities",
+      "name": "Navi Mumbai",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6611854",
+      "category": "Cities",
+      "name": "Nay Pyi Taw",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1261481",
+      "category": "Cities",
+      "name": "New Delhi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:12908892",
+      "category": "Cities",
+      "name": "New Taipei City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:12747063",
+      "category": "Cities",
+      "name": "New Territories",
+      "aliases": []
+    },
+    {
+      "id": "geonames:5128581",
+      "category": "Cities",
+      "name": "New York City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:8063361",
+      "category": "Cities",
+      "name": "Ngerulmud",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2440485",
+      "category": "Cities",
+      "name": "Niamey",
+      "aliases": []
+    },
+    {
+      "id": "geonames:146268",
+      "category": "Cities",
+      "name": "Nicosia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1799397",
+      "category": "Cities",
+      "name": "Ningbo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2377450",
+      "category": "Cities",
+      "name": "Nouakchott",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2139521",
+      "category": "Cities",
+      "name": "Nouméa",
+      "aliases": [
+        "Noumea"
+      ]
+    },
+    {
+      "id": "geonames:1496747",
+      "category": "Cities",
+      "name": "Novosibirsk",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4032402",
+      "category": "Cities",
+      "name": "Nuku‘alofa",
+      "aliases": [
+        "Nuku'alofa"
+      ]
+    },
+    {
+      "id": "geonames:3421319",
+      "category": "Cities",
+      "name": "Nuuk",
+      "aliases": []
+    },
+    {
+      "id": "geonames:365137",
+      "category": "Cities",
+      "name": "Omdurman",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3577154",
+      "category": "Cities",
+      "name": "Oranjestad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:8347664",
+      "category": "Cities",
+      "name": "Ordos",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1853909",
+      "category": "Cities",
+      "name": "Osaka",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3143244",
+      "category": "Cities",
+      "name": "Oslo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6094817",
+      "category": "Cities",
+      "name": "Ottawa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2357048",
+      "category": "Cities",
+      "name": "Ouagadougou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:5881576",
+      "category": "Cities",
+      "name": "Pago Pago",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1633070",
+      "category": "Cities",
+      "name": "Palembang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2081986",
+      "category": "Cities",
+      "name": "Palikir",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3703443",
+      "category": "Cities",
+      "name": "Panama City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4033936",
+      "category": "Cities",
+      "name": "Papeete",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3383330",
+      "category": "Cities",
+      "name": "Paramaribo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2988507",
+      "category": "Cities",
+      "name": "Paris",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1260086",
+      "category": "Cities",
+      "name": "Patna",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2063523",
+      "category": "Cities",
+      "name": "Perth",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1168197",
+      "category": "Cities",
+      "name": "Peshawar",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3513392",
+      "category": "Cities",
+      "name": "Philipsburg",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1821306",
+      "category": "Cities",
+      "name": "Phnom Penh",
+      "aliases": []
+    },
+    {
+      "id": "geonames:5308655",
+      "category": "Cities",
+      "name": "Phoenix",
+      "aliases": []
+    },
+    {
+      "id": "geonames:7626690",
+      "category": "Cities",
+      "name": "Pimpri-Chinchwad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3578069",
+      "category": "Cities",
+      "name": "Plymouth",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3193044",
+      "category": "Cities",
+      "name": "Podgorica",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2324774",
+      "category": "Cities",
+      "name": "Port Harcourt",
+      "aliases": []
+    },
+    {
+      "id": "geonames:934154",
+      "category": "Cities",
+      "name": "Port Louis",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2088122",
+      "category": "Cities",
+      "name": "Port Moresby",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3573890",
+      "category": "Cities",
+      "name": "Port of Spain",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3718426",
+      "category": "Cities",
+      "name": "Port-au-Prince",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1546102",
+      "category": "Cities",
+      "name": "Port-aux-Français",
+      "aliases": [
+        "Port-aux-Francais"
+      ]
+    },
+    {
+      "id": "geonames:2135171",
+      "category": "Cities",
+      "name": "Port-Vila",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2392087",
+      "category": "Cities",
+      "name": "Porto-Novo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3067696",
+      "category": "Cities",
+      "name": "Prague",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3374333",
+      "category": "Cities",
+      "name": "Praia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:964137",
+      "category": "Cities",
+      "name": "Pretoria",
+      "aliases": []
+    },
+    {
+      "id": "geonames:786714",
+      "category": "Cities",
+      "name": "Pristina",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1798524",
+      "category": "Cities",
+      "name": "Pudong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3521081",
+      "category": "Cities",
+      "name": "Puebla",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1259229",
+      "category": "Cities",
+      "name": "Pune",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1802940",
+      "category": "Cities",
+      "name": "Puning",
+      "aliases": []
+    },
+    {
+      "id": "geonames:11072148",
+      "category": "Cities",
+      "name": "Puxi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1798425",
+      "category": "Cities",
+      "name": "Puyang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1871859",
+      "category": "Cities",
+      "name": "Pyongyang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1797929",
+      "category": "Cities",
+      "name": "Qingdao",
+      "aliases": []
+    },
+    {
+      "id": "geonames:12359313",
+      "category": "Cities",
+      "name": "Qingyang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1797945",
+      "category": "Cities",
+      "name": "Qingyuan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:5133273",
+      "category": "Cities",
+      "name": "Queens",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1692192",
+      "category": "Cities",
+      "name": "Quezon City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3652462",
+      "category": "Cities",
+      "name": "Quito",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2538475",
+      "category": "Cities",
+      "name": "Rabat",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1258393",
+      "category": "Cities",
+      "name": "Rasapūdipalem",
+      "aliases": [
+        "Rasapudipalem"
+      ]
+    },
+    {
+      "id": "geonames:1166993",
+      "category": "Cities",
+      "name": "Rawalpindi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3390760",
+      "category": "Cities",
+      "name": "Recife",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3413829",
+      "category": "Cities",
+      "name": "Reykjavík",
+      "aliases": [
+        "Reykjavik"
+      ]
+    },
+    {
+      "id": "geonames:456172",
+      "category": "Cities",
+      "name": "Riga",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3451190",
+      "category": "Cities",
+      "name": "Rio de Janeiro",
+      "aliases": []
+    },
+    {
+      "id": "geonames:108410",
+      "category": "Cities",
+      "name": "Riyadh",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3577430",
+      "category": "Cities",
+      "name": "Road Town",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3169070",
+      "category": "Cities",
+      "name": "Rome",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3575635",
+      "category": "Cities",
+      "name": "Roseau",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3579925",
+      "category": "Cities",
+      "name": "Saint George's",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3042091",
+      "category": "Cities",
+      "name": "Saint Helier",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3576022",
+      "category": "Cities",
+      "name": "Saint John’s",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3042287",
+      "category": "Cities",
+      "name": "Saint Peter Port",
+      "aliases": []
+    },
+    {
+      "id": "geonames:498817",
+      "category": "Cities",
+      "name": "Saint Petersburg",
+      "aliases": []
+    },
+    {
+      "id": "geonames:935264",
+      "category": "Cities",
+      "name": "Saint-Denis",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3424934",
+      "category": "Cities",
+      "name": "Saint-Pierre",
+      "aliases": []
+    },
+    {
+      "id": "geonames:7828758",
+      "category": "Cities",
+      "name": "Saipan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3450554",
+      "category": "Cities",
+      "name": "Salvador",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3621849",
+      "category": "Cities",
+      "name": "San José",
+      "aliases": [
+        "San Jose"
+      ]
+    },
+    {
+      "id": "geonames:4568127",
+      "category": "Cities",
+      "name": "San Juan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3168070",
+      "category": "Cities",
+      "name": "San Marino",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3583361",
+      "category": "Cities",
+      "name": "San Salvador",
+      "aliases": []
+    },
+    {
+      "id": "geonames:71137",
+      "category": "Cities",
+      "name": "Sanaa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3904906",
+      "category": "Cities",
+      "name": "Santa Cruz de la Sierra",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3871336",
+      "category": "Cities",
+      "name": "Santiago",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3492908",
+      "category": "Cities",
+      "name": "Santo Domingo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2128295",
+      "category": "Cities",
+      "name": "Sapporo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3191281",
+      "category": "Cities",
+      "name": "Sarajevo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1627896",
+      "category": "Cities",
+      "name": "Semarang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1835848",
+      "category": "Cities",
+      "name": "Seoul",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1796236",
+      "category": "Cities",
+      "name": "Shanghai",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1796134",
+      "category": "Cities",
+      "name": "Shangqiu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1795940",
+      "category": "Cities",
+      "name": "Shantou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1795855",
+      "category": "Cities",
+      "name": "Shaoxing",
+      "aliases": []
+    },
+    {
+      "id": "geonames:292672",
+      "category": "Cities",
+      "name": "Sharjah",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2034937",
+      "category": "Cities",
+      "name": "Shenyang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1795565",
+      "category": "Cities",
+      "name": "Shenzhen",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1795270",
+      "category": "Cities",
+      "name": "Shijiazhuang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1794903",
+      "category": "Cities",
+      "name": "Shiyan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1880252",
+      "category": "Cities",
+      "name": "Singapore",
+      "aliases": []
+    },
+    {
+      "id": "geonames:785842",
+      "category": "Cities",
+      "name": "Skopje",
+      "aliases": []
+    },
+    {
+      "id": "geonames:727011",
+      "category": "Cities",
+      "name": "Sofia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1794035",
+      "category": "Cities",
+      "name": "Songjiang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:953781",
+      "category": "Cities",
+      "name": "Soweto",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3426691",
+      "category": "Cities",
+      "name": "Stanley",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2673730",
+      "category": "Cities",
+      "name": "Stockholm",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3903987",
+      "category": "Cities",
+      "name": "Sucre",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1625822",
+      "category": "Cities",
+      "name": "Surabaya",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1255364",
+      "category": "Cities",
+      "name": "Surat",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2198148",
+      "category": "Cities",
+      "name": "Suva",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1886760",
+      "category": "Cities",
+      "name": "Suzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2147714",
+      "category": "Cities",
+      "name": "Sydney",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3448439",
+      "category": "Cities",
+      "name": "São Paulo",
+      "aliases": [
+        "Sao Paulo"
+      ]
+    },
+    {
+      "id": "geonames:2410763",
+      "category": "Cities",
+      "name": "São Tomé",
+      "aliases": [
+        "Sao Tome"
+      ]
+    },
+    {
+      "id": "geonames:1793724",
+      "category": "Cities",
+      "name": "Tai’an",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1668399",
+      "category": "Cities",
+      "name": "Taichung",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1668355",
+      "category": "Cities",
+      "name": "Tainan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1668341",
+      "category": "Cities",
+      "name": "Taipei",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1793511",
+      "category": "Cities",
+      "name": "Taiyuan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1793505",
+      "category": "Cities",
+      "name": "Taizhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:588409",
+      "category": "Cities",
+      "name": "Tallinn",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1625084",
+      "category": "Cities",
+      "name": "Tangerang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1793346",
+      "category": "Cities",
+      "name": "Tangshan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2110257",
+      "category": "Cities",
+      "name": "Tarawa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1512569",
+      "category": "Cities",
+      "name": "Tashkent",
+      "aliases": []
+    },
+    {
+      "id": "geonames:611717",
+      "category": "Cities",
+      "name": "Tbilisi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3600949",
+      "category": "Cities",
+      "name": "Tegucigalpa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:112931",
+      "category": "Cities",
+      "name": "Tehran",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3573374",
+      "category": "Cities",
+      "name": "The Valley",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1252416",
+      "category": "Cities",
+      "name": "Thimphu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1254661",
+      "category": "Cities",
+      "name": "Thāne",
+      "aliases": [
+        "Thane"
+      ]
+    },
+    {
+      "id": "geonames:1792947",
+      "category": "Cities",
+      "name": "Tianjin",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3981609",
+      "category": "Cities",
+      "name": "Tijuana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3183875",
+      "category": "Cities",
+      "name": "Tirana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1850147",
+      "category": "Cities",
+      "name": "Tokyo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6167865",
+      "category": "Cities",
+      "name": "Toronto",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2210247",
+      "category": "Cities",
+      "name": "Tripoli",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2464470",
+      "category": "Cities",
+      "name": "Tunis",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2611396",
+      "category": "Cities",
+      "name": "Tórshavn",
+      "aliases": [
+        "Torshavn"
+      ]
+    },
+    {
+      "id": "geonames:2028462",
+      "category": "Cities",
+      "name": "Ulan Bator",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1253573",
+      "category": "Cities",
+      "name": "Vadodara",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3042030",
+      "category": "Cities",
+      "name": "Vaduz",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3625549",
+      "category": "Cities",
+      "name": "Valencia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2562305",
+      "category": "Cities",
+      "name": "Valletta",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6691831",
+      "category": "Cities",
+      "name": "Vatican City",
+      "aliases": []
+    },
+    {
+      "id": "geonames:241131",
+      "category": "Cities",
+      "name": "Victoria",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2761369",
+      "category": "Cities",
+      "name": "Vienna",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1651944",
+      "category": "Cities",
+      "name": "Vientiane",
+      "aliases": []
+    },
+    {
+      "id": "geonames:593116",
+      "category": "Cities",
+      "name": "Vilnius",
+      "aliases": []
+    },
+    {
+      "id": "geonames:756135",
+      "category": "Cities",
+      "name": "Warsaw",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4140963",
+      "category": "Cities",
+      "name": "Washington",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1791681",
+      "category": "Cities",
+      "name": "Weifang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2179537",
+      "category": "Cities",
+      "name": "Wellington",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1791388",
+      "category": "Cities",
+      "name": "Wenzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:7304591",
+      "category": "Cities",
+      "name": "West Island",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3513090",
+      "category": "Cities",
+      "name": "Willemstad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3352136",
+      "category": "Cities",
+      "name": "Windhoek",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1791247",
+      "category": "Cities",
+      "name": "Wuhan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1790923",
+      "category": "Cities",
+      "name": "Wuxi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1790842",
+      "category": "Cities",
+      "name": "Wuzhong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1790630",
+      "category": "Cities",
+      "name": "Xi’an",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1790645",
+      "category": "Cities",
+      "name": "Xiamen",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1788852",
+      "category": "Cities",
+      "name": "Xining",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2279755",
+      "category": "Cities",
+      "name": "Yamoussoukro",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1787746",
+      "category": "Cities",
+      "name": "Yancheng",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1298824",
+      "category": "Cities",
+      "name": "Yangon",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1787227",
+      "category": "Cities",
+      "name": "Yangzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1787093",
+      "category": "Cities",
+      "name": "Yantai",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2220957",
+      "category": "Cities",
+      "name": "Yaoundé",
+      "aliases": [
+        "Yaounde"
+      ]
+    },
+    {
+      "id": "geonames:7626461",
+      "category": "Cities",
+      "name": "Yaren",
+      "aliases": []
+    },
+    {
+      "id": "geonames:616052",
+      "category": "Cities",
+      "name": "Yerevan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1786657",
+      "category": "Cities",
+      "name": "Yinchuan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1848354",
+      "category": "Cities",
+      "name": "Yokohama",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1785725",
+      "category": "Cities",
+      "name": "Yunfu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3186886",
+      "category": "Cities",
+      "name": "Zagreb",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1785453",
+      "category": "Cities",
+      "name": "Zaozhuang",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1784658",
+      "category": "Cities",
+      "name": "Zhengzhou",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6986104",
+      "category": "Cities",
+      "name": "Zhongshan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1790437",
+      "category": "Cities",
+      "name": "Zhuhai",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1785286",
+      "category": "Cities",
+      "name": "Zibo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1783621",
+      "category": "Cities",
+      "name": "Zunyi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1529102",
+      "category": "Cities",
+      "name": "Ürümqi",
+      "aliases": [
+        "UEruemqi"
+      ]
+    },
+    {
+      "id": "geonames:1149361",
+      "category": "Countries",
+      "name": "Afghanistan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:661882",
+      "category": "Countries",
+      "name": "Aland Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:783754",
+      "category": "Countries",
+      "name": "Albania",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2589581",
+      "category": "Countries",
+      "name": "Algeria",
+      "aliases": []
+    },
+    {
+      "id": "geonames:5880801",
+      "category": "Countries",
+      "name": "American Samoa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3041565",
+      "category": "Countries",
+      "name": "Andorra",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3351879",
+      "category": "Countries",
+      "name": "Angola",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3573511",
+      "category": "Countries",
+      "name": "Anguilla",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6697173",
+      "category": "Countries",
+      "name": "Antarctica",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3576396",
+      "category": "Countries",
+      "name": "Antigua and Barbuda",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3865483",
+      "category": "Countries",
+      "name": "Argentina",
+      "aliases": []
+    },
+    {
+      "id": "geonames:174982",
+      "category": "Countries",
+      "name": "Armenia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3577279",
+      "category": "Countries",
+      "name": "Aruba",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2077456",
+      "category": "Countries",
+      "name": "Australia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2782113",
+      "category": "Countries",
+      "name": "Austria",
+      "aliases": []
+    },
+    {
+      "id": "geonames:587116",
+      "category": "Countries",
+      "name": "Azerbaijan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3572887",
+      "category": "Countries",
+      "name": "Bahamas",
+      "aliases": []
+    },
+    {
+      "id": "geonames:290291",
+      "category": "Countries",
+      "name": "Bahrain",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1210997",
+      "category": "Countries",
+      "name": "Bangladesh",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3374084",
+      "category": "Countries",
+      "name": "Barbados",
+      "aliases": []
+    },
+    {
+      "id": "geonames:630336",
+      "category": "Countries",
+      "name": "Belarus",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2802361",
+      "category": "Countries",
+      "name": "Belgium",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3582678",
+      "category": "Countries",
+      "name": "Belize",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2395170",
+      "category": "Countries",
+      "name": "Benin",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3573345",
+      "category": "Countries",
+      "name": "Bermuda",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1252634",
+      "category": "Countries",
+      "name": "Bhutan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3923057",
+      "category": "Countries",
+      "name": "Bolivia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:7626844",
+      "category": "Countries",
+      "name": "Bonaire, Saint Eustatius and Saba ",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3277605",
+      "category": "Countries",
+      "name": "Bosnia and Herzegovina",
+      "aliases": []
+    },
+    {
+      "id": "geonames:933860",
+      "category": "Countries",
+      "name": "Botswana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3371123",
+      "category": "Countries",
+      "name": "Bouvet Island",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3469034",
+      "category": "Countries",
+      "name": "Brazil",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1282588",
+      "category": "Countries",
+      "name": "British Indian Ocean Territory",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3577718",
+      "category": "Countries",
+      "name": "British Virgin Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1820814",
+      "category": "Countries",
+      "name": "Brunei",
+      "aliases": []
+    },
+    {
+      "id": "geonames:732800",
+      "category": "Countries",
+      "name": "Bulgaria",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2361809",
+      "category": "Countries",
+      "name": "Burkina Faso",
+      "aliases": []
+    },
+    {
+      "id": "geonames:433561",
+      "category": "Countries",
+      "name": "Burundi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3374766",
+      "category": "Countries",
+      "name": "Cabo Verde",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1831722",
+      "category": "Countries",
+      "name": "Cambodia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2233387",
+      "category": "Countries",
+      "name": "Cameroon",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6251999",
+      "category": "Countries",
+      "name": "Canada",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3580718",
+      "category": "Countries",
+      "name": "Cayman Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:239880",
+      "category": "Countries",
+      "name": "Central African Republic",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2434508",
+      "category": "Countries",
+      "name": "Chad",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3895114",
+      "category": "Countries",
+      "name": "Chile",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1814991",
+      "category": "Countries",
+      "name": "China",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2078138",
+      "category": "Countries",
+      "name": "Christmas Island",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1547376",
+      "category": "Countries",
+      "name": "Cocos Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3686110",
+      "category": "Countries",
+      "name": "Colombia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:921929",
+      "category": "Countries",
+      "name": "Comoros",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1899402",
+      "category": "Countries",
+      "name": "Cook Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3624060",
+      "category": "Countries",
+      "name": "Costa Rica",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3202326",
+      "category": "Countries",
+      "name": "Croatia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3562981",
+      "category": "Countries",
+      "name": "Cuba",
+      "aliases": []
+    },
+    {
+      "id": "geonames:7626836",
+      "category": "Countries",
+      "name": "Curacao",
+      "aliases": []
+    },
+    {
+      "id": "geonames:146669",
+      "category": "Countries",
+      "name": "Cyprus",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3077311",
+      "category": "Countries",
+      "name": "Czechia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:203312",
+      "category": "Countries",
+      "name": "Democratic Republic of the Congo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2623032",
+      "category": "Countries",
+      "name": "Denmark",
+      "aliases": []
+    },
+    {
+      "id": "geonames:223816",
+      "category": "Countries",
+      "name": "Djibouti",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3575830",
+      "category": "Countries",
+      "name": "Dominica",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3508796",
+      "category": "Countries",
+      "name": "Dominican Republic",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3658394",
+      "category": "Countries",
+      "name": "Ecuador",
+      "aliases": []
+    },
+    {
+      "id": "geonames:357994",
+      "category": "Countries",
+      "name": "Egypt",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3585968",
+      "category": "Countries",
+      "name": "El Salvador",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2309096",
+      "category": "Countries",
+      "name": "Equatorial Guinea",
+      "aliases": []
+    },
+    {
+      "id": "geonames:338010",
+      "category": "Countries",
+      "name": "Eritrea",
+      "aliases": []
+    },
+    {
+      "id": "geonames:453733",
+      "category": "Countries",
+      "name": "Estonia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:934841",
+      "category": "Countries",
+      "name": "Eswatini",
+      "aliases": []
+    },
+    {
+      "id": "geonames:337996",
+      "category": "Countries",
+      "name": "Ethiopia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3474414",
+      "category": "Countries",
+      "name": "Falkland Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2622320",
+      "category": "Countries",
+      "name": "Faroe Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2205218",
+      "category": "Countries",
+      "name": "Fiji",
+      "aliases": []
+    },
+    {
+      "id": "geonames:660013",
+      "category": "Countries",
+      "name": "Finland",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3017382",
+      "category": "Countries",
+      "name": "France",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3381670",
+      "category": "Countries",
+      "name": "French Guiana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4030656",
+      "category": "Countries",
+      "name": "French Polynesia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1546748",
+      "category": "Countries",
+      "name": "French Southern Territories",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2400553",
+      "category": "Countries",
+      "name": "Gabon",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2413451",
+      "category": "Countries",
+      "name": "Gambia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:614540",
+      "category": "Countries",
+      "name": "Georgia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2921044",
+      "category": "Countries",
+      "name": "Germany",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2300660",
+      "category": "Countries",
+      "name": "Ghana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2411586",
+      "category": "Countries",
+      "name": "Gibraltar",
+      "aliases": []
+    },
+    {
+      "id": "geonames:390903",
+      "category": "Countries",
+      "name": "Greece",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3425505",
+      "category": "Countries",
+      "name": "Greenland",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3580239",
+      "category": "Countries",
+      "name": "Grenada",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3579143",
+      "category": "Countries",
+      "name": "Guadeloupe",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4043988",
+      "category": "Countries",
+      "name": "Guam",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3595528",
+      "category": "Countries",
+      "name": "Guatemala",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3042362",
+      "category": "Countries",
+      "name": "Guernsey",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2420477",
+      "category": "Countries",
+      "name": "Guinea",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2372248",
+      "category": "Countries",
+      "name": "Guinea-Bissau",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3378535",
+      "category": "Countries",
+      "name": "Guyana",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3723988",
+      "category": "Countries",
+      "name": "Haiti",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1547314",
+      "category": "Countries",
+      "name": "Heard Island and McDonald Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3608932",
+      "category": "Countries",
+      "name": "Honduras",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1819730",
+      "category": "Countries",
+      "name": "Hong Kong",
+      "aliases": []
+    },
+    {
+      "id": "geonames:719819",
+      "category": "Countries",
+      "name": "Hungary",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2629691",
+      "category": "Countries",
+      "name": "Iceland",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1269750",
+      "category": "Countries",
+      "name": "India",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1643084",
+      "category": "Countries",
+      "name": "Indonesia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:130758",
+      "category": "Countries",
+      "name": "Iran",
+      "aliases": []
+    },
+    {
+      "id": "geonames:99237",
+      "category": "Countries",
+      "name": "Iraq",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2963597",
+      "category": "Countries",
+      "name": "Ireland",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3042225",
+      "category": "Countries",
+      "name": "Isle of Man",
+      "aliases": []
+    },
+    {
+      "id": "geonames:294640",
+      "category": "Countries",
+      "name": "Israel",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3175395",
+      "category": "Countries",
+      "name": "Italy",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2287781",
+      "category": "Countries",
+      "name": "Ivory Coast",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3489940",
+      "category": "Countries",
+      "name": "Jamaica",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1861060",
+      "category": "Countries",
+      "name": "Japan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3042142",
+      "category": "Countries",
+      "name": "Jersey",
+      "aliases": []
+    },
+    {
+      "id": "geonames:248816",
+      "category": "Countries",
+      "name": "Jordan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1522867",
+      "category": "Countries",
+      "name": "Kazakhstan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:192950",
+      "category": "Countries",
+      "name": "Kenya",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4030945",
+      "category": "Countries",
+      "name": "Kiribati",
+      "aliases": []
+    },
+    {
+      "id": "geonames:831053",
+      "category": "Countries",
+      "name": "Kosovo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:285570",
+      "category": "Countries",
+      "name": "Kuwait",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1527747",
+      "category": "Countries",
+      "name": "Kyrgyzstan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1655842",
+      "category": "Countries",
+      "name": "Laos",
+      "aliases": []
+    },
+    {
+      "id": "geonames:458258",
+      "category": "Countries",
+      "name": "Latvia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:272103",
+      "category": "Countries",
+      "name": "Lebanon",
+      "aliases": []
+    },
+    {
+      "id": "geonames:932692",
+      "category": "Countries",
+      "name": "Lesotho",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2275384",
+      "category": "Countries",
+      "name": "Liberia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2215636",
+      "category": "Countries",
+      "name": "Libya",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3042058",
+      "category": "Countries",
+      "name": "Liechtenstein",
+      "aliases": []
+    },
+    {
+      "id": "geonames:597427",
+      "category": "Countries",
+      "name": "Lithuania",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2960313",
+      "category": "Countries",
+      "name": "Luxembourg",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1821275",
+      "category": "Countries",
+      "name": "Macao",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1062947",
+      "category": "Countries",
+      "name": "Madagascar",
+      "aliases": []
+    },
+    {
+      "id": "geonames:927384",
+      "category": "Countries",
+      "name": "Malawi",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1733045",
+      "category": "Countries",
+      "name": "Malaysia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1282028",
+      "category": "Countries",
+      "name": "Maldives",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2453866",
+      "category": "Countries",
+      "name": "Mali",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2562770",
+      "category": "Countries",
+      "name": "Malta",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2080185",
+      "category": "Countries",
+      "name": "Marshall Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3570311",
+      "category": "Countries",
+      "name": "Martinique",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2378080",
+      "category": "Countries",
+      "name": "Mauritania",
+      "aliases": []
+    },
+    {
+      "id": "geonames:934292",
+      "category": "Countries",
+      "name": "Mauritius",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1024031",
+      "category": "Countries",
+      "name": "Mayotte",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3996063",
+      "category": "Countries",
+      "name": "Mexico",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2081918",
+      "category": "Countries",
+      "name": "Micronesia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:617790",
+      "category": "Countries",
+      "name": "Moldova",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2993457",
+      "category": "Countries",
+      "name": "Monaco",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2029969",
+      "category": "Countries",
+      "name": "Mongolia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3194884",
+      "category": "Countries",
+      "name": "Montenegro",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3578097",
+      "category": "Countries",
+      "name": "Montserrat",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2542007",
+      "category": "Countries",
+      "name": "Morocco",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1036973",
+      "category": "Countries",
+      "name": "Mozambique",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1327865",
+      "category": "Countries",
+      "name": "Myanmar",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3355338",
+      "category": "Countries",
+      "name": "Namibia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2110425",
+      "category": "Countries",
+      "name": "Nauru",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1282988",
+      "category": "Countries",
+      "name": "Nepal",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2139685",
+      "category": "Countries",
+      "name": "New Caledonia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2186224",
+      "category": "Countries",
+      "name": "New Zealand",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3617476",
+      "category": "Countries",
+      "name": "Nicaragua",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2440476",
+      "category": "Countries",
+      "name": "Niger",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2328926",
+      "category": "Countries",
+      "name": "Nigeria",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4036232",
+      "category": "Countries",
+      "name": "Niue",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2155115",
+      "category": "Countries",
+      "name": "Norfolk Island",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1873107",
+      "category": "Countries",
+      "name": "North Korea",
+      "aliases": []
+    },
+    {
+      "id": "geonames:718075",
+      "category": "Countries",
+      "name": "North Macedonia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4041468",
+      "category": "Countries",
+      "name": "Northern Mariana Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3144096",
+      "category": "Countries",
+      "name": "Norway",
+      "aliases": []
+    },
+    {
+      "id": "geonames:286963",
+      "category": "Countries",
+      "name": "Oman",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1168579",
+      "category": "Countries",
+      "name": "Pakistan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1559582",
+      "category": "Countries",
+      "name": "Palau",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6254930",
+      "category": "Countries",
+      "name": "Palestinian Territory",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3703430",
+      "category": "Countries",
+      "name": "Panama",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2088628",
+      "category": "Countries",
+      "name": "Papua New Guinea",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3437598",
+      "category": "Countries",
+      "name": "Paraguay",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3932488",
+      "category": "Countries",
+      "name": "Peru",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1694008",
+      "category": "Countries",
+      "name": "Philippines",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4030699",
+      "category": "Countries",
+      "name": "Pitcairn",
+      "aliases": []
+    },
+    {
+      "id": "geonames:798544",
+      "category": "Countries",
+      "name": "Poland",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2264397",
+      "category": "Countries",
+      "name": "Portugal",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4566966",
+      "category": "Countries",
+      "name": "Puerto Rico",
+      "aliases": []
+    },
+    {
+      "id": "geonames:289688",
+      "category": "Countries",
+      "name": "Qatar",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2260494",
+      "category": "Countries",
+      "name": "Republic of the Congo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:935317",
+      "category": "Countries",
+      "name": "Reunion",
+      "aliases": []
+    },
+    {
+      "id": "geonames:798549",
+      "category": "Countries",
+      "name": "Romania",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2017370",
+      "category": "Countries",
+      "name": "Russia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:49518",
+      "category": "Countries",
+      "name": "Rwanda",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3578476",
+      "category": "Countries",
+      "name": "Saint Barthelemy",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3370751",
+      "category": "Countries",
+      "name": "Saint Helena",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3575174",
+      "category": "Countries",
+      "name": "Saint Kitts and Nevis",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3576468",
+      "category": "Countries",
+      "name": "Saint Lucia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3578421",
+      "category": "Countries",
+      "name": "Saint Martin",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3424932",
+      "category": "Countries",
+      "name": "Saint Pierre and Miquelon",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3577815",
+      "category": "Countries",
+      "name": "Saint Vincent and the Grenadines",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4034894",
+      "category": "Countries",
+      "name": "Samoa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3168068",
+      "category": "Countries",
+      "name": "San Marino",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2410758",
+      "category": "Countries",
+      "name": "Sao Tome and Principe",
+      "aliases": []
+    },
+    {
+      "id": "geonames:102358",
+      "category": "Countries",
+      "name": "Saudi Arabia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2245662",
+      "category": "Countries",
+      "name": "Senegal",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6290252",
+      "category": "Countries",
+      "name": "Serbia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:241170",
+      "category": "Countries",
+      "name": "Seychelles",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2403846",
+      "category": "Countries",
+      "name": "Sierra Leone",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1880251",
+      "category": "Countries",
+      "name": "Singapore",
+      "aliases": []
+    },
+    {
+      "id": "geonames:7609695",
+      "category": "Countries",
+      "name": "Sint Maarten",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3057568",
+      "category": "Countries",
+      "name": "Slovakia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3190538",
+      "category": "Countries",
+      "name": "Slovenia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2103350",
+      "category": "Countries",
+      "name": "Solomon Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:51537",
+      "category": "Countries",
+      "name": "Somalia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:953987",
+      "category": "Countries",
+      "name": "South Africa",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3474415",
+      "category": "Countries",
+      "name": "South Georgia and the South Sandwich Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1835841",
+      "category": "Countries",
+      "name": "South Korea",
+      "aliases": []
+    },
+    {
+      "id": "geonames:7909807",
+      "category": "Countries",
+      "name": "South Sudan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2510769",
+      "category": "Countries",
+      "name": "Spain",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1227603",
+      "category": "Countries",
+      "name": "Sri Lanka",
+      "aliases": []
+    },
+    {
+      "id": "geonames:366755",
+      "category": "Countries",
+      "name": "Sudan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3382998",
+      "category": "Countries",
+      "name": "Suriname",
+      "aliases": []
+    },
+    {
+      "id": "geonames:607072",
+      "category": "Countries",
+      "name": "Svalbard and Jan Mayen",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2661886",
+      "category": "Countries",
+      "name": "Sweden",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2658434",
+      "category": "Countries",
+      "name": "Switzerland",
+      "aliases": []
+    },
+    {
+      "id": "geonames:163843",
+      "category": "Countries",
+      "name": "Syria",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1668284",
+      "category": "Countries",
+      "name": "Taiwan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1220409",
+      "category": "Countries",
+      "name": "Tajikistan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:149590",
+      "category": "Countries",
+      "name": "Tanzania",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1605651",
+      "category": "Countries",
+      "name": "Thailand",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2750405",
+      "category": "Countries",
+      "name": "The Netherlands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1966436",
+      "category": "Countries",
+      "name": "Timor Leste",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2363686",
+      "category": "Countries",
+      "name": "Togo",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4031074",
+      "category": "Countries",
+      "name": "Tokelau",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4032283",
+      "category": "Countries",
+      "name": "Tonga",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3573591",
+      "category": "Countries",
+      "name": "Trinidad and Tobago",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2464461",
+      "category": "Countries",
+      "name": "Tunisia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:298795",
+      "category": "Countries",
+      "name": "Turkey",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1218197",
+      "category": "Countries",
+      "name": "Turkmenistan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3576916",
+      "category": "Countries",
+      "name": "Turks and Caicos Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2110297",
+      "category": "Countries",
+      "name": "Tuvalu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4796775",
+      "category": "Countries",
+      "name": "U.S. Virgin Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:226074",
+      "category": "Countries",
+      "name": "Uganda",
+      "aliases": []
+    },
+    {
+      "id": "geonames:690791",
+      "category": "Countries",
+      "name": "Ukraine",
+      "aliases": []
+    },
+    {
+      "id": "geonames:290557",
+      "category": "Countries",
+      "name": "United Arab Emirates",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2635167",
+      "category": "Countries",
+      "name": "United Kingdom",
+      "aliases": []
+    },
+    {
+      "id": "geonames:6252001",
+      "category": "Countries",
+      "name": "United States",
+      "aliases": []
+    },
+    {
+      "id": "geonames:5854968",
+      "category": "Countries",
+      "name": "United States Minor Outlying Islands",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3439705",
+      "category": "Countries",
+      "name": "Uruguay",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1512440",
+      "category": "Countries",
+      "name": "Uzbekistan",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2134431",
+      "category": "Countries",
+      "name": "Vanuatu",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3164670",
+      "category": "Countries",
+      "name": "Vatican",
+      "aliases": []
+    },
+    {
+      "id": "geonames:3625428",
+      "category": "Countries",
+      "name": "Venezuela",
+      "aliases": []
+    },
+    {
+      "id": "geonames:1562822",
+      "category": "Countries",
+      "name": "Vietnam",
+      "aliases": []
+    },
+    {
+      "id": "geonames:4034749",
+      "category": "Countries",
+      "name": "Wallis and Futuna",
+      "aliases": []
+    },
+    {
+      "id": "geonames:2461445",
+      "category": "Countries",
+      "name": "Western Sahara",
+      "aliases": []
+    },
+    {
+      "id": "geonames:69543",
+      "category": "Countries",
+      "name": "Yemen",
+      "aliases": []
+    },
+    {
+      "id": "geonames:895949",
+      "category": "Countries",
+      "name": "Zambia",
+      "aliases": []
+    },
+    {
+      "id": "geonames:878675",
+      "category": "Countries",
+      "name": "Zimbabwe",
+      "aliases": []
+    }
+  ]
+}

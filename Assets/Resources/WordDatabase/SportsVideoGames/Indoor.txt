@@ -10,7 +10,13 @@ Boxing
 
 Brazilian Jiu-Jitsu
 
-Cue Sports (e.g., Billiards, Snooker, Pool)
+Cue Sports
+
+Billiards
+
+Snooker
+
+Pool
 
 Curling
 
@@ -24,9 +30,9 @@ Figure Skating
 
 Floorball
 
-Futsal (Indoor Soccer)
+Futsal
 
-Gymnastics (Artistic, Rhythmic, Trampoline)
+Gymnastics
 
 Handball
 
@@ -36,7 +42,7 @@ Indoor Cricket
 
 Indoor Cycling
 
-Indoor Golf (often simulated or miniature)
+Indoor Golf
 
 Indoor Track and Field
 
@@ -44,7 +50,7 @@ Judo
 
 Karate
 
-Martial Arts (various forms)
+Martial Arts
 
 Netball
 
@@ -54,7 +60,7 @@ Roller Derby
 
 Squash
 
-Table Tennis (Ping Pong)
+Table Tennis
 
 Taekwondo
 

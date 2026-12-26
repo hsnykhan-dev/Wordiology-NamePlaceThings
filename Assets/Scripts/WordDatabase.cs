@@ -1,6 +1,8 @@
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class WordDatabase : MonoBehaviour
 {
@@ -84,224 +86,227 @@ public class WordDatabase : MonoBehaviour
     public TextAsset electronicsDatabase;
     public TextAsset toolsDatabase;
 
-    private Dictionary<Category, HashSet<string>> wordDictionaries;
-    private Dictionary<Category, HashSet<char>> startingLetters;
-    private const int LEVENSHTEIN_THRESHOLD = 2;
+    [Serializable]
+    private sealed class Catalog
+    {
+        public int version;
+        public CatalogAnswer[] entries;
+    }
+
+    [Serializable]
+    private sealed class CatalogAnswer
+    {
+        public string id;
+        public string category;
+        public string name;
+        public string[] aliases;
+    }
+
+    private readonly Dictionary<Category, AnswerIndex> answers = new Dictionary<Category, AnswerIndex>();
+    private const int LevenshteinThreshold = 2;
+    internal string CatalogVersion { get; private set; }
 
     private void Awake()
     {
-        if (instance == null)
-        {
-            instance = this;
-            DontDestroyOnLoad(gameObject);
-            LoadDatabases();
-        }
-        else
+        if (instance != null)
         {
             Destroy(gameObject);
+            return;
         }
+
+        instance = this;
+        DontDestroyOnLoad(gameObject);
+        LoadDatabases();
     }
 
     private void LoadDatabases()
     {
-        wordDictionaries = new Dictionary<Category, HashSet<string>>();
+        foreach (Category category in Enum.GetValues(typeof(Category)))
+            answers.Add(category, new AnswerIndex());
 
-        wordDictionaries[Category.CommonName] = LoadWordsFromFile(anyNameDatabase);
-        wordDictionaries[Category.Authors] = LoadWordsFromFile(authorsDatabase);
-        wordDictionaries[Category.HistoricalFigures] = LoadWordsFromFile(historicalFiguresDatabase);
-        wordDictionaries[Category.Actors] = LoadWordsFromFile(actorsActressesDatabase);
+        LoadWords(Category.CommonName, anyNameDatabase);
+        LoadWords(Category.Authors, authorsDatabase);
+        LoadWords(Category.HistoricalFigures, historicalFiguresDatabase);
+        LoadWords(Category.Actors, actorsActressesDatabase);
+        LoadWords(Category.Person, politiciansDatabase);
+        LoadWords(Category.Person, athletesDatabase);
 
-        wordDictionaries[Category.Countries] = LoadWordsFromFile(countriesDatabase);
-        wordDictionaries[Category.Cities] = LoadWordsFromFile(citiesDatabase);
-        wordDictionaries[Category.Landmarks] = LoadWordsFromFile(landmarksDatabase);
+        LoadWords(Category.Countries, countriesDatabase);
+        LoadWords(Category.Cities, citiesDatabase);
+        LoadWords(Category.Landmarks, landmarksDatabase);
 
-        wordDictionaries[Category.Vegetables] = LoadWordsFromFile(vegetablesDatabase);
-        wordDictionaries[Category.Fruits] = LoadWordsFromFile(fruitsDatabase);
-        wordDictionaries[Category.CuisineDishes] = LoadWordsFromFile(cuisineDishesDatabase);
-        wordDictionaries[Category.SweetBakery] = LoadWordsFromFile(sweetBakeryDatabase);
+        LoadWords(Category.Vegetables, vegetablesDatabase);
+        LoadWords(Category.Fruits, fruitsDatabase);
+        LoadWords(Category.CuisineDishes, cuisineDishesDatabase);
+        LoadWords(Category.SweetBakery, sweetBakeryDatabase);
 
-        wordDictionaries[Category.Mammals] = LoadWordsFromFile(mammalsDatabase);
-        wordDictionaries[Category.Birds] = LoadWordsFromFile(birdsDatabase);
-        wordDictionaries[Category.Insects] = LoadWordsFromFile(insectsDatabase);
-        wordDictionaries[Category.Reptiles] = LoadWordsFromFile(reptilesDatabase);
-        wordDictionaries[Category.SeaCreatures] = LoadWordsFromFile(seaCreaturesDatabase);
+        LoadWords(Category.Mammals, mammalsDatabase);
+        LoadWords(Category.Birds, birdsDatabase);
+        LoadWords(Category.Insects, insectsDatabase);
+        LoadWords(Category.Reptiles, reptilesDatabase);
+        LoadWords(Category.SeaCreatures, seaCreaturesDatabase);
 
-        wordDictionaries[Category.Movies] = LoadWordsFromFile(moviesDatabase != null ? moviesDatabase : entertainmentDatabase);
-        wordDictionaries[Category.TVShows] = LoadWordsFromFile(tvShowsDatabase);
+        LoadWords(Category.Entertainment, entertainmentDatabase);
+        LoadWords(Category.Movies, moviesDatabase != null ? moviesDatabase : entertainmentDatabase);
+        LoadWords(Category.TVShows, tvShowsDatabase);
 
-        wordDictionaries[Category.ClothingBrand] = LoadWordsFromFile(clothingBrandDatabase);
-        wordDictionaries[Category.ShoesBrand] = LoadWordsFromFile(shoesBrandDatabase);
-        wordDictionaries[Category.WatchesBrand] = LoadWordsFromFile(watchesBrandDatabase);
-        wordDictionaries[Category.ElectronicsBrand] = LoadWordsFromFile(electronicsBrandDatabase);
-        wordDictionaries[Category.AutomobileBrand] = LoadWordsFromFile(automobileBrandDatabase);
-        wordDictionaries[Category.PerfumeBrand] = LoadWordsFromFile(perfumeBrandDatabase);
+        LoadWords(Category.ClothingBrand, clothingBrandDatabase);
+        LoadWords(Category.ShoesBrand, shoesBrandDatabase);
+        LoadWords(Category.WatchesBrand, watchesBrandDatabase);
+        LoadWords(Category.ElectronicsBrand, electronicsBrandDatabase);
+        LoadWords(Category.AutomobileBrand, automobileBrandDatabase);
+        LoadWords(Category.PerfumeBrand, perfumeBrandDatabase);
 
-        wordDictionaries[Category.IndoorSports] = LoadWordsFromFile(indoorSportsDatabase);
-        wordDictionaries[Category.OutdoorSports] = LoadWordsFromFile(outdoorSportsDatabase);
-        wordDictionaries[Category.VideoGames] = LoadWordsFromFile(videoGamesDatabase);
+        LoadWords(Category.IndoorSports, indoorSportsDatabase);
+        LoadWords(Category.OutdoorSports, outdoorSportsDatabase);
+        LoadWords(Category.VideoGames, videoGamesDatabase);
 
-        wordDictionaries[Category.HouseholdItems] = LoadWordsFromFile(householdDatabase);
-        wordDictionaries[Category.Electronics] = LoadWordsFromFile(electronicsDatabase);
-        wordDictionaries[Category.Tools] = LoadWordsFromFile(toolsDatabase);
+        LoadWords(Category.HouseholdItems, householdDatabase);
+        LoadWords(Category.Electronics, electronicsDatabase);
+        LoadWords(Category.Tools, toolsDatabase);
 
-        foreach (Category category in System.Enum.GetValues(typeof(Category)).Cast<Category>().Where(DifficultySettings.IsMainCategory))
+        int geoNamesVersion = LoadCatalog("GeoNamesPlaces");
+        int vocabularyVersion = LoadCatalog("CategoryVocabulary");
+        int wikidataVersion = LoadCatalog("WikidataCategories");
+        int reviewedVersion = LoadCatalog("AnswerCatalog", reviewed: true);
+        CatalogVersion = $"2.{geoNamesVersion}.{vocabularyVersion}.{wikidataVersion}.{reviewedVersion}";
+        foreach (Category category in answers.Keys)
         {
-            var words = new HashSet<string>();
             foreach (Category subCategory in DifficultySettings.GetSubCategories(category))
-                words.UnionWith(wordDictionaries[subCategory]);
-            wordDictionaries[category] = words;
+                answers[category].Merge(answers[subCategory]);
         }
+        answers[Category.AnimalBirds].Merge(answers[Category.Insects]);
+        answers[Category.Brands].Merge(answers[Category.ShoesBrand]);
 
-        wordDictionaries[Category.Person].UnionWith(LoadWordsFromFile(politiciansDatabase));
-        wordDictionaries[Category.Person].UnionWith(LoadWordsFromFile(athletesDatabase));
-        wordDictionaries[Category.AnimalBirds].UnionWith(wordDictionaries[Category.Insects]);
-        wordDictionaries[Category.Brands].UnionWith(wordDictionaries[Category.ShoesBrand]);
-        wordDictionaries[Category.Entertainment].UnionWith(LoadWordsFromFile(entertainmentDatabase));
-
-        startingLetters = wordDictionaries.ToDictionary(
-            entry => entry.Key,
-            entry => entry.Value.Select(word => char.ToUpperInvariant(word[0])).ToHashSet());
-        LogDatabaseStats();
+        foreach (var index in answers.Values)
+            index.BuildLookups();
     }
 
-
-    private void LogDatabaseStats()
+    private void LoadWords(Category category, TextAsset source)
     {
-        Debug.Log("<color=cyan>=== Word Database Loaded ===</color>");
-        
-        Debug.Log("<color=yellow>--- Main Categories ---</color>");
-        Debug.Log($"Person: {GetWordCount(Category.Person)} words");
-        Debug.Log($"Place: {GetWordCount(Category.Place)} words");
-        Debug.Log($"Food: {GetWordCount(Category.Food)} words");
-        Debug.Log($"AnimalBirds: {GetWordCount(Category.AnimalBirds)} words");
-        Debug.Log($"Entertainment: {GetWordCount(Category.Entertainment)} words");
-        Debug.Log($"Brands: {GetWordCount(Category.Brands)} words");
-        Debug.Log($"Sports: {GetWordCount(Category.Sports)} words");
-        Debug.Log($"Things: {GetWordCount(Category.Things)} words");
-        
-        Debug.Log("<color=yellow>--- Sub-Categories ---</color>");
-        foreach (var kvp in wordDictionaries)
+        if (source == null) return;
+
+        foreach (string line in source.text.Split('\n'))
         {
-            if (!DifficultySettings.IsMainCategory(kvp.Key))
+            string name = line.Trim().TrimStart('\ufeff');
+            int annotation = name.IndexOf(" (also ", StringComparison.OrdinalIgnoreCase);
+            if (annotation >= 0) name = name.Substring(0, annotation);
+
+            // Legacy location files include the country or territory owner alongside the answer.
+            if (category == Category.Landmarks)
             {
-                Debug.Log($"{kvp.Key}: {kvp.Value.Count} words");
+                int separator = name.LastIndexOf(" – ", StringComparison.Ordinal);
+                if (separator < 0) separator = name.LastIndexOf(" — ", StringComparison.Ordinal);
+                if (separator >= 0) name = name.Substring(0, separator);
             }
-        }
-    }
-
-    private int GetWordCount(Category category)
-    {
-        return wordDictionaries.ContainsKey(category) ? wordDictionaries[category].Count : 0;
-    }
-
-    private HashSet<string> LoadWordsFromFile(TextAsset textAsset)
-    {
-        HashSet<string> words = new HashSet<string>();
-
-        if (textAsset == null)
-        {
-            return words;
-        }
-
-        string[] lines = textAsset.text.Split('\n');
-        foreach (string line in lines)
-        {
-            string word = line.Trim().ToLowerInvariant();
-            int annotation = word.IndexOf(" (also ", System.StringComparison.Ordinal);
-            if (annotation >= 0) word = word.Substring(0, annotation);
-            if (!string.IsNullOrEmpty(word))
+            else if (category == Category.Countries && name.EndsWith(")", StringComparison.Ordinal))
             {
-                words.Add(word);
+                int owner = name.LastIndexOf(" (", StringComparison.Ordinal);
+                if (owner >= 0) name = name.Substring(0, owner);
             }
+
+            string normalized = AnswerIndex.Normalize(name);
+            if (normalized.Length > 0)
+                answers[category].Add(name, "listed:" + normalized, AnswerIndex.ListedName);
+        }
+    }
+
+    private int LoadCatalog(string assetName, bool reviewed = false)
+    {
+        var asset = Resources.Load<TextAsset>("WordDatabase/" + assetName);
+        if (asset == null)
+        {
+            Debug.LogWarning($"Answer catalog {assetName} is missing.");
+            return 0;
         }
 
-        return words;
+        Catalog catalog = JsonUtility.FromJson<Catalog>(asset.text);
+        if (catalog?.entries == null || catalog.version <= 0)
+        {
+            Debug.LogError($"Answer catalog {assetName} has no entries or version.");
+            return 0;
+        }
+
+        foreach (var entry in catalog.entries)
+        {
+            if (!Enum.TryParse(entry.category, out Category category) ||
+                !answers.TryGetValue(category, out var index) ||
+                string.IsNullOrWhiteSpace(entry.id) || string.IsNullOrWhiteSpace(entry.name))
+            {
+                Debug.LogError($"Invalid entry in answer catalog {assetName}: {entry.name}");
+                continue;
+            }
+
+            index.Add(entry.name, entry.id, reviewed ? AnswerIndex.ReviewedName : AnswerIndex.SourcedName);
+            foreach (string alias in entry.aliases ?? Array.Empty<string>())
+                index.Add(alias, entry.id, reviewed ? AnswerIndex.ReviewedAlias : AnswerIndex.SourcedAlias);
+        }
+        return catalog.version;
     }
 
-    public bool HasWordStartingWith(Category category, char letter)
+    public bool HasWordStartingWith(Category category, char letter) =>
+        answers.TryGetValue(category, out var index) && index.ForLetter(letter).Count > 0;
+
+    public bool TryResolveAnswer(Category category, string answer, out string answerId)
     {
-        return startingLetters.TryGetValue(category, out var letters) && letters.Contains(letter);
+        answerId = null;
+        return answers.TryGetValue(category, out var index) && index.TryResolve(answer, out answerId);
     }
 
-    public bool IsValidWord(Category category, string word)
-    {
-        if (string.IsNullOrEmpty(word)) return false;
-        if (!wordDictionaries.ContainsKey(category)) return false;
-
-        string normalizedWord = word.Trim().ToLowerInvariant();
-        return wordDictionaries[category].Contains(normalizedWord);
-    }
+    public bool IsValidWord(Category category, string word) => TryResolveAnswer(category, word, out _);
 
     public bool HasSpellingMistake(Category category, string word, out string correctedWord)
     {
         correctedWord = null;
-        if (string.IsNullOrEmpty(word)) return false;
-        if (!wordDictionaries.ContainsKey(category)) return false;
-
-        string normalizedWord = word.Trim().ToLowerInvariant();
-
-        if (wordDictionaries[category].Contains(normalizedWord))
-        {
+        string normalized = AnswerIndex.Normalize(word);
+        if (normalized.Length == 0 || !answers.TryGetValue(category, out var index) || index.TryResolve(word, out _))
             return false;
-        }
 
-        foreach (string validWord in wordDictionaries[category])
+        foreach (var entry in index.Entries)
         {
-            int distance = LevenshteinDistance(normalizedWord, validWord);
-            if (distance <= LEVENSHTEIN_THRESHOLD)
+            string candidate = AnswerIndex.Normalize(entry.Spelling);
+            if (Math.Abs(normalized.Length - candidate.Length) <= LevenshteinThreshold &&
+                LevenshteinDistance(normalized, candidate) <= LevenshteinThreshold)
             {
-                correctedWord = validWord;
+                correctedWord = entry.Spelling;
                 return true;
             }
         }
-
         return false;
     }
 
     public string GetRandomWordStartingWith(Category category, char letter, List<string> excludeWords = null)
     {
-        if (!wordDictionaries.ContainsKey(category))
-        {
-            Debug.LogWarning($"No words found for category: {category}");
-            return null;
-        }
+        if (!answers.TryGetValue(category, out var index)) return null;
 
-        List<string> matchingWords = new List<string>();
-        char upperLetter = char.ToUpper(letter);
-
-        foreach (string word in wordDictionaries[category])
+        IReadOnlyList<AnswerIndex.Entry> candidates = index.ForLetter(letter);
+        if (excludeWords != null && excludeWords.Count > 0)
         {
-            if (!string.IsNullOrEmpty(word) && char.ToUpper(word[0]) == upperLetter)
+            var excludedIds = new HashSet<string>();
+            foreach (string word in excludeWords)
             {
-                if (excludeWords == null || !excludeWords.Contains(word.Trim().ToLower()))
-                {
-                    matchingWords.Add(word);
-                }
+                if (index.TryResolve(word, out string id)) excludedIds.Add(id);
             }
+            candidates = candidates.Where(entry => !excludedIds.Contains(entry.Id)).ToArray();
         }
 
-        if (matchingWords.Count == 0)
-        {
-            Debug.LogWarning($"No words starting with '{letter}' found for category: {category} (after exclusions)");
-            return null;
-        }
-
-        return matchingWords[Random.Range(0, matchingWords.Count)];
+        return candidates.Count > 0 ? candidates[Random.Range(0, candidates.Count)].Spelling : null;
     }
 
     public string GetRandomWord(Category category)
     {
         if (category != Category.Person && DifficultySettings.IsMainCategory(category))
         {
-            var availableSubCategories = DifficultySettings.GetSubCategories(category)
-                .Where(subCategory => wordDictionaries[subCategory].Count > 0).ToList();
-            if (availableSubCategories.Count > 0)
-                category = availableSubCategories[Random.Range(0, availableSubCategories.Count)];
+            var subCategories = DifficultySettings.GetSubCategories(category)
+                .Where(subCategory => answers[subCategory].Entries.Any()).ToList();
+            if (subCategories.Count > 0)
+                category = subCategories[Random.Range(0, subCategories.Count)];
         }
 
-        if (!wordDictionaries.ContainsKey(category)) return null;
-        if (wordDictionaries[category].Count == 0) return null;
-        return wordDictionaries[category].ElementAt(Random.Range(0, wordDictionaries[category].Count));
+        if (!answers.TryGetValue(category, out var index)) return null;
+
+        var entries = index.Entries.ToArray();
+        return entries.Length > 0 ? entries[Random.Range(0, entries.Length)].Spelling : null;
     }
 
     private int LevenshteinDistance(string s, string t)

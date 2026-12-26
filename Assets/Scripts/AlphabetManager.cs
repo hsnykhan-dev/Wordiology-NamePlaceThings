@@ -32,7 +32,7 @@ public class AlphabetManager : MonoBehaviour
 
     public static void SetSelectedLetter(char letter)
     {
-        staticSelectedLetter = char.ToUpper(letter);
+        staticSelectedLetter = char.ToUpperInvariant(letter);
         Debug.Log($"<color=lime>✓ Letter set to: {staticSelectedLetter}</color>");
     }
 
@@ -43,10 +43,6 @@ public class AlphabetManager : MonoBehaviour
 
     public static bool StartsWithSelectedLetter(string answer)
     {
-        if (string.IsNullOrWhiteSpace(answer))
-            return false;
-
-        char firstChar = char.ToUpper(answer.Trim()[0]);
-        return firstChar == staticSelectedLetter;
+        return AnswerIndex.StartsWith(answer, staticSelectedLetter);
     }
 }

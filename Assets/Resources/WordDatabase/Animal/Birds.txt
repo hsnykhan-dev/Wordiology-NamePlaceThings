@@ -106,7 +106,7 @@ Curlew
 
 Dipper
 
-Dodo (Extinct)
+Dodo
 
 Dolphin Gull
 
@@ -116,11 +116,19 @@ Dowitcher
 
 Drongo
 
-Duck (Mallard, Pintail, etc.)
+Duck
+
+Mallard
+
+Pintail
 
 Dunlin
 
-Eagle (Golden, Bald, etc.)
+Eagle
+
+Golden Eagle
+
+Bald Eagle
 
 Egret
 
@@ -152,7 +160,11 @@ Goldeneye
 
 Goldfinch
 
-Goose (Canada, Snow, etc.)
+Goose
+
+Canada Goose
+
+Snow Goose
 
 Goshawk
 
@@ -170,7 +182,11 @@ Gull
 
 Harrier
 
-Hawk (Red-tailed, Cooper's, etc.)
+Hawk
+
+Red-tailed Hawk
+
+Cooper's Hawk
 
 Heron
 
@@ -190,7 +206,11 @@ Jacana
 
 Jaeger
 
-Jay (Blue, Stellar's, etc.)
+Jay
+
+Blue Jay
+
+Steller's Jay
 
 Junco
 
@@ -256,7 +276,11 @@ Osprey
 
 Ostrich
 
-Owl (Barn, Horned, Screech, etc.)
+Owl
+
+Barn Owl
+
+Screech Owl
 
 Oystercatcher
 
@@ -272,7 +296,11 @@ Peacock
 
 Pelican
 
-Penguin (Emperor, King, etc.)
+Penguin
+
+Emperor Penguin
+
+King Penguin
 
 Petrel
 
@@ -386,7 +414,11 @@ Turaco
 
 Vireo
 
-Vulture (Turkey, King, etc.)
+Vulture
+
+Turkey Vulture
+
+King Vulture
 
 Wagtail
 

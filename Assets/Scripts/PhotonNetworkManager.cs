@@ -145,7 +145,18 @@ public class PhotonNetworkManager : MonoBehaviourPunCallbacks
             Debug.Log($"<color=cyan>Connecting as: {PhotonNetwork.NickName}</color>");
         }
         
-        bool connectResult = PhotonNetwork.ConnectUsingSettings();
+        var server = PhotonNetwork.PhotonServerSettings;
+        bool connectResult;
+        if (server == null)
+        {
+            connectResult = PhotonNetwork.ConnectUsingSettings();
+        }
+        else
+        {
+            var settings = server.AppSettings.CopyTo(new AppSettings());
+            settings.AppVersion += "-answers-" + WordDatabase.Instance.CatalogVersion;
+            connectResult = PhotonNetwork.ConnectUsingSettings(settings, server.StartInOfflineMode);
+        }
         Debug.Log($"<color=cyan>PhotonNetwork.ConnectUsingSettings() returned: {connectResult}</color>");
     }
 

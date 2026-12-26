@@ -226,81 +226,45 @@ private bool CheckAllPlayersSubmitted()
     
     private void CalculateCategoryScores(FourPlayerMatchResult result, Category category, Dictionary<string, Dictionary<string, string>> allAnswers)
     {
-        const int UNIQUE_ANSWER_SCORE = 10;
-        const int SHARED_ANSWER_SCORE = 5;
-        const int INVALID_ANSWER_SCORE = 0;
-        
+        const int UniqueAnswerScore = 10;
+        const int SharedAnswerScore = 5;
+        const int InvalidAnswerScore = 0;
+
         string categoryName = category.ToString();
-        
-        // Group answers by normalized value
-        Dictionary<string, List<PlayerMatchScore>> answerGroups = new Dictionary<string, List<PlayerMatchScore>>();
-        
+        var database = WordDatabase.Instance;
+        var answerGroups = new Dictionary<string, List<PlayerMatchScore>>();
+
         foreach (var playerScore in result.playerScores)
         {
             string answer = "";
-            
-            // Get player's answer for this category
-            if (allAnswers.ContainsKey(playerScore.playerId) && 
-                allAnswers[playerScore.playerId].ContainsKey(categoryName))
-            {
-                answer = allAnswers[playerScore.playerId][categoryName];
-            }
-            
-            // Store the original answer
+            if (allAnswers.TryGetValue(playerScore.playerId, out var playerAnswers) &&
+                playerAnswers.TryGetValue(categoryName, out string submitted))
+                answer = submitted;
+
             playerScore.categoryAnswers[categoryName] = answer;
-            
-            // Skip empty answers
-            if (string.IsNullOrWhiteSpace(answer))
+            if (!AlphabetManager.StartsWithSelectedLetter(answer) ||
+                !database.TryResolveAnswer(category, answer, out string answerId))
             {
-                playerScore.categoryScores[categoryName] = INVALID_ANSWER_SCORE;
-                Debug.Log($"  [{playerScore.username}] Empty answer for {category} → {INVALID_ANSWER_SCORE} points");
+                playerScore.categoryScores[categoryName] = InvalidAnswerScore;
                 continue;
             }
-            
-            // Check if answer starts with correct letter
-            if (!AlphabetManager.StartsWithSelectedLetter(answer))
+
+            if (!answerGroups.TryGetValue(answerId, out var matches))
             {
-                playerScore.categoryScores[categoryName] = INVALID_ANSWER_SCORE;
-                Debug.Log($"  [{playerScore.username}] '{answer}' → {INVALID_ANSWER_SCORE} points (Wrong letter)");
-                continue;
+                matches = new List<PlayerMatchScore>();
+                answerGroups.Add(answerId, matches);
             }
-            
-            // Check if answer is valid in database
-            string normalizedAnswer = answer.Trim().ToLower();
-            bool isValid = WordDatabase.Instance.IsValidWord(category, normalizedAnswer);
-            
-            if (!isValid)
-            {
-                playerScore.categoryScores[categoryName] = INVALID_ANSWER_SCORE;
-                Debug.Log($"  [{playerScore.username}] '{answer}' → {INVALID_ANSWER_SCORE} points (Not in database)");
-                continue;
-            }
-            
-            // Group by normalized answer
-            if (!answerGroups.ContainsKey(normalizedAnswer))
-            {
-                answerGroups[normalizedAnswer] = new List<PlayerMatchScore>();
-            }
-            answerGroups[normalizedAnswer].Add(playerScore);
+            matches.Add(playerScore);
         }
-        
-        // Assign scores based on uniqueness
-        foreach (var group in answerGroups)
+
+        foreach (var matches in answerGroups.Values)
         {
-            string normalizedAnswer = group.Key;
-            List<PlayerMatchScore> playersWithAnswer = group.Value;
-            
-            bool isShared = playersWithAnswer.Count > 1;
-            int score = isShared ? SHARED_ANSWER_SCORE : UNIQUE_ANSWER_SCORE;
-            
-            foreach (var playerScore in playersWithAnswer)
-            {
+            int score = matches.Count > 1 ? SharedAnswerScore : UniqueAnswerScore;
+            foreach (var playerScore in matches)
                 playerScore.categoryScores[categoryName] = score;
-                Debug.Log($"  [{playerScore.username}] '{normalizedAnswer}' → {score} points ({(isShared ? "Shared" : "Unique")})");
-            }
         }
     }
-    
+
     private List<Category> GetActiveCategories()
     {
         // Try to get from GameManager

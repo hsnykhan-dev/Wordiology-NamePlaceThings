@@ -1,0 +1,238 @@
+# Unity category | Wikipedia page used to find the Wikidata item | game name (optional) | reviewed aliases separated by ;
+Authors|Toni Morrison
+Authors|Ursula K. Le Guin||Ursula Le Guin
+Authors|Octavia E. Butler||Octavia Butler
+Authors|Gabriel García Márquez
+Authors|Isabel Allende
+Authors|José Saramago
+Authors|Haruki Murakami
+Authors|Chimamanda Ngozi Adichie
+Authors|Ngũgĩ wa Thiong'o
+Authors|Wole Soyinka
+Authors|Naguib Mahfouz
+Authors|Orhan Pamuk
+Authors|Arundhati Roy
+Authors|Han Kang
+Authors|Liu Cixin
+Authors|Jorge Luis Borges
+Authors|Margaret Atwood
+Authors|Kazuo Ishiguro
+Authors|Mary Shelley
+Authors|Maya Angelou
+Authors|Zadie Smith
+Authors|James Baldwin
+Authors|Tove Jansson
+HistoricalFigures|Ada Lovelace
+HistoricalFigures|Alan Turing
+HistoricalFigures|Nikola Tesla
+HistoricalFigures|Katherine Johnson
+HistoricalFigures|Harriet Tubman
+HistoricalFigures|Rosa Parks
+HistoricalFigures|Frederick Douglass
+HistoricalFigures|Mahatma Gandhi||Mohandas Gandhi
+HistoricalFigures|Nelson Mandela
+HistoricalFigures|Rabindranath Tagore
+HistoricalFigures|Muhammad Ali Jinnah||Jinnah
+HistoricalFigures|Ibn Battuta
+HistoricalFigures|Avicenna||Ibn Sina
+HistoricalFigures|Ibn Khaldun
+HistoricalFigures|Mansa Musa
+HistoricalFigures|Hatshepsut
+HistoricalFigures|Tutankhamun||King Tut
+HistoricalFigures|Johannes Gutenberg
+HistoricalFigures|Catherine the Great||Catherine II
+HistoricalFigures|Joan of Arc||Jeanne d'Arc
+HistoricalFigures|Tokugawa Ieyasu
+HistoricalFigures|Suleiman the Magnificent
+HistoricalFigures|Saladin
+HistoricalFigures|Emmeline Pankhurst
+HistoricalFigures|Florence Nightingale
+HistoricalFigures|Kamehameha I
+Actors|Mahershala Ali
+Actors|Lupita Nyong'o
+Actors|Dev Patel
+Actors|Tony Leung Chiu-wai
+Actors|Song Kang-ho
+Actors|Michelle Yeoh
+Actors|Jackie Chan
+Actors|Gong Li
+Actors|Bae Doona
+Actors|Shohreh Aghdashloo
+Actors|Golshifteh Farahani
+Actors|Riz Ahmed
+Actors|Saoirse Ronan
+Actors|Paul Mescal
+Actors|Pedro Pascal
+Actors|Bella Ramsey
+Actors|Jenna Ortega
+Actors|Zendaya
+Actors|Ayo Edebiri
+Actors|Jeremy Allen White
+Actors|Colman Domingo
+Actors|Javier Bardem
+Actors|Penélope Cruz
+Actors|Gael García Bernal
+Actors|Diego Luna
+Actors|Tadanobu Asano
+Actors|Hiroyuki Sanada
+TVShows|Severance (TV series)|Severance
+TVShows|The Bear (TV series)|The Bear
+TVShows|Andor (TV series)|Andor
+TVShows|Shōgun (2024 TV series)|Shōgun
+TVShows|The Last of Us (TV series)|The Last of Us
+TVShows|Dark (TV series)|Dark
+TVShows|Money Heist||La casa de papel
+TVShows|Squid Game
+TVShows|Kingdom (South Korean TV series)|Kingdom
+TVShows|Extraordinary Attorney Woo
+TVShows|Reply 1988
+TVShows|Pachinko (TV series)|Pachinko
+TVShows|Derry Girls
+TVShows|Reservation Dogs
+TVShows|Abbott Elementary
+TVShows|Ted Lasso
+TVShows|Slow Horses
+TVShows|The Wire
+TVShows|Fleabag
+TVShows|Killing Eve
+TVShows|The IT Crowd
+TVShows|Bluey (2018 TV series)|Bluey
+Movies|Oppenheimer (film)|Oppenheimer
+Movies|Barbie (film)|Barbie
+Movies|Everything Everywhere All at Once
+Movies|Poor Things (film)|Poor Things
+Movies|Past Lives (film)|Past Lives
+Movies|The Zone of Interest (film)|The Zone of Interest
+Movies|Anatomy of a Fall
+Movies|The Holdovers
+Movies|Dune: Part Two
+Movies|Spider-Man: Across the Spider-Verse
+Movies|The Boy and the Heron
+Movies|Godzilla Minus One
+Movies|RRR
+Movies|All We Imagine as Light
+Movies|The Lunchbox
+Movies|A Separation|A Separation
+Movies|Shoplifters (film)|Shoplifters
+Movies|Drive My Car (film)|Drive My Car
+Movies|Decision to Leave
+Movies|Train to Busan
+Movies|The Farewell (2019 film)|The Farewell
+Movies|Minari (film)|Minari
+Movies|Roma (2018 film)|Roma
+VideoGames|Hades (video game)|Hades
+VideoGames|Hollow Knight
+VideoGames|Celeste (video game)|Celeste
+VideoGames|Disco Elysium
+VideoGames|Baldur's Gate 3
+VideoGames|Elden Ring
+VideoGames|Stardew Valley
+VideoGames|Outer Wilds
+VideoGames|Return of the Obra Dinn
+VideoGames|Slay the Spire
+VideoGames|Balatro
+VideoGames|Animal Well
+VideoGames|Vampire Survivors
+VideoGames|Dead Cells
+VideoGames|Cuphead
+VideoGames|It Takes Two (video game)|It Takes Two
+VideoGames|The Legend of Zelda: Tears of the Kingdom||Zelda: Tears of the Kingdom;Tears of the Kingdom
+VideoGames|Super Mario Odyssey
+VideoGames|Portal 2
+VideoGames|Helldivers 2
+VideoGames|Metroid Dread
+VideoGames|Spiritfarer
+VideoGames|Sifu (video game)|Sifu
+VideoGames|Ori and the Will of the Wisps
+VideoGames|Astro Bot (video game)|Astro Bot
+ElectronicsBrand|OnePlus
+ElectronicsBrand|Fairphone
+ElectronicsBrand|Framework Computer||Framework
+ElectronicsBrand|Belkin|Belkin
+ElectronicsBrand|Anker Innovations|Anker|Anker Innovations
+ElectronicsBrand|AOC International|AOC|AOC International
+ElectronicsBrand|Onkyo
+ElectronicsBrand|Audio-Technica
+ElectronicsBrand|Beyerdynamic
+ElectronicsBrand|Marantz
+WatchesBrand|Grand Seiko
+WatchesBrand|Citizen Watch||Citizen
+WatchesBrand|Tissot
+WatchesBrand|Orient Watch||Orient
+WatchesBrand|Swatch
+WatchesBrand|Timex Group USA|Timex
+WatchesBrand|Bulova|Bulova
+WatchesBrand|Hamilton Watch Company|Hamilton
+WatchesBrand|Nomos Glashütte
+WatchesBrand|Junghans
+WatchesBrand|Tudor Watches||Tudor
+WatchesBrand|Garmin|Garmin
+PerfumeBrand|Diptyque|Diptyque
+PerfumeBrand|Byredo
+PerfumeBrand|Le Labo
+PerfumeBrand|Creed (perfume)|Creed
+PerfumeBrand|Penhaligon's
+PerfumeBrand|Amouage
+PerfumeBrand|Jo Malone London||Jo Malone
+PerfumeBrand|Acqua di Parma
+PerfumeBrand|Molinard
+PerfumeBrand|Etat Libre d'Orange
+ClothingBrand|Uniqlo
+ClothingBrand|Patagonia, Inc.|Patagonia
+ClothingBrand|Lululemon Athletica||Lululemon
+ClothingBrand|Carhartt
+ClothingBrand|Arc'teryx
+ClothingBrand|Moncler
+ClothingBrand|Stüssy|Stüssy
+ClothingBrand|Comme des Garçons
+ClothingBrand|A Bathing Ape||BAPE
+ClothingBrand|Lacoste
+ClothingBrand|G-Star Raw||G-Star
+ClothingBrand|Primark
+AutomobileBrand|Rivian|Rivian
+AutomobileBrand|Lucid Motors
+AutomobileBrand|Polestar
+AutomobileBrand|Nio Inc.|Nio
+AutomobileBrand|BYD Auto||BYD
+AutomobileBrand|Genesis Motor||Genesis
+AutomobileBrand|Cupra (marque)|Cupra
+AutomobileBrand|Automobile Dacia|Dacia
+AutomobileBrand|Škoda Auto||Škoda
+AutomobileBrand|Automobiles Alpine|Alpine
+AutomobileBrand|Abarth
+AutomobileBrand|Pagani (automobile)|Pagani
+AutomobileBrand|Gordon Murray Automotive
+AutomobileBrand|Great Wall Motor
+AutomobileBrand|Geely Auto||Geely
+AutomobileBrand|Chery
+AutomobileBrand|Tata Motors|Tata Motors
+AutomobileBrand|Daihatsu
+AutomobileBrand|Isuzu
+IndoorSports|Floorball
+IndoorSports|Futsal|Futsal|Indoor Soccer
+IndoorSports|Squash (sport)|Squash
+IndoorSports|Racquetball
+IndoorSports|Padel
+IndoorSports|Pickleball
+IndoorSports|Korfball
+IndoorSports|Netball
+IndoorSports|Kabaddi
+OutdoorSports|Ultimate (sport)|Ultimate|Ultimate Frisbee
+OutdoorSports|Disc golf
+OutdoorSports|Orienteering
+OutdoorSports|Lacrosse
+OutdoorSports|Field hockey
+OutdoorSports|Softball
+OutdoorSports|Pétanque
+OutdoorSports|Bocce
+OutdoorSports|Padel
+OutdoorSports|Pickleball
+OutdoorSports|Polo
+ShoesBrand|Hoka One One|Hoka|Hoka One One
+ShoesBrand|Allbirds
+ShoesBrand|Veja (brand)|Veja
+ShoesBrand|Brooks Sports|Brooks|Brooks Running
+ShoesBrand|Saucony
+ShoesBrand|On (company)|On Running
+ShoesBrand|Merrell (company)|Merrell
+ShoesBrand|Skechers

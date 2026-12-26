@@ -82,7 +82,9 @@ Matcha
 
 Peking Duck
 
-Dumpling (Jiaozi)
+Dumpling
+
+Jiaozi
 
 Chow Mein
 
@@ -166,9 +168,11 @@ Red Curry
 
 Massaman Curry
 
-Som Tum (Papaya Salad)
+Som Tum
 
-Khao Pad (Fried Rice)
+Khao Pad
+
+Fried Rice
 
 Mango Sticky Rice
 
@@ -210,7 +214,7 @@ Baklava
 
 Feta Cheese
 
-Horiatiki (Greek Salad)
+Greek Salad
 
 Loukoumades
 
@@ -242,7 +246,9 @@ Maqluba
 
 Pho
 
-Spring Rolls (Gỏi cuốn)
+Spring Rolls
+
+Gỏi cuốn
 
 Bánh Mì
 
@@ -324,7 +330,7 @@ Apple Pie
 
 Fried Chicken
 
-Barbecue (BBQ)
+Barbecue
 
 Mac and Cheese
 
@@ -360,7 +366,7 @@ Aji de Gallina
 
 Anticuchos
 
-Cuy (Guinea Pig)
+Cuy
 
 Pisco Sour
 

@@ -14,7 +14,7 @@ Dell
 
 Dyson
 
-HP (Hewlett-Packard)
+HP
 
 Huawei
 
@@ -50,4 +50,4 @@ Toshiba
 
 Xiaomi
 
-Xbox (Microsoft sub-brand)
+Xbox

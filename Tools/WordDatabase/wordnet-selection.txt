@@ -1,0 +1,282 @@
+# category|WordNet 3.0 noun offset|display name|optional approved spelling(s)
+Mammals|02118176|aardwolf
+Mammals|02439398|okapi
+Mammals|01872401|echidna
+Mammals|01873310|platypus
+Mammals|02509515|coati
+Mammals|02135220|civet
+Mammals|02361337|marmot
+Mammals|02338145|muskrat
+Mammals|02429456|pronghorn
+Mammals|02411206|musk ox
+Mammals|02417914|ibex
+Mammals|02428349|oryx
+Mammals|02421792|dik-dik
+Mammals|02483362|gibbon
+Mammals|02366301|paca
+Mammals|02451415|tayra
+Mammals|01885498|numbat
+Mammals|02132580|grizzly bear
+Mammals|02114712|maned wolf
+Mammals|02509815|red panda
+Mammals|02136452|fossa
+Mammals|01883070|wombat
+Mammals|02365480|capybara
+Mammals|02422106|hartebeest
+Mammals|02074367|dugong
+Mammals|02438580|vicuna
+Mammals|02421449|wildebeest
+Birds|02054502|anhinga
+Birds|02036711|avocet
+Birds|02011460|bittern
+Birds|01519563|cassowary
+Birds|02018027|coot
+Birds|02033561|curlew
+Birds|01843383|toucan
+Birds|02050004|grebe
+Birds|02052775|frigate bird
+Birds|02005790|ibis
+Birds|01829869|hoopoe
+Birds|01520576|kiwi
+Birds|01545574|lyrebird
+Birds|01582220|magpie
+Birds|01835276|nightjar
+Birds|01616086|osprey
+Birds|01796340|ptarmigan
+Birds|01844551|quetzal
+Birds|01824035|roadrunner
+Birds|02006656|spoonbill
+Birds|02043063|tern
+Birds|01603600|waxwing
+Birds|02030996|woodcock
+Birds|01584225|wren
+Birds|01827403|kingfisher
+Birds|02054036|cormorant
+Birds|02024763|lapwing
+Birds|01828556|kookaburra
+Birds|01618503|secretary bird
+Birds|02046442|great auk
+Reptiles|01682714|anole
+Reptiles|01699040|caiman
+Reptiles|01699675|gavial
+Reptiles|01690466|glass lizard
+Reptiles|01681940|horned lizard
+Reptiles|01684133|skink
+Reptiles|01673282|tuatara
+Reptiles|01694709|monitor lizard
+Reptiles|01754533|water moccasin|cottonmouth
+Reptiles|01745484|coral snake
+Reptiles|01692333|gila monster
+Reptiles|01688589|flying lizard
+Reptiles|01663401|sea turtle
+Reptiles|01669191|box turtle
+Reptiles|01678343|chuckwalla
+Reptiles|01735189|garter snake
+Reptiles|01690149|slowworm
+Reptiles|01748906|king cobra
+SeaCreatures|01968897|chambered nautilus
+SeaCreatures|01787835|horseshoe crab
+SeaCreatures|02627292|bluefin tuna
+SeaCreatures|02574910|remora
+SeaCreatures|02656670|ocean sunfish
+SeaCreatures|02321529|sea cucumber
+SeaCreatures|02319095|sea urchin
+SeaCreatures|01787006|sea spider
+SeaCreatures|01990007|mantis shrimp
+SeaCreatures|01986214|hermit crab
+SeaCreatures|02622955|cutlassfish
+SeaCreatures|02643566|lionfish
+SeaCreatures|02527271|moray eel
+SeaCreatures|02067240|sperm whale
+SeaCreatures|02065407|minke whale
+SeaCreatures|02079851|harbor seal
+SeaCreatures|01950731|sea slug
+SeaCreatures|01972131|giant squid
+SeaCreatures|01915700|sea pen
+SeaCreatures|01916481|sea fan
+SeaCreatures|01955084|chiton
+SeaCreatures|01984695|rock lobster
+Insects|02264363|lacewing
+Insects|02269340|caddis fly
+Insects|02266050|dobsonfly
+Insects|02262449|mayfly
+Insects|02270623|silverfish
+Insects|02231487|stick insect
+Insects|02243562|water strider
+Insects|02177972|weevil
+Insects|02229765|mole cricket
+Insects|02272871|earwig
+Insects|02168245|firefly|lightning bug
+Insects|02177506|whirligig beetle
+Insects|02170400|carpet beetle
+Insects|02256656|cicada
+Fruits|07745046|boysenberry
+Fruits|07754451|breadfruit
+Fruits|07766891|medlar
+Fruits|07763792|loquat
+Fruits|07769584|quince
+Fruits|07769731|rambutan
+Fruits|07761309|soursop|guanabana
+Fruits|07764630|tamarind
+Fruits|07763107|feijoa
+Fruits|07749446|kumquat
+Fruits|07746186|persimmon
+Fruits|07744430|gooseberry
+Fruits|07745357|loganberry
+Fruits|07767171|mulberry
+Fruits|07764315|sapodilla
+Fruits|07755929|cantaloupe
+Fruits|07768694|pomegranate
+Fruits|07766173|lychee
+Fruits|07763987|mangosteen
+Fruits|07748574|ugli fruit
+Fruits|07761141|cherimoya
+Fruits|07762740|ackee
+Fruits|07765999|jujube
+Fruits|07746551|carambola|star fruit
+Vegetables|07730708|celeriac|celery root
+Vegetables|07733567|kohlrabi
+Vegetables|07731587|endive
+Vegetables|07731587|escarole
+Vegetables|07732904|watercress
+Vegetables|07713763|mustard greens
+Vegetables|07714188|collard greens
+Vegetables|07736087|rutabaga|swede
+Vegetables|07735404|parsnip
+Vegetables|07723039|leek
+Vegetables|07723177|shallot
+Vegetables|07722485|scallion|green onion|spring onion
+Vegetables|07716358|zucchini|courgette
+Vegetables|07717556|butternut squash
+Vegetables|07717410|acorn squash
+Vegetables|07718747|artichoke
+Vegetables|07733394|okra
+Vegetables|07720277|Swiss chard
+Vegetables|07817871|fennel
+Vegetables|07715407|broccoli rabe
+Vegetables|07719058|Jerusalem artichoke|sunchoke
+Vegetables|07725888|sugar snap pea
+CuisineDishes|07588817|vichyssoise
+CuisineDishes|07586894|minestrone
+CuisineDishes|07587441|chowder
+CuisineDishes|07865484|chow mein
+CuisineDishes|07585906|gumbo
+CuisineDishes|07869611|jambalaya
+CuisineDishes|07591586|bouillabaisse
+CuisineDishes|07937461|couscous
+CuisineDishes|07585758|gazpacho
+CuisineDishes|07701912|matzo ball
+CuisineDishes|07866015|croquette
+CuisineDishes|07611267|flan
+CuisineDishes|07868508|frittata
+CuisineDishes|07873464|pilaf
+CuisineDishes|07849619|raita
+CuisineDishes|07879953|tempura
+CuisineDishes|07876189|sauerkraut
+CuisineDishes|07872593|moussaka
+CuisineDishes|07867164|falafel
+CuisineDishes|07869775|shish kebab
+CuisineDishes|07872748|osso buco
+SweetBakery|07628691|eclair
+SweetBakery|07628328|profiterole
+SweetBakery|07633229|pound cake
+SweetBakery|07608245|marzipan
+SweetBakery|07636534|macaroon
+SweetBakery|07636020|shortbread
+SweetBakery|07631350|fruitcake
+SweetBakery|07636384|gingersnap
+SweetBakery|07685918|pumpernickel
+SweetBakery|07691539|brioche
+SweetBakery|07632037|sponge cake
+SweetBakery|07632240|angel food cake
+SweetBakery|07637178|molasses cookie
+SweetBakery|07612137|pavlova
+SweetBakery|07608339|nougat
+SweetBakery|07599783|toffee
+SweetBakery|07608866|praline
+SweetBakery|07621140|meringue
+SweetBakery|07641699|waffle
+SweetBakery|07639577|cruller
+SweetBakery|07639069|doughnut|donut
+HouseholdItems|03066849|colander
+HouseholdItems|04050933|ramekin|ramequin
+HouseholdItems|04486213|trivet
+HouseholdItems|03056701|coaster
+HouseholdItems|02960903|carafe
+HouseholdItems|02960903|decanter
+HouseholdItems|02805283|baster
+HouseholdItems|04229959|skimmer
+HouseholdItems|03223923|doorstop
+HouseholdItems|04200537|shoehorn
+HouseholdItems|03050864|clothes hamper
+HouseholdItems|04254009|soap dish
+HouseholdItems|04209239|shower curtain
+HouseholdItems|04518132|vacuum flask
+HouseholdItems|04422727|thermos
+HouseholdItems|03051249|clothespin
+HouseholdItems|03259009|dustpan
+HouseholdItems|03970156|plunger
+HouseholdItems|03403643|funnel
+HouseholdItems|04442441|toaster oven
+HouseholdItems|04041069|radiator
+HouseholdItems|03824713|night-light
+HouseholdItems|03914337|pepper mill
+HouseholdItems|04103206|rolling pin
+HouseholdItems|03207630|dish rack
+Electronics|03857828|oscilloscope
+Electronics|03777754|modem
+Electronics|04114844|router
+Electronics|04464615|trackball
+Electronics|03505667|headset
+Electronics|03759954|microphone
+Electronics|03602883|joystick
+Electronics|04569063|webcam
+Electronics|03307037|extension cord
+Electronics|04471632|transistor
+Electronics|02955247|capacitor
+Electronics|03924978|photoelectric cell
+Electronics|03691459|loudspeaker
+Electronics|02705944|amplifier
+Electronics|04393095|tape recorder
+Tools|02763714|awl
+Tools|02682311|adze
+Tools|02758490|gimlet
+Tools|03474779|hacksaw
+Tools|03104019|coping saw
+Tools|04595611|wire stripper
+Tools|03947466|pipe wrench
+Tools|04457910|torque wrench
+Tools|04255346|socket wrench
+Tools|03138344|crowbar
+Tools|03731695|sledgehammer
+Tools|03658858|spirit level
+Tools|03968728|plumb bob
+Tools|03003378|chalk line
+Tools|02939866|caliper
+Tools|03759661|micrometer
+Tools|03488188|handsaw
+Tools|04538552|bench vise
+Tools|04016684|pruning shears
+Tools|02866386|bolt cutter
+Tools|03929202|pickaxe
+Tools|02898269|brick trowel
+IndoorSports|00499263|table tennis
+IndoorSports|00501304|snooker
+IndoorSports|00499924|billiards
+IndoorSports|00501080|pool|pocket billiards
+IndoorSports|00480211|volleyball
+IndoorSports|00447540|wrestling
+IndoorSports|00825773|judo
+IndoorSports|01171644|fencing
+IndoorSports|00480508|badminton
+IndoorSports|00449168|speed skating
+IndoorSports|00448748|figure skating
+IndoorSports|00461611|curling
+OutdoorSports|00466880|croquet
+OutdoorSports|00464478|water polo
+OutdoorSports|00445351|rowing
+OutdoorSports|07462693|steeplechase
+OutdoorSports|07460546|marathon
+OutdoorSports|00449054|skateboarding
+OutdoorSports|00329468|snowboarding
+OutdoorSports|00446980|archery

@@ -1,0 +1,1487 @@
+{
+  "version": 1,
+  "source": "Reviewed selection of Wikidata items",
+  "sourceUrl": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "entries": [
+    {
+      "id": "wikidata:Q99365507",
+      "category": "Actors",
+      "name": "Ayo Edebiri",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q269742",
+      "category": "Actors",
+      "name": "Bae Doona",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q24891605",
+      "category": "Actors",
+      "name": "Bella Ramsey",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q5147723",
+      "category": "Actors",
+      "name": "Colman Domingo",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q245075",
+      "category": "Actors",
+      "name": "Dev Patel",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q313044",
+      "category": "Actors",
+      "name": "Diego Luna",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q179576",
+      "category": "Actors",
+      "name": "Gael García Bernal",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q464712",
+      "category": "Actors",
+      "name": "Golshifteh Farahani",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q150903",
+      "category": "Actors",
+      "name": "Gong Li",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q705522",
+      "category": "Actors",
+      "name": "Hiroyuki Sanada",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q36970",
+      "category": "Actors",
+      "name": "Jackie Chan",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q134895",
+      "category": "Actors",
+      "name": "Javier Bardem",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q21738166",
+      "category": "Actors",
+      "name": "Jenna Ortega",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1411012",
+      "category": "Actors",
+      "name": "Jeremy Allen White",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q3840847",
+      "category": "Actors",
+      "name": "Lupita Nyong'o",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q360531",
+      "category": "Actors",
+      "name": "Mahershala Ali",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q214289",
+      "category": "Actors",
+      "name": "Michelle Yeoh",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q73367368",
+      "category": "Actors",
+      "name": "Paul Mescal",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q14752155",
+      "category": "Actors",
+      "name": "Pedro Pascal",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q39666",
+      "category": "Actors",
+      "name": "Penélope Cruz",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1861917",
+      "category": "Actors",
+      "name": "Riz Ahmed",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q228603",
+      "category": "Actors",
+      "name": "Saoirse Ronan",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q229766",
+      "category": "Actors",
+      "name": "Shohreh Aghdashloo",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q484400",
+      "category": "Actors",
+      "name": "Song Kang-ho",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q379824",
+      "category": "Actors",
+      "name": "Tadanobu Asano",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q319001",
+      "category": "Actors",
+      "name": "Tony Leung",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q189489",
+      "category": "Actors",
+      "name": "Zendaya",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q212801",
+      "category": "Authors",
+      "name": "Arundhati Roy",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q230141",
+      "category": "Authors",
+      "name": "Chimamanda Ngozi Adichie",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q5878",
+      "category": "Authors",
+      "name": "Gabriel García Márquez",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q5646626",
+      "category": "Authors",
+      "name": "Han Kang",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q134798",
+      "category": "Authors",
+      "name": "Haruki Murakami",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q83566",
+      "category": "Authors",
+      "name": "Isabel Allende",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q273210",
+      "category": "Authors",
+      "name": "James Baldwin",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q909",
+      "category": "Authors",
+      "name": "Jorge Luis Borges",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q37060",
+      "category": "Authors",
+      "name": "José Saramago",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q272855",
+      "category": "Authors",
+      "name": "Kazuo Ishiguro",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q607588",
+      "category": "Authors",
+      "name": "Liu Cixin",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q183492",
+      "category": "Authors",
+      "name": "Margaret Atwood",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q47152",
+      "category": "Authors",
+      "name": "Mary Shelley",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q19526",
+      "category": "Authors",
+      "name": "Maya Angelou",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q7176",
+      "category": "Authors",
+      "name": "Naguib Mahfouz",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q302910",
+      "category": "Authors",
+      "name": "Ngũgĩ wa Thiong'o",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q239739",
+      "category": "Authors",
+      "name": "Octavia E. Butler",
+      "aliases": [
+        "Octavia Butler"
+      ]
+    },
+    {
+      "id": "wikidata:Q241248",
+      "category": "Authors",
+      "name": "Orhan Pamuk",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q72334",
+      "category": "Authors",
+      "name": "Toni Morrison",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q102071",
+      "category": "Authors",
+      "name": "Tove Jansson",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q181659",
+      "category": "Authors",
+      "name": "Ursula K. Le Guin",
+      "aliases": [
+        "Ursula Le Guin"
+      ]
+    },
+    {
+      "id": "wikidata:Q41488",
+      "category": "Authors",
+      "name": "Wole Soyinka",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q140052",
+      "category": "Authors",
+      "name": "Zadie Smith",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q26823",
+      "category": "AutomobileBrand",
+      "name": "Abarth",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q26944",
+      "category": "AutomobileBrand",
+      "name": "Alpine",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q27423",
+      "category": "AutomobileBrand",
+      "name": "BYD Auto",
+      "aliases": [
+        "BYD"
+      ]
+    },
+    {
+      "id": "wikidata:Q591001",
+      "category": "AutomobileBrand",
+      "name": "Chery",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q8352675",
+      "category": "AutomobileBrand",
+      "name": "Cupra",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q27460",
+      "category": "AutomobileBrand",
+      "name": "Dacia",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q27511",
+      "category": "AutomobileBrand",
+      "name": "Daihatsu",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q55118127",
+      "category": "AutomobileBrand",
+      "name": "Geely Auto",
+      "aliases": [
+        "Geely"
+      ]
+    },
+    {
+      "id": "wikidata:Q21451523",
+      "category": "AutomobileBrand",
+      "name": "Genesis Motor",
+      "aliases": [
+        "Genesis"
+      ]
+    },
+    {
+      "id": "wikidata:Q65129456",
+      "category": "AutomobileBrand",
+      "name": "Gordon Murray Automotive",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1117001",
+      "category": "AutomobileBrand",
+      "name": "Great Wall Motor",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q29803",
+      "category": "AutomobileBrand",
+      "name": "Isuzu",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q28027517",
+      "category": "AutomobileBrand",
+      "name": "Lucid Motors",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q29921278",
+      "category": "AutomobileBrand",
+      "name": "Nio",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q749239",
+      "category": "AutomobileBrand",
+      "name": "Pagani",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q4047174",
+      "category": "AutomobileBrand",
+      "name": "Polestar",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q7338847",
+      "category": "AutomobileBrand",
+      "name": "Rivian",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q188514",
+      "category": "AutomobileBrand",
+      "name": "Tata Motors",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q29637",
+      "category": "AutomobileBrand",
+      "name": "Škoda Auto",
+      "aliases": [
+        "Škoda"
+      ]
+    },
+    {
+      "id": "wikidata:Q300324",
+      "category": "ClothingBrand",
+      "name": "A Bathing Ape",
+      "aliases": [
+        "BAPE"
+      ]
+    },
+    {
+      "id": "wikidata:Q3271455",
+      "category": "ClothingBrand",
+      "name": "Arc'teryx",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q527877",
+      "category": "ClothingBrand",
+      "name": "Carhartt",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1115170",
+      "category": "ClothingBrand",
+      "name": "Comme des Garçons",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1484081",
+      "category": "ClothingBrand",
+      "name": "G-Star Raw",
+      "aliases": [
+        "G-Star"
+      ]
+    },
+    {
+      "id": "wikidata:Q309031",
+      "category": "ClothingBrand",
+      "name": "Lacoste",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q6702957",
+      "category": "ClothingBrand",
+      "name": "Lululemon Athletica",
+      "aliases": [
+        "Lululemon"
+      ]
+    },
+    {
+      "id": "wikidata:Q1548951",
+      "category": "ClothingBrand",
+      "name": "Moncler",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1660552",
+      "category": "ClothingBrand",
+      "name": "Patagonia",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q137023",
+      "category": "ClothingBrand",
+      "name": "Primark",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q7629175",
+      "category": "ClothingBrand",
+      "name": "Stüssy",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q26070",
+      "category": "ClothingBrand",
+      "name": "Uniqlo",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q28452620",
+      "category": "ElectronicsBrand",
+      "name": "Anker",
+      "aliases": [
+        "Anker Innovations"
+      ]
+    },
+    {
+      "id": "wikidata:Q643271",
+      "category": "ElectronicsBrand",
+      "name": "AOC",
+      "aliases": [
+        "AOC International"
+      ]
+    },
+    {
+      "id": "wikidata:Q700466",
+      "category": "ElectronicsBrand",
+      "name": "Audio-Technica",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q283848",
+      "category": "ElectronicsBrand",
+      "name": "Belkin",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q264997",
+      "category": "ElectronicsBrand",
+      "name": "Beyerdynamic",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q5019402",
+      "category": "ElectronicsBrand",
+      "name": "Fairphone",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q107661386",
+      "category": "ElectronicsBrand",
+      "name": "Framework",
+      "aliases": [
+        "Framework"
+      ]
+    },
+    {
+      "id": "wikidata:Q1892327",
+      "category": "ElectronicsBrand",
+      "name": "Marantz",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q16499972",
+      "category": "ElectronicsBrand",
+      "name": "OnePlus",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1317270",
+      "category": "ElectronicsBrand",
+      "name": "Onkyo",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q7259",
+      "category": "HistoricalFigures",
+      "name": "Ada Lovelace",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q7251",
+      "category": "HistoricalFigures",
+      "name": "Alan Turing",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q8011",
+      "category": "HistoricalFigures",
+      "name": "Avicenna",
+      "aliases": [
+        "Ibn Sina"
+      ]
+    },
+    {
+      "id": "wikidata:Q36450",
+      "category": "HistoricalFigures",
+      "name": "Catherine II of Russia",
+      "aliases": [
+        "Catherine II"
+      ]
+    },
+    {
+      "id": "wikidata:Q211519",
+      "category": "HistoricalFigures",
+      "name": "Emmeline Pankhurst",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q37103",
+      "category": "HistoricalFigures",
+      "name": "Florence Nightingale",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q215562",
+      "category": "HistoricalFigures",
+      "name": "Frederick Douglass",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q102870",
+      "category": "HistoricalFigures",
+      "name": "Harriet Tubman",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q129234",
+      "category": "HistoricalFigures",
+      "name": "Hatshepsut",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q7331",
+      "category": "HistoricalFigures",
+      "name": "Ibn Battuta",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q9294",
+      "category": "HistoricalFigures",
+      "name": "Ibn Khaldun",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q7226",
+      "category": "HistoricalFigures",
+      "name": "Joan of Arc",
+      "aliases": [
+        "Jeanne d'Arc"
+      ]
+    },
+    {
+      "id": "wikidata:Q8958",
+      "category": "HistoricalFigures",
+      "name": "Johannes Gutenberg",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q214910",
+      "category": "HistoricalFigures",
+      "name": "Kamehameha I",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q11740",
+      "category": "HistoricalFigures",
+      "name": "Katherine Johnson",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1001",
+      "category": "HistoricalFigures",
+      "name": "Mahatma Gandhi",
+      "aliases": [
+        "Mohandas Gandhi"
+      ]
+    },
+    {
+      "id": "wikidata:Q309333",
+      "category": "HistoricalFigures",
+      "name": "Mansa Musa",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q160554",
+      "category": "HistoricalFigures",
+      "name": "Mohammad Ali Jinnah",
+      "aliases": [
+        "Jinnah"
+      ]
+    },
+    {
+      "id": "wikidata:Q8023",
+      "category": "HistoricalFigures",
+      "name": "Nelson Mandela",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q9036",
+      "category": "HistoricalFigures",
+      "name": "Nikola Tesla",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q7241",
+      "category": "HistoricalFigures",
+      "name": "Rabindranath Tagore",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q41921",
+      "category": "HistoricalFigures",
+      "name": "Rosa Parks",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q8581",
+      "category": "HistoricalFigures",
+      "name": "Saladin",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q8474",
+      "category": "HistoricalFigures",
+      "name": "Suleiman the Magnificent",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q171977",
+      "category": "HistoricalFigures",
+      "name": "Tokugawa Ieyasu",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q12154",
+      "category": "HistoricalFigures",
+      "name": "Tutankhamun",
+      "aliases": [
+        "King Tut"
+      ]
+    },
+    {
+      "id": "wikidata:Q206763",
+      "category": "IndoorSports",
+      "name": "floorball",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q171401",
+      "category": "IndoorSports",
+      "name": "Futsal",
+      "aliases": [
+        "Indoor Soccer"
+      ]
+    },
+    {
+      "id": "wikidata:Q148636",
+      "category": "IndoorSports",
+      "name": "kabaddi",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q192937",
+      "category": "IndoorSports",
+      "name": "korfball",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q231200",
+      "category": "IndoorSports",
+      "name": "netball",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1582389",
+      "category": "IndoorSports",
+      "name": "padel",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q866224",
+      "category": "IndoorSports",
+      "name": "pickleball",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q754586",
+      "category": "IndoorSports",
+      "name": "racquetball",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q133201",
+      "category": "IndoorSports",
+      "name": "Squash",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q640561",
+      "category": "Movies",
+      "name": "A Separation",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q125422662",
+      "category": "Movies",
+      "name": "All We Imagine as Light",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q117037697",
+      "category": "Movies",
+      "name": "Anatomy of a Fall",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q55436290",
+      "category": "Movies",
+      "name": "Barbie",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q100889636",
+      "category": "Movies",
+      "name": "Decision to Leave",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q107107865",
+      "category": "Movies",
+      "name": "Drive My Car",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q109228991",
+      "category": "Movies",
+      "name": "Dune: Part Two",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q83808444",
+      "category": "Movies",
+      "name": "Everything Everywhere All at Once",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q115053037",
+      "category": "Movies",
+      "name": "Godzilla Minus One",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q65679599",
+      "category": "Movies",
+      "name": "Minari",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q108839994",
+      "category": "Movies",
+      "name": "Oppenheimer",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q116025865",
+      "category": "Movies",
+      "name": "Past Lives",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q108760382",
+      "category": "Movies",
+      "name": "Poor Things",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q27959455",
+      "category": "Movies",
+      "name": "Roma",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q60424165",
+      "category": "Movies",
+      "name": "RRR",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q48765577",
+      "category": "Movies",
+      "name": "Shoplifters",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q76448600",
+      "category": "Movies",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q47482560",
+      "category": "Movies",
+      "name": "The Boy and the Heron",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q60611804",
+      "category": "Movies",
+      "name": "The Farewell",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q112114745",
+      "category": "Movies",
+      "name": "The Holdovers",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q13423399",
+      "category": "Movies",
+      "name": "The Lunchbox",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q115993222",
+      "category": "Movies",
+      "name": "The Zone of Interest",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q20948236",
+      "category": "Movies",
+      "name": "Train to Busan",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q33135384",
+      "category": "OutdoorSports",
+      "name": "bocce",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q876737",
+      "category": "OutdoorSports",
+      "name": "disc golf",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1455",
+      "category": "OutdoorSports",
+      "name": "field hockey",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q185851",
+      "category": "OutdoorSports",
+      "name": "lacrosse",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q29358",
+      "category": "OutdoorSports",
+      "name": "orienteering",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1582389",
+      "category": "OutdoorSports",
+      "name": "padel",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q866224",
+      "category": "OutdoorSports",
+      "name": "pickleball",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q134211",
+      "category": "OutdoorSports",
+      "name": "polo",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q189317",
+      "category": "OutdoorSports",
+      "name": "pétanque",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q171038",
+      "category": "OutdoorSports",
+      "name": "softball",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q244700",
+      "category": "OutdoorSports",
+      "name": "Ultimate",
+      "aliases": [
+        "Ultimate Frisbee"
+      ]
+    },
+    {
+      "id": "wikidata:Q2056628",
+      "category": "PerfumeBrand",
+      "name": "Acqua di Parma",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q2843943",
+      "category": "PerfumeBrand",
+      "name": "Amouage",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q30595852",
+      "category": "PerfumeBrand",
+      "name": "Byredo",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1139471",
+      "category": "PerfumeBrand",
+      "name": "Creed",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1227345",
+      "category": "PerfumeBrand",
+      "name": "Diptyque",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q20724743",
+      "category": "PerfumeBrand",
+      "name": "Jo Malone London",
+      "aliases": [
+        "Jo Malone"
+      ]
+    },
+    {
+      "id": "wikidata:Q29469190",
+      "category": "PerfumeBrand",
+      "name": "Le Labo",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q3365045",
+      "category": "PerfumeBrand",
+      "name": "Molinard",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q3374732",
+      "category": "PerfumeBrand",
+      "name": "Penhaligon's",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q15298319",
+      "category": "PerfumeBrand",
+      "name": "État Libre d'Orange",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q30591057",
+      "category": "ShoesBrand",
+      "name": "Allbirds",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q670764",
+      "category": "ShoesBrand",
+      "name": "Brooks",
+      "aliases": [
+        "Brooks Running"
+      ]
+    },
+    {
+      "id": "wikidata:Q16908664",
+      "category": "ShoesBrand",
+      "name": "Hoka",
+      "aliases": [
+        "Hoka One One"
+      ]
+    },
+    {
+      "id": "wikidata:Q1921997",
+      "category": "ShoesBrand",
+      "name": "Merrell",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q43452713",
+      "category": "ShoesBrand",
+      "name": "On Running",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1687798",
+      "category": "ShoesBrand",
+      "name": "Saucony",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q2945643",
+      "category": "ShoesBrand",
+      "name": "Skechers",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q3555267",
+      "category": "ShoesBrand",
+      "name": "Veja",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q107072019",
+      "category": "TVShows",
+      "name": "Abbott Elementary",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q60462338",
+      "category": "TVShows",
+      "name": "Andor",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q39071378",
+      "category": "TVShows",
+      "name": "Bluey",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q28443710",
+      "category": "TVShows",
+      "name": "Dark",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q47090557",
+      "category": "TVShows",
+      "name": "Derry Girls",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q110118400",
+      "category": "TVShows",
+      "name": "Extraordinary Attorney Woo",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q16868648",
+      "category": "TVShows",
+      "name": "Fleabag",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q39049904",
+      "category": "TVShows",
+      "name": "Killing Eve",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q30947892",
+      "category": "TVShows",
+      "name": "Kingdom",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q29647346",
+      "category": "TVShows",
+      "name": "Money Heist",
+      "aliases": [
+        "La casa de papel"
+      ]
+    },
+    {
+      "id": "wikidata:Q105773177",
+      "category": "TVShows",
+      "name": "Pachinko",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q19657395",
+      "category": "TVShows",
+      "name": "Reply 1988",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q104902493",
+      "category": "TVShows",
+      "name": "Reservation Dogs",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q101096725",
+      "category": "TVShows",
+      "name": "Severance",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q56276181",
+      "category": "TVShows",
+      "name": "Shōgun",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q104880809",
+      "category": "TVShows",
+      "name": "Slow Horses",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q106582931",
+      "category": "TVShows",
+      "name": "Squid Game",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q96407897",
+      "category": "TVShows",
+      "name": "Ted Lasso",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q112761982",
+      "category": "TVShows",
+      "name": "The Bear",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q239672",
+      "category": "TVShows",
+      "name": "The IT Crowd",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q87131973",
+      "category": "TVShows",
+      "name": "The Last of Us",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q478360",
+      "category": "TVShows",
+      "name": "The Wire",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q116149653",
+      "category": "VideoGames",
+      "name": "Animal Well",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q126199700",
+      "category": "VideoGames",
+      "name": "Astro Bot",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q124357469",
+      "category": "VideoGames",
+      "name": "Balatro",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q64441774",
+      "category": "VideoGames",
+      "name": "Baldur's Gate 3",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q28451532",
+      "category": "VideoGames",
+      "name": "Celeste",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q18149495",
+      "category": "VideoGames",
+      "name": "Cuphead",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q30639210",
+      "category": "VideoGames",
+      "name": "Dead Cells",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q71693825",
+      "category": "VideoGames",
+      "name": "Disco Elysium",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q64826862",
+      "category": "VideoGames",
+      "name": "Elden Ring",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q59756366",
+      "category": "VideoGames",
+      "name": "Hades",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q118645527",
+      "category": "VideoGames",
+      "name": "Helldivers 2",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q29300592",
+      "category": "VideoGames",
+      "name": "Hollow Knight",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q105038239",
+      "category": "VideoGames",
+      "name": "It Takes Two",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q17006956",
+      "category": "VideoGames",
+      "name": "Metroid Dread",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q30325568",
+      "category": "VideoGames",
+      "name": "Ori and the Will of the Wisps",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q19631660",
+      "category": "VideoGames",
+      "name": "Outer Wilds",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q279446",
+      "category": "VideoGames",
+      "name": "Portal 2",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q48987695",
+      "category": "VideoGames",
+      "name": "Return of the Obra Dinn",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q108650420",
+      "category": "VideoGames",
+      "name": "Sifu",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q48078440",
+      "category": "VideoGames",
+      "name": "Slay the Spire",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q80533334",
+      "category": "VideoGames",
+      "name": "Spiritfarer",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q23013817",
+      "category": "VideoGames",
+      "name": "Stardew Valley",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q28234671",
+      "category": "VideoGames",
+      "name": "Super Mario Odyssey",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q64577191",
+      "category": "VideoGames",
+      "name": "The Legend of Zelda: Tears of the Kingdom",
+      "aliases": [
+        "Zelda: Tears of the Kingdom",
+        "Tears of the Kingdom"
+      ]
+    },
+    {
+      "id": "wikidata:Q110726215",
+      "category": "VideoGames",
+      "name": "Vampire Survivors",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q663300",
+      "category": "WatchesBrand",
+      "name": "Bulova",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1368019",
+      "category": "WatchesBrand",
+      "name": "Citizen Watch",
+      "aliases": [
+        "Citizen"
+      ]
+    },
+    {
+      "id": "wikidata:Q658789",
+      "category": "WatchesBrand",
+      "name": "Garmin",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q11300325",
+      "category": "WatchesBrand",
+      "name": "Grand Seiko",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1573565",
+      "category": "WatchesBrand",
+      "name": "Hamilton",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q560976",
+      "category": "WatchesBrand",
+      "name": "Junghans",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q883395",
+      "category": "WatchesBrand",
+      "name": "Nomos Glashütte",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1771114",
+      "category": "WatchesBrand",
+      "name": "Orient Watch Company",
+      "aliases": [
+        "Orient"
+      ]
+    },
+    {
+      "id": "wikidata:Q573422",
+      "category": "WatchesBrand",
+      "name": "Swatch",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q1644618",
+      "category": "WatchesBrand",
+      "name": "Timex",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q659530",
+      "category": "WatchesBrand",
+      "name": "Tissot",
+      "aliases": []
+    },
+    {
+      "id": "wikidata:Q3541852",
+      "category": "WatchesBrand",
+      "name": "Tudor Watches",
+      "aliases": [
+        "Tudor"
+      ]
+    }
+  ]
+}

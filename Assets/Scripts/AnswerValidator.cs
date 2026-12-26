@@ -30,97 +30,43 @@ public class AnswerValidator : MonoBehaviour
     }
 
     public void ValidateAndScoreAnswers(RoundData roundData)
-{
-    Debug.Log($"<color=cyan>========== VALIDATING ANSWERS (Letter: {AlphabetManager.GetSelectedLetter()}) ==========</color>");
-
-    foreach (Category category in System.Enum.GetValues(typeof(Category)))
     {
-        if (!roundData.allAnswers.ContainsKey(category))
-            continue;
-
-        List<PlayerAnswer> categoryAnswers = roundData.allAnswers[category];
-
-        Debug.Log($"<color=yellow>----- Category: {category} -----</color>");
-
-        Dictionary<string, List<PlayerAnswer>> answerGroups = new Dictionary<string, List<PlayerAnswer>>();
-
-        foreach (PlayerAnswer answer in categoryAnswers)
+        var database = WordDatabase.Instance;
+        foreach (var categoryAnswers in roundData.allAnswers)
         {
-            if (string.IsNullOrWhiteSpace(answer.answer))
+            var category = categoryAnswers.Key;
+            var answerGroups = new Dictionary<string, List<PlayerAnswer>>();
+            foreach (var answer in categoryAnswers.Value)
             {
-                answer.answerType = AnswerType.Invalid;
-                answer.score = INVALID_ANSWER_SCORE;
-                Debug.Log($"[{answer.playerName}] Empty answer → Invalid ({INVALID_ANSWER_SCORE} points)");
-                continue;
-            }
-
-            string normalizedAnswer = answer.answer.Trim().ToLower();
-            Debug.Log($"[{answer.playerName}] Raw: '{answer.answer}' | Normalized: '{normalizedAnswer}'");
-
-            // NEW: Check if answer starts with selected letter
-            if (!AlphabetManager.StartsWithSelectedLetter(answer.answer))
-            {
-                answer.answerType = AnswerType.Invalid;
-                answer.score = INVALID_ANSWER_SCORE;
-                Debug.Log($"<color=red>[{answer.playerName}] '{answer.answer}' → {INVALID_ANSWER_SCORE} points (WRONG STARTING LETTER)</color>");
-                continue;
-            }
-
-            if (!answerGroups.ContainsKey(normalizedAnswer))
-            {
-                answerGroups[normalizedAnswer] = new List<PlayerAnswer>();
-            }
-            answerGroups[normalizedAnswer].Add(answer);
-        }
-
-        foreach (var group in answerGroups)
-        {
-            string normalizedAnswer = group.Key;
-            List<PlayerAnswer> answersWithSameName = group.Value;
-            bool isSameAsOpponent = answersWithSameName.Count > 1;
-
-            Debug.Log($"\nProcessing answer: '{normalizedAnswer}' (submitted by {answersWithSameName.Count} player(s))");
-
-            bool inDatabase = WordDatabase.Instance.IsValidWord(category, normalizedAnswer);
-            Debug.Log($"Database check for '{normalizedAnswer}' → {(inDatabase ? "FOUND" : "NOT FOUND")}");
-
-            foreach (PlayerAnswer answer in answersWithSameName)
-            {
-                int score;
-
-                if (!inDatabase)
+                if (!AlphabetManager.StartsWithSelectedLetter(answer.answer) ||
+                    !database.TryResolveAnswer(category, answer.answer, out string answerId))
                 {
-                    score = INVALID_ANSWER_SCORE;
                     answer.answerType = AnswerType.Invalid;
-                    Debug.Log($"<color=red>[{answer.playerName}] '{normalizedAnswer}' → {score} points (NOT IN DATABASE)</color>");
-                }
-                else if (isSameAsOpponent)
-                {
-                    score = SAME_ANSWER_SCORE;
-                    answer.answerType = AnswerType.Shared;
-                    Debug.Log($"<color=yellow>[{answer.playerName}] '{normalizedAnswer}' → {score} points (SAME AS OPPONENT)</color>");
-                }
-                else
-                {
-                    score = DIFFERENT_ANSWER_SCORE;
-                    answer.answerType = AnswerType.Unique;
-                    Debug.Log($"<color=lime>[{answer.playerName}] '{normalizedAnswer}' → {score} points (DIFFERENT FROM OPPONENT)</color>");
+                    answer.score = INVALID_ANSWER_SCORE;
+                    continue;
                 }
 
-                answer.score = score;
+                if (!answerGroups.TryGetValue(answerId, out var matches))
+                {
+                    matches = new List<PlayerAnswer>();
+                    answerGroups.Add(answerId, matches);
+                }
+                matches.Add(answer);
+            }
+
+            foreach (var matches in answerGroups.Values)
+            {
+                bool shared = matches.Count > 1;
+                foreach (var answer in matches)
+                {
+                    answer.score = shared ? SAME_ANSWER_SCORE : DIFFERENT_ANSWER_SCORE;
+                    answer.answerType = shared ? AnswerType.Shared : AnswerType.Unique;
+                }
             }
         }
-    }
 
-    CalculateRoundScores(roundData);
-    
-    Debug.Log($"<color=cyan>========== FINAL SCORES ==========</color>");
-    foreach (var kvp in roundData.playerScores)
-    {
-        Debug.Log($"<color=lime>{kvp.Key}: {kvp.Value} points</color>");
+        CalculateRoundScores(roundData);
     }
-}
-
 
     private void CalculateRoundScores(RoundData roundData)
     {

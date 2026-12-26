@@ -9,22 +9,32 @@ Attic Ladder
 Baby Monitor
 Backpack
 Baking Sheet
-Ball (Sports)
+Ball
 Bar Stool
 Basin
 Bath Mat
 Bathtub
 Batteries
-Bed (or Bed Frame)
-Bedside Table (or Nightstand)
-Bedding (Sheets, Blanket, Duvet)
+Bed
+
+Bed Frame
+Bedside Table
+Bedding
+
+Sheets
+
+Blanket
+
+Duvet
 Blender
 Bookcase
 Bowl
-Box (Storage)
+Storage Box
+
+Box
 Broom
 Bucket
-Bulb (Light Bulb)
+Light Bulb
 Cabinet
 Calculator
 Can Opener
@@ -41,7 +51,7 @@ Cooking Oil
 Corkscrew
 Curtain
 Cushion
-Cutlery (Forks, Knives, Spoons)
+Cutlery
 Cutting Board
 Desk
 Dining Table
@@ -49,14 +59,18 @@ Dish Soap
 Dish Rack
 Dishcloth
 Dishwasher
-Dresser (or Chest of Drawers)
-Dustbin (or Trash Can)
+Dresser
+Dustbin
 Duster
-Drying Rack (for clothes)
+Drying Rack
 Electric Kettle
 Espresso Machine
 Extension Cord
-Fan (Ceiling or Portable)
+Fan
+
+Ceiling Fan
+
+Portable Fan
 Filing Cabinet
 Fire Extinguisher
 First-Aid Kit
@@ -66,20 +80,24 @@ Freezer
 Frying Pan
 Funnel
 Garbage Bags
-Glass (Drinking Vessel)
-Gloves (Cleaning or Oven)
+Drinking Glass
+
+Glass
+Cleaning Gloves
+
+Oven Gloves
 Grater
-Grill (Barbecue)
+Grill
 Hair Dryer
 Hammer
 Hand Soap
 Headphones
-Hose (Garden)
+Garden Hose
 Humidifier
 Ice Cube Tray
-Iron (Clothes Iron)
+Clothes Iron
 Ironing Board
-Jar (Storage)
+Jar
 Juicer
 Jumper Cables
 Key
@@ -89,16 +107,22 @@ Ladder
 Lamp
 Laptop
 Laundry Basket
-Loofah (or Bath Sponge)
+Loofah
+
+Bath Sponge
 Mattress
 Measuring Cup
 Microwave Oven
 Mirror
-Mixer (Hand or Stand)
+Mixer
+
+Hand Mixer
+
+Stand Mixer
 Mop
 Mug
 Nail Clippers
-Napkin (Cloth or Paper)
+Napkin
 Nightlight
 Notebook
 Outdoor Furniture
@@ -126,7 +150,11 @@ Rolling Pin
 Router
 Ruler
 Salt Shaker
-Scale (Kitchen or Bathroom)
+Scale
+
+Kitchen Scale
+
+Bathroom Scale
 Scissors
 Screwdriver
 Shampoo
@@ -140,7 +168,9 @@ Spice Rack
 Spatula
 Sponge
 Stapler
-Storage Container (Food)
+Food Storage Container
+
+Storage Container
 Stove
 Strainers
 Surge Protector
@@ -155,9 +185,15 @@ Toaster
 Toothbrush
 Toothpaste
 Toolbox
-Towel (Bath or Hand)
-Trash Can (or Dustbin)
-Trivet (Hot Pad)
+Towel
+
+Bath Towel
+
+Hand Towel
+Trash Can
+Trivet
+
+Hot Pad
 Umbrella
 Utensil Holder
 Vacuum Cleaner
@@ -172,9 +208,11 @@ Water Filter
 Whisk
 Window Blinds
 Wrench
-Xylophone (If a musical item is in the house)
+Xylophone
 Yardstick
 Yoga Mat
-Ziploc Bags (or other Reclosable Bags)
+Ziploc Bags
+
+Resealable Bags
 Zester
 

@@ -2,25 +2,31 @@ American Football
 
 Archery
 
-Athletics (Track and Field events like running, jumping, throwing)
+Athletics
 
-Association Football (Soccer)
+Association Football
 
 Australian Rules Football
 
 Baseball
 
-Basketball (Outdoor Courts)
+Basketball
 
 Beach Volleyball
 
-Canoeing/Kayaking
+Canoeing
+
+Kayaking
 
 Cricket
 
-Cycling (Road, Mountain Biking, BMX)
+Cycling
 
-Equestrian Sports (Horse Riding)
+Mountain Biking
+
+BMX
+
+Equestrian Sports
 
 Field Hockey
 
@@ -30,27 +36,37 @@ Gaelic Football
 
 Golf
 
-Handball (Field/Beach variants)
+Handball
 
 Lacrosse
 
-Marathon Swimming (Open Water)
+Marathon Swimming
 
-Motorsport (various forms)
+Motorsport
 
 Polo
 
-Rock Climbing (Natural)
+Rock Climbing
 
 Rowing
 
-Rugby (Union and League)
+Rugby
 
-Sailing/Yachting
+Rugby Union
+
+Rugby League
+
+Sailing
+
+Yachting
 
 Skateboarding
 
-Skiing (Alpine, Cross-Country, etc.)
+Skiing
+
+Alpine Skiing
+
+Cross-Country Skiing
 
 Snowboarding
 
@@ -58,7 +74,7 @@ Softball
 
 Surfing
 
-Swimming (Outdoor Pools or Open Water)
+Swimming
 
 Tennis
 
