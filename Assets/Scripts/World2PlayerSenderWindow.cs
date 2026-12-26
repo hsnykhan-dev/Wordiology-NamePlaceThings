@@ -1,8 +1,6 @@
-using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using Photon.Pun;
 
 public class World2PlayerSenderWindow : MonoBehaviour
 {
@@ -144,59 +142,8 @@ public class World2PlayerSenderWindow : MonoBehaviour
         }
         
         Debug.Log($"<color=lime>✓ WORLD CHALLENGER: Acceptor joined, showing both profiles</color>");
-        
-        StartCoroutine(WaitAndStartMatch());
     }
-    
-    private IEnumerator WaitAndStartMatch()
-    {
-        Debug.Log($"<color=cyan>⏳ WORLD CHALLENGER: Waiting to join match room...</color>");
-        
-        // Wait for challenger to be in the match room (not GLOBAL_LOBBY)
-        float timeout = 10f;
-        float elapsed = 0f;
-        while (elapsed < timeout)
-        {
-            if (PhotonNetwork.InRoom && 
-                PhotonNetwork.CurrentRoom != null && 
-                PhotonNetwork.CurrentRoom.Name != "GLOBAL_LOBBY" &&
-                PhotonNetwork.IsMasterClient)
-            {
-                Debug.Log($"<color=lime>✓ WORLD CHALLENGER: Now in match room {PhotonNetwork.CurrentRoom.Name}, setting MatchStartTime...</color>");
-                break;
-            }
-            
-            yield return new WaitForSeconds(0.2f);
-            elapsed += 0.2f;
-        }
-        
-        if (elapsed >= timeout)
-        {
-            Debug.LogError($"<color=red>❌ WORLD CHALLENGER: Timeout waiting to join match room!</color>");
-            HideWindow();
-            yield break;
-        }
-        
-        // Now set the match start time
-        double matchStartTime = PhotonNetwork.Time + 2.0;
-        
-        ExitGames.Client.Photon.Hashtable props = new ExitGames.Client.Photon.Hashtable
-        {
-            { "MatchStartTime", matchStartTime }
-        };
-        
-        PhotonNetwork.CurrentRoom.SetCustomProperties(props);
-        
-        Debug.Log($"<color=cyan>⏱️ WORLD CHALLENGER: Set MatchStartTime = {matchStartTime}</color>");
-        
-        yield return new WaitForSeconds(2f);
-        
-        HideWindow();
-        
-        Debug.Log("<color=lime>✓ WORLD CHALLENGER: Loading Loading Screen scene...</color>");
-        UnityEngine.SceneManagement.SceneManager.LoadScene("Loading Screen");
-    }
-    
+
     private void OnCloseClicked()
     {
         if (!isWaitingForAcceptor)

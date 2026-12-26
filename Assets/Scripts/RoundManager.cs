@@ -288,6 +288,16 @@ public class RoundManager : MonoBehaviour
         // can attribute scores correctly, regardless of display name fallbacks.
         currentRoundData.localPlayerName = playerName;
 
+        if (IsOnlineRound)
+        {
+            foreach (Category category in DifficultySettings.GetCurrentCategories())
+            {
+                string answer = playerAnswers.TryGetValue(category, out string submitted) ? submitted : string.Empty;
+                currentRoundData.AddAnswer(new PlayerAnswer(playerName, category, answer));
+            }
+            return;
+        }
+
         foreach (var kvp in playerAnswers)
         {
             PlayerAnswer playerAnswer = new PlayerAnswer(playerName, kvp.Key, kvp.Value);

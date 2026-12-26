@@ -315,7 +315,8 @@ public class PhotonFriendInviteManager : MonoBehaviourPunCallbacks
         PhotonMatchStateController.Instance?.SenderCreateMatchRoom(
             invite.receiverId,
             ParseDifficulty(invite.difficulty),
-            invite.playerCount
+            invite.playerCount,
+            invite.matchId
         );
     }
     

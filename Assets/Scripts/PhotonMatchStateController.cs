@@ -48,11 +48,9 @@ public class PhotonMatchStateController : MonoBehaviourPunCallbacks
     public string GetCurrentMatchId() => currentMatchId;
     public string GetCurrentDifficulty() => currentDifficulty;
     
-    public void SenderCreateMatchRoom(string friendPlayFabId, GameDifficulty difficulty, int playerCount)
+    public void SenderCreateMatchRoom(string friendPlayFabId, GameDifficulty difficulty, int playerCount, string roomName)
     {
         Debug.Log($"<color=cyan>═══ SENDER: Creating match room for {friendPlayFabId} ═══</color>");
-        
-        string roomName = PlayerPrefs.GetString("MatchId", "Match_" + Guid.NewGuid().ToString());
         
         currentMatchId = roomName;
         currentDifficulty = difficulty.ToString();
@@ -171,7 +169,7 @@ public class PhotonMatchStateController : MonoBehaviourPunCallbacks
             // For World matches, can auto-start when all players join
             bool isFriendMatch = roomName.StartsWith("Friend_");
             
-            if (!isFriendMatch && PhotonNetwork.CurrentRoom.PlayerCount >= 2)
+            if (!isFriendMatch && PhotonNetwork.CurrentRoom.PlayerCount == PhotonNetwork.CurrentRoom.MaxPlayers)
             {
                 Debug.Log("<color=lime>👥 World match: Receiver already in room! Setting state immediately...</color>");
                 SetMatchState(MatchState.InviteAccepted);
@@ -247,7 +245,7 @@ public class PhotonMatchStateController : MonoBehaviourPunCallbacks
         string roomName = PhotonNetwork.CurrentRoom.Name;
         bool isWorldMatch = roomName.StartsWith("World") || roomName.StartsWith("WorldMatch_");
         
-        if (isWorldMatch && PhotonNetwork.CurrentRoom.PlayerCount >= 2)
+        if (isWorldMatch && PhotonNetwork.CurrentRoom.PlayerCount == PhotonNetwork.CurrentRoom.MaxPlayers)
         {
             Debug.Log($"<color=lime>🌍 WORLD MATCH: Receiver joined! Generating game data...</color>");
             SetMatchState(MatchState.InviteAccepted);
@@ -300,6 +298,10 @@ public class PhotonMatchStateController : MonoBehaviourPunCallbacks
 public override void OnPlayerLeftRoom(Photon.Realtime.Player otherPlayer)
 {
     base.OnPlayerLeftRoom(otherPlayer);
+
+    if (PhotonNetwork.CurrentRoom == null ||
+        !PhotonNetwork.CurrentRoom.Name.StartsWith("Friend_", StringComparison.Ordinal))
+        return;
     
     Debug.Log($"<color=yellow>Player left room: {otherPlayer.NickName}</color>");
     
@@ -354,28 +356,6 @@ public override void OnPlayerLeftRoom(Photon.Realtime.Player otherPlayer)
             Debug.Log($"<color=cyan>  📦 Property changed: {key} = {propertiesThatChanged[key]}</color>");
         }
         
-        // CHECK FOR WORLD MATCH START (MatchStartTime property)
-        if (propertiesThatChanged.ContainsKey("MatchStartTime"))
-        {
-            double matchStartTime = (double)propertiesThatChanged["MatchStartTime"];
-            double currentTime = PhotonNetwork.Time;
-            float delay = (float)(matchStartTime - currentTime);
-            
-            Debug.Log($"<color=lime>🌍 WORLD MATCH: MatchStartTime detected! Delay: {delay:F2}s</color>");
-            
-            if (delay > 0)
-            {
-                Debug.Log($"<color=cyan>⏳ Waiting {delay:F2}s before loading...</color>");
-                StartCoroutine(WaitAndLoadMatch(delay));
-            }
-            else
-            {
-                Debug.Log("<color=cyan>⏳ Loading match immediately...</color>");
-                LoadMatchScene();
-            }
-            return;
-        }
-        
         if (propertiesThatChanged.ContainsKey(MATCH_STATE_KEY))
         {
             int stateValue = (int)propertiesThatChanged[MATCH_STATE_KEY];
@@ -395,25 +375,14 @@ public override void OnPlayerLeftRoom(Photon.Realtime.Player otherPlayer)
         }
     }
     
-    private IEnumerator WaitAndLoadMatch(float delay)
-    {
-        yield return new WaitForSeconds(delay);
-        LoadMatchScene();
-    }
-    
-    private void LoadMatchScene()
-    {
-        Debug.Log("<color=lime>✓✓✓ Loading match scene (Loading Screen)...</color>");
-        SceneManager.LoadScene("Loading Screen");
-    }
-    
     public override void OnMasterClientSwitched(Player newMasterClient)
     {
         base.OnMasterClientSwitched(newMasterClient);
         
         Debug.Log($"<color=orange>👑 PhotonMatchStateController: Master switched to {newMasterClient.NickName}, Am I Master? {PhotonNetwork.IsMasterClient}</color>");
         
-        if (PhotonNetwork.IsMasterClient && PhotonNetwork.CurrentRoom != null)
+        if (PhotonNetwork.IsMasterClient && PhotonNetwork.CurrentRoom != null &&
+            PhotonNetwork.CurrentRoom.Name.StartsWith("Friend_", StringComparison.Ordinal))
         {
             int playerCount = PhotonNetwork.CurrentRoom.PlayerCount;
             
@@ -513,10 +482,10 @@ public override void OnPlayerLeftRoom(Photon.Realtime.Player otherPlayer)
             return;
         }
         
-        if (string.IsNullOrEmpty(currentDifficulty) && PhotonNetwork.CurrentRoom.CustomProperties.ContainsKey(DIFFICULTY_KEY))
+        if (PhotonNetwork.CurrentRoom.CustomProperties.TryGetValue(DIFFICULTY_KEY, out object difficultyValue) &&
+            difficultyValue is string roomDifficulty)
         {
-            currentDifficulty = PhotonNetwork.CurrentRoom.CustomProperties[DIFFICULTY_KEY].ToString();
-            Debug.Log($"<color=yellow>⚠ MASTER: currentDifficulty was empty, read from room: {currentDifficulty}</color>");
+            currentDifficulty = roomDifficulty;
         }
         
         isGeneratingGameData = true;
@@ -843,6 +812,9 @@ private IEnumerator GenerateAndSyncGameData(GameDifficulty difficulty)
     private void HandleLoading()
     {
         Debug.Log($"<color=lime>🎬 BOTH: Loading screen starting... IsMaster={PhotonNetwork.IsMasterClient}</color>");
+
+        World2PlayerSenderWindow.Instance?.HideWindow();
+        World2PlayerReceiverWindow.Instance?.HideWindow();
         
         // Close receiver waiting UI if it's open
         if (FriendReceiverWaitingUI.Instance != null)

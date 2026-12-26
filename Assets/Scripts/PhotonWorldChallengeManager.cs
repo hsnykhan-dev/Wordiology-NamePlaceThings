@@ -355,7 +355,7 @@ public class PhotonWorldChallengeManager : MonoBehaviourPunCallbacks
                     
                     if (acceptedChallenge.playerCount == 2 && World2PlayerSenderWindow.Instance != null)
                     {
-                        World2PlayerSenderWindow.Instance.OnAcceptorAccepted(acceptedChallenge);
+                        World2PlayerSenderWindow.Instance.OnAcceptorAccepted(challenge);
                     }
                     
                     if (PhotonNetwork.InRoom && PhotonNetwork.CurrentRoom.Name == GLOBAL_LOBBY_ROOM_NAME)

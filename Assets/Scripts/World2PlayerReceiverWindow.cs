@@ -1,11 +1,8 @@
-using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using Photon.Pun;
-using Photon.Realtime;
 
-public class World2PlayerReceiverWindow : MonoBehaviourPunCallbacks
+public class World2PlayerReceiverWindow : MonoBehaviour
 {
     public static World2PlayerReceiverWindow Instance { get; private set; }
     
@@ -23,8 +20,6 @@ public class World2PlayerReceiverWindow : MonoBehaviourPunCallbacks
     [SerializeField] private TextMeshProUGUI challengerUsernameText;
     [SerializeField] private TextMeshProUGUI challengerRankText;
     
-    private WorldChallenge currentChallenge;
-    private bool isWaitingForSync = true;
     
     private void Awake()
     {
@@ -55,8 +50,6 @@ public class World2PlayerReceiverWindow : MonoBehaviourPunCallbacks
             return;
         }
         
-        currentChallenge = challenge;
-        isWaitingForSync = true;
         
         if (acceptorUsernameText != null)
         {
@@ -103,63 +96,10 @@ public class World2PlayerReceiverWindow : MonoBehaviourPunCallbacks
         }
         
         Debug.Log($"<color=lime>✓ WORLD ACCEPTOR: Match ready window shown for challenge {challenge.challengeId}</color>");
-        
-        StartCoroutine(WaitForMatchStart());
     }
-    
-    private IEnumerator WaitForMatchStart()
-    {
-        float timeout = 10f;
-        float elapsed = 0f;
-        
-        while (isWaitingForSync && elapsed < timeout)
-        {
-            if (PhotonNetwork.CurrentRoom != null && PhotonNetwork.CurrentRoom.CustomProperties.ContainsKey("MatchStartTime"))
-            {
-                double matchStartTime = (double)PhotonNetwork.CurrentRoom.CustomProperties["MatchStartTime"];
-                double currentTime = PhotonNetwork.Time;
-                float delay = (float)(matchStartTime - currentTime);
-                
-                if (delay > 0)
-                {
-                    Debug.Log($"<color=cyan>⏱️ WORLD ACCEPTOR: Waiting {delay:F2}s for match start</color>");
-                    yield return new WaitForSeconds(delay);
-                }
-                
-                isWaitingForSync = false;
-                break;
-            }
-            
-            yield return new WaitForSeconds(0.1f);
-            elapsed += 0.1f;
-        }
-        
-        if (elapsed >= timeout)
-        {
-            Debug.LogWarning("⚠️ WORLD ACCEPTOR: Timeout waiting for MatchStartTime, proceeding anyway");
-            yield return new WaitForSeconds(2f);
-        }
-        
-        HideWindow();
-        
-        Debug.Log("<color=lime>✓ WORLD ACCEPTOR: Loading Loading Screen scene...</color>");
-        UnityEngine.SceneManagement.SceneManager.LoadScene("Loading Screen");
-    }
-    
-    public override void OnRoomPropertiesUpdate(ExitGames.Client.Photon.Hashtable propertiesThatChanged)
-    {
-        base.OnRoomPropertiesUpdate(propertiesThatChanged);
-        
-        if (propertiesThatChanged.ContainsKey("MatchStartTime"))
-        {
-            Debug.Log("<color=cyan>🔔 WORLD ACCEPTOR: MatchStartTime property received</color>");
-        }
-    }
-    
+
     public void HideWindow()
     {
-        currentChallenge = null;
-        isWaitingForSync = false;
         
         if (windowPanel != null)
         {

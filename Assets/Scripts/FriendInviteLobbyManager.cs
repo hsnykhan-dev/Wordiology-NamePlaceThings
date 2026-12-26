@@ -128,7 +128,8 @@ public class FriendInviteLobbyManager : MonoBehaviour
         PhotonMatchStateController.Instance.SenderCreateMatchRoom(
             PlayFabAuthManager.Instance.PlayFabId,
             difficulty,
-            playerCount
+            playerCount,
+            roomName
         );
         
         Debug.Log($"<color=cyan>✓ Room creation initiated. Friends can now join {roomName}</color>");
@@ -211,6 +212,13 @@ public class FriendInviteLobbyManager : MonoBehaviour
     
     private void OnInviteFriendClicked(UserPublicProfile friend)
     {
+        if (currentInvite == null || !Photon.Pun.PhotonNetwork.InRoom ||
+            Photon.Pun.PhotonNetwork.CurrentRoom.Name != currentInvite.matchId)
+        {
+            Debug.LogWarning("The Friend room is still opening. Try sending the invite again once it is ready.");
+            return;
+        }
+
         if (invitedFriendIds.Contains(friend.userId))
         {
             Debug.LogWarning($"{friend.username} already invited!");

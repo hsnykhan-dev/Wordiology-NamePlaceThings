@@ -89,11 +89,11 @@ public class PlayFabInviteManager : MonoBehaviour
         };
         
         PlayFabClientAPI.UpdateUserData(request,
-            result => OnInviteSent(invite, difficulty, playerCount),
+            result => OnInviteSent(invite, difficulty, playerCount, !string.IsNullOrEmpty(existingRoomName)),
             error => OnInviteSendError(error, friend.username));
     }
     
-    private void OnInviteSent(GameInvite invite, GameDifficulty difficulty, int playerCount)
+    private void OnInviteSent(GameInvite invite, GameDifficulty difficulty, int playerCount, bool roomAlreadyCreated)
     {
         Debug.Log($"<color=lime>✓ Invite sent! RoomName={invite.roomName}</color>");
         
@@ -107,6 +107,9 @@ public class PlayFabInviteManager : MonoBehaviour
         PlayerPrefs.Save();
         
         StartCoroutine(InviteTimeoutCoroutine(invite));
+
+        if (roomAlreadyCreated)
+            return;
         
         if (PhotonNetwork.InRoom && PhotonNetwork.CurrentRoom.Name == "GLOBAL_LOBBY")
         {
@@ -181,7 +184,7 @@ public class PlayFabInviteManager : MonoBehaviour
         
         if (PhotonMatchStateController.Instance != null)
         {
-            PhotonMatchStateController.Instance.SenderCreateMatchRoom(opponentId, difficulty, playerCount);
+            PhotonMatchStateController.Instance.SenderCreateMatchRoom(opponentId, difficulty, playerCount, roomName);
         }
         else
         {

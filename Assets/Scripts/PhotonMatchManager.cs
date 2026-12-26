@@ -177,7 +177,7 @@ public void JoinMatchByRoomName(string roomName)
     {
         string roomName = PhotonNetwork.CurrentRoom.Name;
     
-        if (roomName == "GlobalLobby")
+        if (roomName == "GLOBAL_LOBBY" || roomName == "GlobalLobby")
         {
             Debug.Log("<color=cyan>In lobby - waiting for match...</color>");
             currentMatch = null;
