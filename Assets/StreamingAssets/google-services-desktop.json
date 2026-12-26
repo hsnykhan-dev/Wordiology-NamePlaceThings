@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "312506619056",
+    "firebase_url": "https://name-place-thing-3193f-default-rtdb.firebaseio.com",
+    "project_id": "name-place-thing-3193f",
+    "storage_bucket": "name-place-thing-3193f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312506619056:android:18434e85607a927839d775",
+        "android_client_info": {
+          "package_name": "com.thosegames.nameplacethingv1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "312506619056-ega5co51ad00jcfd20j0ruvb3o2no89j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDrvOyRuKUx7tx_L31VmVEhR5qQAH-JaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "312506619056-ega5co51ad00jcfd20j0ruvb3o2no89j.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "312506619056-qhcih1i9sua52j70bn070cs0ap57aq8l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.thosegames.nameplacethingv1"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

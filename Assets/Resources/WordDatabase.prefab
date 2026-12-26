@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &450350361486265364
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2540812392559392065}
+  - component: {fileID: 4185532626376486853}
+  m_Layer: 0
+  m_Name: WordDatabase
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2540812392559392065
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450350361486265364}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -331.8239, y: 1081.6482, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4185532626376486853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450350361486265364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c0063ae86223e144be41f9a52334bb2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WordDatabase
+  anyNameDatabase: {fileID: 4900000, guid: 174647ccac72b564483c6b7a48fc060f, type: 3}
+  historicalFiguresDatabase: {fileID: 4900000, guid: 36a543efab043bf4bb4e153ced5d69fe, type: 3}
+  politiciansDatabase: {fileID: 4900000, guid: 61ea627621d392b468b14ed61492b667, type: 3}
+  authorsDatabase: {fileID: 0}
+  youtubersDatabase: {fileID: 0}
+  athletesDatabase: {fileID: 4900000, guid: 3bf246cfa8825a441ae8148890d88a17, type: 3}
+  influencersDatabase: {fileID: 0}
+  actorsActressesDatabase: {fileID: 0}
+  directorsDatabase: {fileID: 0}
+  musiciansDatabase: {fileID: 0}
+  citiesDatabase: {fileID: 4900000, guid: 28aee392698b2664d9b6f9c5994faba9, type: 3}
+  countriesDatabase: {fileID: 4900000, guid: 8850298e3df39f244bd46e9628ae31fa, type: 3}
+  landmarksDatabase: {fileID: 4900000, guid: 1e3394529073705418ba8b097f04c1fc, type: 3}
+  riversDatabase: {fileID: 4900000, guid: c1a5b510c9cbbfe41acb0b849250cb41, type: 3}
+  mountainsDatabase: {fileID: 4900000, guid: 00588de66d10c9f4b947e2b1f5f4dd08, type: 3}
+  fruitsDatabase: {fileID: 4900000, guid: 54a8a9027d5e84f41b833bd266b415f5, type: 3}
+  vegetablesDatabase: {fileID: 4900000, guid: ad3a3b3298958d841b93ddd224b1a163, type: 3}
+  cuisineDishesDatabase: {fileID: 4900000, guid: 559ece22d68d7f04ea712fbf26149129, type: 3}
+  sweetBakeryDatabase: {fileID: 4900000, guid: 65df413ca3b8d9a4db8fb3ceb21ccd02, type: 3}
+  drinksDatabase: {fileID: 0}
+  dessertsDatabase: {fileID: 0}
+  spicesDatabase: {fileID: 4900000, guid: dffd4d5a51af78c43af786f11328f991, type: 3}
+  stationeryDatabase: {fileID: 0}
+  householdDatabase: {fileID: 4900000, guid: 9c9edccb0ad70124ba64b235092c7654, type: 3}
+  electronicsDatabase: {fileID: 0}
+  toolsDatabase: {fileID: 0}
+  furnitureDatabase: {fileID: 0}
+  vehiclesDatabase: {fileID: 0}
+  kitchenwareDatabase: {fileID: 0}
+  entertainmentDatabase: {fileID: 4900000, guid: abf7f4bfc82642340b134478ba16ca08, type: 3}
+  moviesDatabase: {fileID: 0}
+  tvShowsDatabase: {fileID: 0}
+  famousCharactersDatabase: {fileID: 0}
+  mammalsDatabase: {fileID: 4900000, guid: f7c8ed1d2c2712a46b71a22760dbf38f, type: 3}
+  birdsDatabase: {fileID: 4900000, guid: c9882a9731e960d4fbbfac1c6e110ca5, type: 3}
+  reptilesDatabase: {fileID: 4900000, guid: c7a329c08b0afd342ad7d8f56a0dd296, type: 3}
+  insectsDatabase: {fileID: 4900000, guid: 10c01eb5befb1e048a8775aa411c3b11, type: 3}
+  seaCreaturesDatabase: {fileID: 4900000, guid: 1ba55f3f0ea5bf84aa7aec258fdb6035, type: 3}
+  clothingBrandDatabase: {fileID: 4900000, guid: d198d5de947321e4aba9e84f1afee706, type: 3}
+  shoesBrandDatabase: {fileID: 4900000, guid: 4e9e4fa4605fa8348a2bcaff8b0fb637, type: 3}
+  watchesBrandDatabase: {fileID: 4900000, guid: 32a8ab07f5e7523478c9e56736eb9e41, type: 3}
+  perfumeBrandDatabase: {fileID: 4900000, guid: 260ea2be0199caf4589673e22c59a936, type: 3}
+  electronicsBrandDatabase: {fileID: 4900000, guid: 725652673b721cb42bc96295477e55bb, type: 3}
+  automobileBrandDatabase: {fileID: 4900000, guid: 2889b803927b11d4b96216fade9fee9a, type: 3}
+  indoorSportsDatabase: {fileID: 4900000, guid: 955ea866884ac764f933882f21a745fd, type: 3}
+  outdoorSportsDatabase: {fileID: 4900000, guid: 8fa448af1c0907a45b6193f8e05dfb09, type: 3}
+  videoGamesDatabase: {fileID: 4900000, guid: 34e759513868d994481a5561a0ae5de8, type: 3}
+  eSportsTitlesDatabase: {fileID: 0}

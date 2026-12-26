@@ -1,0 +1,208 @@
+Apple
+Microsoft
+Amazon
+Google
+Samsung
+Toyota
+Mercedes-Benz
+Coca-Cola
+Nike
+Louis Vuitton
+McDonald's
+Disney
+Tesla
+Facebook
+Visa
+Oracle
+Cisco
+Intel
+IBM
+Qualcomm
+Nvidia
+SAP
+Adobe
+Salesforce
+Accenture
+Uber
+Shopify
+Sony
+Xiaomi
+Texas Instruments
+Applied Materials
+SK hynix
+Micron
+Palo Alto Networks
+Arista
+Lam Research
+Broadcom
+TSMC
+Palantir
+ASML
+Huawei
+Walmart
+Chanel
+Hermès
+Dior
+BNP Paribas
+Accor
+Reliance Industries
+BMW
+Visa
+Mastercard
+PayPal
+Netflix
+Spotify
+Zoom
+Airbnb
+eBay
+Alibaba
+Tencent
+JD.com
+Baidu
+Meituan
+Pinduoduo
+ByteDance
+Dell
+HP
+Lenovo
+ASUS
+Acer
+Razer
+Logitech
+Canon
+Epson
+Brother
+Panasonic
+Sharp
+LG
+Hitachi
+Toshiba
+Fujitsu
+NEC
+Siemens
+Bosch
+GE
+Honeywell
+ABB
+Schneider Electric
+Johnson Controls
+Emerson
+Rockwell Automation
+3M
+DuPont
+Dow
+BASF
+Monsanto
+Pfizer
+Johnson & Johnson
+Novartis
+Roche
+Merck
+Sanofi
+GlaxoSmithKline
+AstraZeneca
+Eli Lilly
+AbbVie
+Boeing
+Airbus
+Lockheed Martin
+Raytheon
+Northrop Grumman
+General Dynamics
+SpaceX
+Blue Origin
+Virgin Galactic
+Rolls-Royce
+Pratt & Whitney
+GE Aviation
+Safran
+Honeywell Aerospace
+Caterpillar
+John Deere
+Komatsu
+Volvo
+Hyundai
+Kia
+Ford
+GM
+Chrysler
+Honda
+Nissan
+Subaru
+Mazda
+Porsche
+Ferrari
+Lamborghini
+Bugatti
+Tesla
+Rivian
+Lucid
+Fisker
+Polestar
+Byd
+Nio
+XPeng
+Li Auto
+Geely
+Great Wall
+SAIC
+FAW
+Dongfeng
+Changan
+Chery
+JAC
+BAIC
+Brilliance
+Zotye
+Haval
+WEY
+Ora
+Lynk & Co
+Exeed
+Jetour
+Tank
+Voyah
+Denza
+Yangwang
+Fangchengbao
+Baojun
+Wuling
+Hongqi
+Roewe
+MG
+Maxus
+LDV
+IM
+Zhiji
+Rising Auto
+Aion
+Hycan
+Geometry
+Zeekr
+Livan
+Radar
+Leapmotor
+Seres
+Aito
+Avatr
+Changan Deepal
+Ji Yue
+Xiaopeng Mono
+Neta
+Denza
+Luxeed
+Stelato
+BeyonCa
+Yangwang
+Farizon
+Radar
+Polestones
+Rox
+Deepal
+Avita
+Hyper
+Stelato
+BeyonCa
+Farizon
+Polestones
+Rox

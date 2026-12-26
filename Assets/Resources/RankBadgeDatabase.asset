@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba58bb62ac622f84d9798e169e76c19a, type: 3}
+  m_Name: RankBadgeDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::RankBadgeDatabase
+  rookieBronze: {fileID: 5048124880610471696, guid: ed4af30aad9862e46bd044fa70683516, type: 3}
+  rookieSilver: {fileID: -8824261359677453288, guid: bc6a859fe5a57324490c9526a15f1285, type: 3}
+  rookieGold: {fileID: 8456332683020618855, guid: 250370a9a6e2a6a4dbefbe24bd65782f, type: 3}
+  rookieDiamond: {fileID: -1314437006783728363, guid: 0e9bc4f089ee809428bc2c0e1de80098, type: 3}
+  specialistBronze: {fileID: -108355762172322283, guid: 286387959493ba843961e0902f55f6eb, type: 3}
+  specialistSilver: {fileID: -6832106545447453061, guid: 4391cc0a4ae650f409a9158cbc03c15d, type: 3}
+  specialistGold: {fileID: -4751851734424957055, guid: 2c1ad429009082f44ba8523c4ede2f4d, type: 3}
+  specialistDiamond: {fileID: 7702928376583228576, guid: 1e6a27ae7c98a2442a3c822c36b22cd5, type: 3}
+  expertBronze: {fileID: -843510534295654053, guid: 6d945c2f2708d2b498ac8261288198bd, type: 3}
+  expertSilver: {fileID: 6414493402940811340, guid: 362554765a202f149a6c023463ae8c67, type: 3}
+  expertGold: {fileID: 1686203096572442918, guid: 89cf57e866a754742ab3b49bb98c2a96, type: 3}
+  expertDiamond: {fileID: -3012309090663429301, guid: b7e4b05ccd6a12f41874945f956dc05c, type: 3}
+  masterBronze: {fileID: -8080637090224456151, guid: 72a713d4871aa4442adb2983486a5ec3, type: 3}
+  masterSilver: {fileID: 265523677142735914, guid: 0427623a66151d3488bc1ed5520f1256, type: 3}
+  masterGold: {fileID: 8465017450569503723, guid: 6022409d4bbd0b04592fb71a3bc950bd, type: 3}
+  masterDiamond: {fileID: -4676842508004611426, guid: 3605e94a05d43854b839303a434de196, type: 3}
+  championBronze: {fileID: 6049895376984560862, guid: dade1d84b1afcb649b717e68d75a8abd, type: 3}
+  championSilver: {fileID: -5263812815034588995, guid: 8f890a056357dfd43afffb9255afb5ba, type: 3}
+  championGold: {fileID: -2096526996094867412, guid: 9bea2eb730be5f847afb6782b77f7a0c, type: 3}
+  championDiamond: {fileID: -7304926338386099319, guid: 7b6e2ff4c81c1b94c9a0222285d0aff1, type: 3}
+  aceBronze: {fileID: -5510108467777431660, guid: 369f89945193ff24dbb01e261c4f2e4e, type: 3}
+  aceSilver: {fileID: 2903781492069819830, guid: 85a26936e77b39b4a9a3830cd7963765, type: 3}
+  aceGold: {fileID: -7134109860174241049, guid: 905feae770d9c8744bc2249dc33fdc7a, type: 3}
+  aceDiamond: {fileID: 8333823748450208827, guid: 79d48ace9707e484eacd340fa727155b, type: 3}
+  grandmasterBronze: {fileID: 9146281035238923444, guid: d421e5ef4cde056458d4fd57793de6d0, type: 3}
+  grandmasterSilver: {fileID: 2306004607530869047, guid: 85bdcb901a4961a439e9fa06dff901dc, type: 3}
+  grandmasterGold: {fileID: -4810483899012884528, guid: 21be901daafa78e48811acf40fd8316d, type: 3}
+  grandmasterDiamond: {fileID: 525240950450157398, guid: 7744d60383e124240918f615a67c4cd7, type: 3}
+  legendBronze: {fileID: 947380676591985258, guid: da4e26fc72d19fd45aef62cca217660d, type: 3}
+  legendSilver: {fileID: 1272959219415181627, guid: 9c5a14a0a2bc7e64ea78dc11cc9413f6, type: 3}
+  legendGold: {fileID: -254577649960342773, guid: c615e7b8a583b7547b38815ccbb93898, type: 3}
+  legendDiamond: {fileID: 6101508649300302207, guid: f7477ddcc0aa825489b3c274eb4bbfc7, type: 3}
+  defaultBadge: {fileID: 5048124880610471696, guid: ed4af30aad9862e46bd044fa70683516, type: 3}

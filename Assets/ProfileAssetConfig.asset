@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdd0b79b66ea9b848a2cf6fe2b75b80b, type: 3}
+  m_Name: ProfileAssetConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ProfileAssetConfig
+  avatars:
+  - id: 0
+    sprite: {fileID: -1671329636532071926, guid: bc405ff4bc6e91d47915ee740fd1e10d, type: 3}
+    name: 
+  - id: 1
+    sprite: {fileID: 4760619577566495229, guid: 6f04181d536633e49bbe799a184b5d75, type: 3}
+    name: 
+  - id: 2
+    sprite: {fileID: 1252010713696973699, guid: 7f35413174af7f341958b7122251cfe4, type: 3}
+    name: 
+  - id: 3
+    sprite: {fileID: 5628936949180337056, guid: 4ba0554ddfeb43240826a4254a9f9e83, type: 3}
+    name: 
+  badges:
+  - id: 0
+    sprite: {fileID: 0}
+    name: 
+  - id: 0
+    sprite: {fileID: 0}
+    name: 
+  - id: 0
+    sprite: {fileID: 0}
+    name: 
+  - id: 0
+    sprite: {fileID: 0}
+    name: 
+  countries:
+  - countryCode: 
+    flagSprite: {fileID: -3009999116411514586, guid: f00009442755dfd40adc40b6eca350c2, type: 3}
+    countryName: United Arab Emirates
+  - countryCode: 
+    flagSprite: {fileID: 4756126222237311355, guid: aa2f3cd6976356f47a518262b7b8281f, type: 3}
+    countryName: Pakistan
+  - countryCode: 
+    flagSprite: {fileID: -3082865341064151007, guid: bbb5a0761b2ac1c4a94ae9dd5e8eb873, type: 3}
+    countryName: Austraila
+  - countryCode: 
+    flagSprite: {fileID: 938470346616453969, guid: afaa939c2d2f97e4394b905114b38aad, type: 3}
+    countryName: United States

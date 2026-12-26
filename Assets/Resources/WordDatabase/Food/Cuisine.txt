@@ -1,0 +1,473 @@
+
+
+Pizza
+
+Pasta
+
+Lasagna
+
+Risotto
+
+Spaghetti Carbonara
+
+Gnocchi
+
+Tiramisu
+
+Gelato
+
+Osso Buco
+
+Arancini
+
+Cacio e Pepe
+
+Prosciutto
+
+Bruschetta
+
+Pesto
+
+Croissant
+
+Crêpe
+
+Baguette
+
+Steak Frites
+
+Coq au Vin
+
+Boeuf Bourguignon
+
+Escargot
+
+Bouillabaisse
+
+Quiche
+
+Soufflé
+
+Crème Brûlée
+
+Ratatouille
+
+Macaron
+
+Sushi
+
+Ramen
+
+Tempura
+
+Sashimi
+
+Udon
+
+Gyoza
+
+Miso Soup
+
+Yakitori
+
+Okonomiyaki
+
+Tonkatsu
+
+Wagyu Beef
+
+Taiyaki
+
+Matcha
+
+Peking Duck
+
+Dumpling (Jiaozi)
+
+Chow Mein
+
+Dim Sum
+
+Kung Pao Chicken
+
+Mapo Tofu
+
+Spring Rolls
+
+Hot Pot
+
+Congee
+
+Char Siu
+
+Wonton
+
+Zongzi
+
+Baozi
+
+Tacos
+
+Enchiladas
+
+Quesadillas
+
+Guacamole
+
+Tamales
+
+Pozole
+
+Chiles en Nogada
+
+Burritos
+
+Mole Poblano
+
+Churros
+
+Elote
+
+Tortilla Soup
+
+Curry
+
+Biryani
+
+Naan
+
+Butter Chicken
+
+Samosa
+
+Dal
+
+Dosa
+
+Idli
+
+Palak Paneer
+
+Tandoori Chicken
+
+Pakora
+
+Gulab Jamun
+
+Rogan Josh
+
+Pad Thai
+
+Tom Yum
+
+Green Curry
+
+Red Curry
+
+Massaman Curry
+
+Som Tum (Papaya Salad)
+
+Khao Pad (Fried Rice)
+
+Mango Sticky Rice
+
+Pad See Ew
+
+Satay
+
+Paella
+
+Tapas
+
+Gazpacho
+
+Tortilla Española
+
+Gambas al Ajillo
+
+Chorizo
+
+Patatas Bravas
+
+Jamón Ibérico
+
+Crema Catalana
+
+Moussaka
+
+Souvlaki
+
+Gyros
+
+Spanakopita
+
+Dolmades
+
+Tzatziki
+
+Baklava
+
+Feta Cheese
+
+Horiatiki (Greek Salad)
+
+Loukoumades
+
+Shawarma
+
+Kebab
+
+Hummus
+
+Falafel
+
+Baba Ghanoush
+
+Mezze
+
+Manakish
+
+Tabouli
+
+Fattoush
+
+Mutabal
+
+Kunafa
+
+Kibbeh
+
+Maqluba
+
+Pho
+
+Spring Rolls (Gỏi cuốn)
+
+Bánh Mì
+
+Bánh Xèo
+
+Bún Chả
+
+Cà Phê Sữa Đá
+
+Cao Lầu
+
+Chả Giò
+
+Gỏi Gà
+
+Kimchi
+
+Bulgogi
+
+Bibimbap
+
+Japchae
+
+Tteokbokki
+
+Haemul Pajeon
+
+Samgyeopsal
+
+Korean Fried Chicken
+
+Sundubu Jjigae
+
+Bratwurst
+
+Sauerbraten
+
+Schnitzel
+
+Currywurst
+
+Döner Kebab
+
+Pretzel
+
+Sauerkraut
+
+Black Forest Cake
+
+Kartoffelsalat
+
+Spätzle
+
+Fish and Chips
+
+Sunday Roast
+
+Yorkshire Pudding
+
+Steak and Kidney Pie
+
+Cornish Pasty
+
+Haggis
+
+Black Pudding
+
+Scones
+
+Crumpets
+
+Cottage Pie
+
+Hamburger
+
+Hot Dog
+
+Apple Pie
+
+Fried Chicken
+
+Barbecue (BBQ)
+
+Mac and Cheese
+
+Clam Chowder
+
+Philly Cheesesteak
+
+New York Cheesecake
+
+Brownies
+
+Poutine
+
+Butter Tarts
+
+Maple Syrup
+
+Nanaimo Bar
+
+Tourtière
+
+Montreal-style Bagel
+
+BeaverTails
+
+Ceviche
+
+Pollo a la Brasa
+
+Lomo Saltado
+
+Aji de Gallina
+
+Anticuchos
+
+Cuy (Guinea Pig)
+
+Pisco Sour
+
+Feijoada
+
+Churrasco
+
+Pão de Queijo
+
+Açaí Bowl
+
+Coxinha
+
+Moqueca
+
+Brigadeiro
+
+Pastel
+
+Asado
+
+Empanadas
+
+Dulce de Leche
+
+Matambre
+
+Choripán
+
+Locro
+
+Milanesa
+
+Wiener Schnitzel
+
+Apfelstrudel
+
+Sachertorte
+
+Tafelspitz
+
+Kaiserschmarrn
+
+Palatschinken
+
+Borscht
+
+Pierogi/Varenyky
+
+Goulash
+
+Blini
+
+Pelmeni
+
+Beef Stroganoff
+
+Shchi
+
+Shashlik
+
+Draniki
+
+Bigos
+
+Biltong
+
+Boerewors
+
+Braai
+
+Potjiekos
+
+Bunny Chow
+
+Melktert
+
+Bobotie
+
+Pap
+
+Doro Wat
+
+Injera
+
+Kitfo
+
+Tibs
+
+Shiro Wot
+
+Gomen
+
+Tej
+
+Jerk Chicken
+
+Curry Goat
+
+Ackee and Saltfish
+
+Rice and Peas
+
+Roti
+
+Pepperpot
+
+Mofongo
+
+Callaloo

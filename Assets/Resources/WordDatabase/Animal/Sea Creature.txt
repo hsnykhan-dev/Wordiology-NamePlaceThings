@@ -1,0 +1,81 @@
+Abalone
+
+Anemone
+
+Angelfish
+
+Barnacle
+
+Beluga Whale
+
+Bream
+
+Butterfish
+
+Catfish
+
+Clam
+
+Conch
+
+Cuttlefish
+
+Dolphin
+
+Flying Fish
+
+Grouper
+
+Hake
+
+Herring
+
+Humpback Whale
+
+Krill
+
+Lamprey
+
+Limpet
+
+Ling
+
+Mackerel
+
+Moray Eel
+
+Mussel
+
+Nudibranch
+
+Oarfish
+
+Paddlefish
+
+Prawn
+
+Pufferfish
+
+Sardine
+
+Scallop
+
+Sea Cucumber
+
+Sea Urchin
+
+Sockeye Salmon
+
+Starfish
+
+Swordfish
+
+Tuna
+
+Turbot
+
+Viperfish
+
+Whelk
+
+Zooplankton

@@ -1,0 +1,2015 @@
+fileFormatVersion: 2
+guid: 4d1d905c13a747a49844de7f7c57ef89
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8849487238438967630
+    second: UsernameInputBg_0
+  - first:
+      213: 8415813518639239376
+    second: UsernameInputBg_1
+  - first:
+      213: -7991145701227850835
+    second: UsernameInputBg_2
+  - first:
+      213: -6542543999105326535
+    second: UsernameInputBg_3
+  - first:
+      213: 6866522022720930540
+    second: UsernameInputBg_4
+  - first:
+      213: 7651192886698668886
+    second: UsernameInputBg_5
+  - first:
+      213: -4920125146668707713
+    second: UsernameInputBg_6
+  - first:
+      213: 5219231819576737448
+    second: UsernameInputBg_7
+  - first:
+      213: -4738704444053746498
+    second: UsernameInputBg_8
+  - first:
+      213: 3742732138530409784
+    second: UsernameInputBg_9
+  - first:
+      213: 7313951033387957465
+    second: UsernameInputBg_10
+  - first:
+      213: 9130296291746354671
+    second: UsernameInputBg_11
+  - first:
+      213: 2779928590527794952
+    second: UsernameInputBg_12
+  - first:
+      213: 7341132231812892936
+    second: UsernameInputBg_13
+  - first:
+      213: -2733466203598944662
+    second: UsernameInputBg_14
+  - first:
+      213: -188276961968175687
+    second: UsernameInputBg_15
+  - first:
+      213: -5706452214865496021
+    second: UsernameInputBg_16
+  - first:
+      213: -6330127010707272658
+    second: UsernameInputBg_17
+  - first:
+      213: 2422544457392617600
+    second: UsernameInputBg_18
+  - first:
+      213: 8444844160902684535
+    second: UsernameInputBg_19
+  - first:
+      213: 5641584966947577533
+    second: UsernameInputBg_20
+  - first:
+      213: -8311620217677854377
+    second: UsernameInputBg_21
+  - first:
+      213: 1563796077312196189
+    second: UsernameInputBg_22
+  - first:
+      213: 8966084922449672815
+    second: UsernameInputBg_23
+  - first:
+      213: 1388258703664590223
+    second: UsernameInputBg_24
+  - first:
+      213: -4535777020533596595
+    second: UsernameInputBg_25
+  - first:
+      213: 8057942131415808067
+    second: UsernameInputBg_26
+  - first:
+      213: -8904917683129961709
+    second: UsernameInputBg_27
+  - first:
+      213: -7486481270112915693
+    second: UsernameInputBg_28
+  - first:
+      213: 7993574634095487035
+    second: UsernameInputBg_29
+  - first:
+      213: -2520255029261907767
+    second: UsernameInputBg_30
+  - first:
+      213: -7235954189677374544
+    second: UsernameInputBg_31
+  - first:
+      213: 2020445788469915429
+    second: UsernameInputBg_32
+  - first:
+      213: -7010264445306556898
+    second: UsernameInputBg_33
+  - first:
+      213: -6644170145434895720
+    second: UsernameInputBg_34
+  - first:
+      213: 2916235234157647591
+    second: UsernameInputBg_35
+  - first:
+      213: -8976175939901527405
+    second: UsernameInputBg_36
+  - first:
+      213: 8853425193157494086
+    second: UsernameInputBg_37
+  - first:
+      213: 1611306869728224993
+    second: UsernameInputBg_38
+  - first:
+      213: 9162809834679693930
+    second: UsernameInputBg_39
+  - first:
+      213: -8932413575681992386
+    second: UsernameInputBg_40
+  - first:
+      213: 6540752774646005766
+    second: UsernameInputBg_41
+  - first:
+      213: -1033762692871906121
+    second: UsernameInputBg_42
+  - first:
+      213: -2666306486749979086
+    second: UsernameInputBg_43
+  - first:
+      213: 7745090002643557997
+    second: UsernameInputBg_44
+  - first:
+      213: -3500407854790716953
+    second: UsernameInputBg_45
+  - first:
+      213: -6329919356465629903
+    second: UsernameInputBg_46
+  - first:
+      213: -7030680895348310761
+    second: UsernameInputBg_47
+  - first:
+      213: -5447363632324165429
+    second: UsernameInputBg_48
+  - first:
+      213: 3962871852269985964
+    second: UsernameInputBg_49
+  - first:
+      213: 504811036622477663
+    second: UsernameInputBg_50
+  - first:
+      213: -5021665444645645468
+    second: UsernameInputBg_51
+  - first:
+      213: 1101565147239899435
+    second: UsernameInputBg_52
+  - first:
+      213: 293790799765629808
+    second: UsernameInputBg_53
+  - first:
+      213: 3146630951601836069
+    second: UsernameInputBg_54
+  - first:
+      213: 8773914773118261732
+    second: UsernameInputBg_55
+  - first:
+      213: 601083403420233237
+    second: UsernameInputBg_56
+  - first:
+      213: -4503909690768681552
+    second: UsernameInputBg_57
+  - first:
+      213: 3531957655876500743
+    second: UsernameInputBg_58
+  - first:
+      213: -2336902734757882836
+    second: UsernameInputBg_59
+  - first:
+      213: -3510916305255666485
+    second: UsernameInputBg_60
+  - first:
+      213: 2245340589775870627
+    second: UsernameInputBg_61
+  - first:
+      213: -8433585277087476970
+    second: UsernameInputBg_62
+  - first:
+      213: -8512374984691696272
+    second: UsernameInputBg_63
+  - first:
+      213: 9126208971236469333
+    second: UsernameInputBg_64
+  - first:
+      213: -2874992126434925285
+    second: UsernameInputBg_65
+  - first:
+      213: -7487074740667526689
+    second: UsernameInputBg_66
+  - first:
+      213: 5700350403708767033
+    second: UsernameInputBg_67
+  - first:
+      213: 3468741516437637666
+    second: UsernameInputBg_68
+  - first:
+      213: -6959450281953047899
+    second: UsernameInputBg_69
+  - first:
+      213: 2429236741273465407
+    second: UsernameInputBg_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UsernameInputBg_0
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 84
+        width: 2780
+        height: 608
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b62e744e3e403580800000000000000
+      internalID: -8849487238438967630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_1
+      rect:
+        serializedVersion: 2
+        x: 2919
+        y: 605
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d01c6a6ec9fac470800000000000000
+      internalID: 8415813518639239376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_2
+      rect:
+        serializedVersion: 2
+        x: 2925
+        y: 610
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da39ce9d25fb91190800000000000000
+      internalID: -7991145701227850835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 589
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932a6fd85e63435a0800000000000000
+      internalID: -6542543999105326535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 595
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce28da63669ca4f50800000000000000
+      internalID: 6866522022720930540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_5
+      rect:
+        serializedVersion: 2
+        x: 2926
+        y: 586
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6537ba7846f7e2a60800000000000000
+      internalID: 7651192886698668886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_6
+      rect:
+        serializedVersion: 2
+        x: 2929
+        y: 571
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70585e3f3438bbb0800000000000000
+      internalID: -4920125146668707713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae794eefaf6e6840800000000000000
+      internalID: 5219231819576737448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_8
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 552
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc8c943a6dbc3eb0800000000000000
+      internalID: -4738704444053746498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 539
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d0b86dc0bd0f330800000000000000
+      internalID: 3742732138530409784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 547
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcb0b1c6bf508560800000000000000
+      internalID: 7313951033387957465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_11
+      rect:
+        serializedVersion: 2
+        x: 2930
+        y: 546
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe59b9b5a1455be70800000000000000
+      internalID: 9130296291746354671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 526
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f8c5b035a449620800000000000000
+      internalID: 2779928590527794952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_13
+      rect:
+        serializedVersion: 2
+        x: 2924
+        y: 501
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809c06eaed0f0e560800000000000000
+      internalID: 7341132231812892936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_14
+      rect:
+        serializedVersion: 2
+        x: 2930
+        y: 477
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6603f868f6c01ad0800000000000000
+      internalID: -2733466203598944662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 464
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b54f72c91b136df0800000000000000
+      internalID: -188276961968175687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_16
+      rect:
+        serializedVersion: 2
+        x: 2930
+        y: 463
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b287335d1fb9ec0b0800000000000000
+      internalID: -5706452214865496021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 454
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c00bfa50fd628a0800000000000000
+      internalID: -6330127010707272658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 441
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0887a7b495b9e9120800000000000000
+      internalID: 2422544457392617600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 434
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fd22a850d123570800000000000000
+      internalID: 8444844160902684535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_20
+      rect:
+        serializedVersion: 2
+        x: 2924
+        y: 420
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe181513afea4e40800000000000000
+      internalID: 5641584966947577533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 398
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7594b59e27137ac80800000000000000
+      internalID: -8311620217677854377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_22
+      rect:
+        serializedVersion: 2
+        x: 2929
+        y: 408
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5eb7593f38b3b510800000000000000
+      internalID: 1563796077312196189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_23
+      rect:
+        serializedVersion: 2
+        x: 2927
+        y: 400
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a399c8bbeed6c70800000000000000
+      internalID: 8966084922449672815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_24
+      rect:
+        serializedVersion: 2
+        x: 2931
+        y: 395
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8da5488fe5144310800000000000000
+      internalID: 1388258703664590223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_25
+      rect:
+        serializedVersion: 2
+        x: 2926
+        y: 372
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e17b6d4dead01c0800000000000000
+      internalID: -4535777020533596595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_26
+      rect:
+        serializedVersion: 2
+        x: 2926
+        y: 355
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34871bbfcaf83df60800000000000000
+      internalID: 8057942131415808067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_27
+      rect:
+        serializedVersion: 2
+        x: 2930
+        y: 360
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313b1f62c806b6480800000000000000
+      internalID: -8904917683129961709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_28
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 333
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fed4d23fcaa1890800000000000000
+      internalID: -7486481270112915693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38a5d627c1eeee60800000000000000
+      internalID: 7993574634095487035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_30
+      rect:
+        serializedVersion: 2
+        x: 2929
+        y: 312
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8c37d5761460dd0800000000000000
+      internalID: -2520255029261907767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_31
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 298
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3d741900ab49b90800000000000000
+      internalID: -7235954189677374544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_32
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 291
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52feea56db01a0c10800000000000000
+      internalID: 2020445788469915429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_33
+      rect:
+        serializedVersion: 2
+        x: 2931
+        y: 296
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ea3f301a986be90800000000000000
+      internalID: -7010264445306556898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 283
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89af81e747a2bc3a0800000000000000
+      internalID: -6644170145434895720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_35
+      rect:
+        serializedVersion: 2
+        x: 2930
+        y: 290
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6d17d9e7c887820800000000000000
+      internalID: 2916235234157647591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ae2cc5a873e6380800000000000000
+      internalID: -8976175939901527405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_37
+      rect:
+        serializedVersion: 2
+        x: 2925
+        y: 276
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64585a34e4fadda70800000000000000
+      internalID: 8853425193157494086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_38
+      rect:
+        serializedVersion: 2
+        x: 2924
+        y: 245
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e62c4a9f038c5610800000000000000
+      internalID: 1611306869728224993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_39
+      rect:
+        serializedVersion: 2
+        x: 2930
+        y: 221
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62f98c7ff6d82f70800000000000000
+      internalID: 9162809834679693930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_40
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 211
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39199acd21b90480800000000000000
+      internalID: -8932413575681992386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_41
+      rect:
+        serializedVersion: 2
+        x: 2925
+        y: 209
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6000d608efb65ca50800000000000000
+      internalID: 6540752774646005766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 198
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc9155de4657a1f0800000000000000
+      internalID: -1033762692871906121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 185
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e92f280606ffad0800000000000000
+      internalID: -2666306486749979086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 178
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e9ff872561c7b60800000000000000
+      internalID: 7745090002643557997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_45
+      rect:
+        serializedVersion: 2
+        x: 2926
+        y: 168
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1563e1a9d0c6fc0800000000000000
+      internalID: -3500407854790716953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_46
+      rect:
+        serializedVersion: 2
+        x: 2929
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1353ff4f1eb9728a0800000000000000
+      internalID: -6329919356465629903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_47
+      rect:
+        serializedVersion: 2
+        x: 2927
+        y: 143
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d73afc9f00e6e90800000000000000
+      internalID: -7030680895348310761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_48
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 131
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0cfe443a31764b0800000000000000
+      internalID: -5447363632324165429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_49
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca062f414f2fef630800000000000000
+      internalID: 3962871852269985964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_50
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59549496f2710700800000000000000
+      internalID: 504811036622477663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_51
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463da0f42e57f4ab0800000000000000
+      internalID: -5021665444645645468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_52
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b216f224aab894f00800000000000000
+      internalID: 1101565147239899435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_53
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bee420d21c31400800000000000000
+      internalID: 293790799765629808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_54
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5201a7dcd241bab20800000000000000
+      internalID: 3146630951601836069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_55
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9144dfff433c970800000000000000
+      internalID: 8773914773118261732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_56
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51eee35bb2a775800800000000000000
+      internalID: 601083403420233237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_57
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b51b4dbff5ee71c0800000000000000
+      internalID: -4503909690768681552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_58
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d7d3066c8040130800000000000000
+      internalID: 3531957655876500743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_59
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c241e1c1857a19fd0800000000000000
+      internalID: -2336902734757882836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_60
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcceb15d838b64fc0800000000000000
+      internalID: -3510916305255666485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_61
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa5b5dbe5d092f10800000000000000
+      internalID: 2245340589775870627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_62
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6139c30afd2e5fa80800000000000000
+      internalID: -8433585277087476970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_63
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07db78a4d08fdd980800000000000000
+      internalID: -8512374984691696272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_64
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a6884e4bec6ae70800000000000000
+      internalID: 9126208971236469333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_65
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b152dc3b4e9f918d0800000000000000
+      internalID: -2874992126434925285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_66
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd156bb0131981890800000000000000
+      internalID: -7487074740667526689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_67
+      rect:
+        serializedVersion: 2
+        x: 2383
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bc05c8d76bb1f40800000000000000
+      internalID: 5700350403708767033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_68
+      rect:
+        serializedVersion: 2
+        x: 2589
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a4ae0f702732030800000000000000
+      internalID: 3468741516437637666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_69
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa423067d01b6f90800000000000000
+      internalID: -6959450281953047899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UsernameInputBg_70
+      rect:
+        serializedVersion: 2
+        x: 2754
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32beee02f166b120800000000000000
+      internalID: 2429236741273465407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9bd0becbe7dac104fa4ed97e62da0614
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UsernameInputBg_0: -8849487238438967630
+      UsernameInputBg_1: 8415813518639239376
+      UsernameInputBg_10: 7313951033387957465
+      UsernameInputBg_11: 9130296291746354671
+      UsernameInputBg_12: 2779928590527794952
+      UsernameInputBg_13: 7341132231812892936
+      UsernameInputBg_14: -2733466203598944662
+      UsernameInputBg_15: -188276961968175687
+      UsernameInputBg_16: -5706452214865496021
+      UsernameInputBg_17: -6330127010707272658
+      UsernameInputBg_18: 2422544457392617600
+      UsernameInputBg_19: 8444844160902684535
+      UsernameInputBg_2: -7991145701227850835
+      UsernameInputBg_20: 5641584966947577533
+      UsernameInputBg_21: -8311620217677854377
+      UsernameInputBg_22: 1563796077312196189
+      UsernameInputBg_23: 8966084922449672815
+      UsernameInputBg_24: 1388258703664590223
+      UsernameInputBg_25: -4535777020533596595
+      UsernameInputBg_26: 8057942131415808067
+      UsernameInputBg_27: -8904917683129961709
+      UsernameInputBg_28: -7486481270112915693
+      UsernameInputBg_29: 7993574634095487035
+      UsernameInputBg_3: -6542543999105326535
+      UsernameInputBg_30: -2520255029261907767
+      UsernameInputBg_31: -7235954189677374544
+      UsernameInputBg_32: 2020445788469915429
+      UsernameInputBg_33: -7010264445306556898
+      UsernameInputBg_34: -6644170145434895720
+      UsernameInputBg_35: 2916235234157647591
+      UsernameInputBg_36: -8976175939901527405
+      UsernameInputBg_37: 8853425193157494086
+      UsernameInputBg_38: 1611306869728224993
+      UsernameInputBg_39: 9162809834679693930
+      UsernameInputBg_4: 6866522022720930540
+      UsernameInputBg_40: -8932413575681992386
+      UsernameInputBg_41: 6540752774646005766
+      UsernameInputBg_42: -1033762692871906121
+      UsernameInputBg_43: -2666306486749979086
+      UsernameInputBg_44: 7745090002643557997
+      UsernameInputBg_45: -3500407854790716953
+      UsernameInputBg_46: -6329919356465629903
+      UsernameInputBg_47: -7030680895348310761
+      UsernameInputBg_48: -5447363632324165429
+      UsernameInputBg_49: 3962871852269985964
+      UsernameInputBg_5: 7651192886698668886
+      UsernameInputBg_50: 504811036622477663
+      UsernameInputBg_51: -5021665444645645468
+      UsernameInputBg_52: 1101565147239899435
+      UsernameInputBg_53: 293790799765629808
+      UsernameInputBg_54: 3146630951601836069
+      UsernameInputBg_55: 8773914773118261732
+      UsernameInputBg_56: 601083403420233237
+      UsernameInputBg_57: -4503909690768681552
+      UsernameInputBg_58: 3531957655876500743
+      UsernameInputBg_59: -2336902734757882836
+      UsernameInputBg_6: -4920125146668707713
+      UsernameInputBg_60: -3510916305255666485
+      UsernameInputBg_61: 2245340589775870627
+      UsernameInputBg_62: -8433585277087476970
+      UsernameInputBg_63: -8512374984691696272
+      UsernameInputBg_64: 9126208971236469333
+      UsernameInputBg_65: -2874992126434925285
+      UsernameInputBg_66: -7487074740667526689
+      UsernameInputBg_67: 5700350403708767033
+      UsernameInputBg_68: 3468741516437637666
+      UsernameInputBg_69: -6959450281953047899
+      UsernameInputBg_7: 5219231819576737448
+      UsernameInputBg_70: 2429236741273465407
+      UsernameInputBg_8: -4738704444053746498
+      UsernameInputBg_9: 3742732138530409784
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

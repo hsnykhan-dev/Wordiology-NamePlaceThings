@@ -1,0 +1,2639 @@
+fileFormatVersion: 2
+guid: 2b82bea74827be24ba9aa847938aff9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3109711086899557327
+    second: FriendIDInputfield_0
+  - first:
+      213: 5572640943691677190
+    second: FriendIDInputfield_1
+  - first:
+      213: 7852932430910720610
+    second: FriendIDInputfield_2
+  - first:
+      213: 3948696911533913672
+    second: FriendIDInputfield_3
+  - first:
+      213: 6620913059828884870
+    second: FriendIDInputfield_4
+  - first:
+      213: 8589773321029115039
+    second: FriendIDInputfield_5
+  - first:
+      213: 1170794342789019687
+    second: FriendIDInputfield_6
+  - first:
+      213: 8152071563788639680
+    second: FriendIDInputfield_7
+  - first:
+      213: -7769031482823839206
+    second: FriendIDInputfield_8
+  - first:
+      213: -6095784583451880200
+    second: FriendIDInputfield_9
+  - first:
+      213: 7816113051616953481
+    second: FriendIDInputfield_10
+  - first:
+      213: 5796643001878957898
+    second: FriendIDInputfield_11
+  - first:
+      213: -9122385816208846717
+    second: FriendIDInputfield_12
+  - first:
+      213: 1267607505316742724
+    second: FriendIDInputfield_13
+  - first:
+      213: 26933996556982042
+    second: FriendIDInputfield_14
+  - first:
+      213: -2847696981436287520
+    second: FriendIDInputfield_15
+  - first:
+      213: 3625861657419478523
+    second: FriendIDInputfield_16
+  - first:
+      213: 8913954265521954223
+    second: FriendIDInputfield_17
+  - first:
+      213: 122455528760678297
+    second: FriendIDInputfield_18
+  - first:
+      213: -3831641588946381654
+    second: FriendIDInputfield_19
+  - first:
+      213: 7322571141825293409
+    second: FriendIDInputfield_20
+  - first:
+      213: -3885890568308747632
+    second: FriendIDInputfield_21
+  - first:
+      213: -5943688338738030311
+    second: FriendIDInputfield_22
+  - first:
+      213: 7812159757082268609
+    second: FriendIDInputfield_23
+  - first:
+      213: 625115212667822999
+    second: FriendIDInputfield_24
+  - first:
+      213: -4598343774494928252
+    second: FriendIDInputfield_25
+  - first:
+      213: -2217770818817209769
+    second: FriendIDInputfield_26
+  - first:
+      213: 5503127577099647756
+    second: FriendIDInputfield_27
+  - first:
+      213: -5341558198876184649
+    second: FriendIDInputfield_28
+  - first:
+      213: -3196761895450760752
+    second: FriendIDInputfield_29
+  - first:
+      213: 8389211759833595846
+    second: FriendIDInputfield_30
+  - first:
+      213: -158989356242180592
+    second: FriendIDInputfield_31
+  - first:
+      213: 1790381295370659040
+    second: FriendIDInputfield_32
+  - first:
+      213: 8679721120892925004
+    second: FriendIDInputfield_33
+  - first:
+      213: 4439858565189898177
+    second: FriendIDInputfield_34
+  - first:
+      213: -2859272873662530348
+    second: FriendIDInputfield_35
+  - first:
+      213: -4999357479300082432
+    second: FriendIDInputfield_36
+  - first:
+      213: 3669277337786216793
+    second: FriendIDInputfield_37
+  - first:
+      213: -4806024227887477709
+    second: FriendIDInputfield_38
+  - first:
+      213: -3289794728477285160
+    second: FriendIDInputfield_39
+  - first:
+      213: -2721103970997610463
+    second: FriendIDInputfield_40
+  - first:
+      213: 219097770889433777
+    second: FriendIDInputfield_41
+  - first:
+      213: 2754726121194142712
+    second: FriendIDInputfield_42
+  - first:
+      213: -9104335390443188472
+    second: FriendIDInputfield_43
+  - first:
+      213: 6427290186251288190
+    second: FriendIDInputfield_44
+  - first:
+      213: 5106021685758806514
+    second: FriendIDInputfield_45
+  - first:
+      213: 4928646899168896596
+    second: FriendIDInputfield_46
+  - first:
+      213: -1825390384162757047
+    second: FriendIDInputfield_47
+  - first:
+      213: -5092430301737806609
+    second: FriendIDInputfield_48
+  - first:
+      213: -7535763058229675401
+    second: FriendIDInputfield_49
+  - first:
+      213: 4455547182962678229
+    second: FriendIDInputfield_50
+  - first:
+      213: -2460236574979942190
+    second: FriendIDInputfield_51
+  - first:
+      213: 5064361023513076146
+    second: FriendIDInputfield_52
+  - first:
+      213: 1995860731854305051
+    second: FriendIDInputfield_53
+  - first:
+      213: 8932134692828419760
+    second: FriendIDInputfield_54
+  - first:
+      213: 7951269528900497598
+    second: FriendIDInputfield_55
+  - first:
+      213: 1435456798707088799
+    second: FriendIDInputfield_56
+  - first:
+      213: 7970330506976181114
+    second: FriendIDInputfield_57
+  - first:
+      213: -4197384531211684423
+    second: FriendIDInputfield_58
+  - first:
+      213: 4168208167928182599
+    second: FriendIDInputfield_59
+  - first:
+      213: 6756269566270146275
+    second: FriendIDInputfield_60
+  - first:
+      213: 6916709957458068832
+    second: FriendIDInputfield_61
+  - first:
+      213: 3482384855212885090
+    second: FriendIDInputfield_62
+  - first:
+      213: 7496634191713194169
+    second: FriendIDInputfield_63
+  - first:
+      213: 603956891961281547
+    second: FriendIDInputfield_64
+  - first:
+      213: -2649715261885638847
+    second: FriendIDInputfield_65
+  - first:
+      213: 4816029953961900843
+    second: FriendIDInputfield_66
+  - first:
+      213: 4342751741878216417
+    second: FriendIDInputfield_67
+  - first:
+      213: 964104249219759049
+    second: FriendIDInputfield_68
+  - first:
+      213: 3348194561998389542
+    second: FriendIDInputfield_69
+  - first:
+      213: -1259180208905194924
+    second: FriendIDInputfield_70
+  - first:
+      213: -5485324958744970010
+    second: FriendIDInputfield_71
+  - first:
+      213: -4503086341640714568
+    second: FriendIDInputfield_72
+  - first:
+      213: -9089366965995223522
+    second: FriendIDInputfield_73
+  - first:
+      213: -6877108106912487195
+    second: FriendIDInputfield_74
+  - first:
+      213: -3479111735450877181
+    second: FriendIDInputfield_75
+  - first:
+      213: -1278467600048690265
+    second: FriendIDInputfield_76
+  - first:
+      213: -7190614850001117189
+    second: FriendIDInputfield_77
+  - first:
+      213: 5928352080488961442
+    second: FriendIDInputfield_78
+  - first:
+      213: -7951563012522863960
+    second: FriendIDInputfield_79
+  - first:
+      213: -3248921595488276061
+    second: FriendIDInputfield_80
+  - first:
+      213: -4304547208191190861
+    second: FriendIDInputfield_81
+  - first:
+      213: 4326447071253375517
+    second: FriendIDInputfield_82
+  - first:
+      213: -8139365221881739455
+    second: FriendIDInputfield_83
+  - first:
+      213: 6071617183522449960
+    second: FriendIDInputfield_84
+  - first:
+      213: 1660075778592347107
+    second: FriendIDInputfield_85
+  - first:
+      213: -5299000204370549134
+    second: FriendIDInputfield_86
+  - first:
+      213: -2385703146941033129
+    second: FriendIDInputfield_87
+  - first:
+      213: 1345561211708440831
+    second: FriendIDInputfield_88
+  - first:
+      213: -7935870029154990345
+    second: FriendIDInputfield_89
+  - first:
+      213: 7552256182681986601
+    second: FriendIDInputfield_90
+  - first:
+      213: 148417534189218665
+    second: FriendIDInputfield_91
+  - first:
+      213: 630008356446278622
+    second: FriendIDInputfield_92
+  - first:
+      213: 5264254295291513336
+    second: FriendIDInputfield_93
+  - first:
+      213: 2194893150236357184
+    second: FriendIDInputfield_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FriendIDInputfield_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 92
+        width: 2435
+        height: 584
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c024f0e3618d4d0800000000000000
+      internalID: -3109711086899557327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 573
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e3a85c96ff55d40800000000000000
+      internalID: 5572640943691677190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 579
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a049570783bfc60800000000000000
+      internalID: 7852932430910720610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84639a18be69cc630800000000000000
+      internalID: 3948696911533913672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_4
+      rect:
+        serializedVersion: 2
+        x: 2606
+        y: 544
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68568db495532eb50800000000000000
+      internalID: 6620913059828884870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 523
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c511d2351053770800000000000000
+      internalID: 8589773321029115039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 531
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728f9fa604f7f3010800000000000000
+      internalID: 1170794342789019687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 510
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd5f2f45e9f12170800000000000000
+      internalID: 8152071563788639680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_8
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 487
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a127579470bde2490800000000000000
+      internalID: -7769031482823839206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_9
+      rect:
+        serializedVersion: 2
+        x: 2605
+        y: 475
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f45c0cd73c676ba0800000000000000
+      internalID: -6095784583451880200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_10
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 463
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9844ceda869687c60800000000000000
+      internalID: 7816113051616953481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 448
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fcfb82910d17050800000000000000
+      internalID: 5796643001878957898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_12
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 455
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3805fc0ce66c66180800000000000000
+      internalID: -9122385816208846717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 438
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446060d5f42779110800000000000000
+      internalID: 1267607505316742724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 425
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a171921c350bf5000800000000000000
+      internalID: 26933996556982042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5b981eea2fa78d0800000000000000
+      internalID: -2847696981436287520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_16
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 415
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5723f77f5a15230800000000000000
+      internalID: 3625861657419478523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_17
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 402
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad93842d2ab4bb70800000000000000
+      internalID: 8913954265521954223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 382
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997109497ac03b100800000000000000
+      internalID: 122455528760678297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_19
+      rect:
+        serializedVersion: 2
+        x: 2604
+        y: 390
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4dc38964643dac0800000000000000
+      internalID: -3831641588946381654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_20
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 361
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ce50728affe9560800000000000000
+      internalID: 7322571141825293409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_21
+      rect:
+        serializedVersion: 2
+        x: 2604
+        y: 357
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0929aefcd1b821ac0800000000000000
+      internalID: -3885890568308747632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_22
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 344
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91953e962f6c38da0800000000000000
+      internalID: -5943688338738030311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_23
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 331
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c39d7198ed5a6c60800000000000000
+      internalID: 7812159757082268609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 317
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79322c259fadca800800000000000000
+      internalID: 625115212667822999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_25
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 319
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482d91e33b66f20c0800000000000000
+      internalID: -4598343774494928252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_26
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 302
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a4c27c035e831e0800000000000000
+      internalID: -2217770818817209769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b3ea2ef590f5c40800000000000000
+      internalID: 5503127577099647756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_28
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 282
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfd8e07e19fed5b0800000000000000
+      internalID: -5341558198876184649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_29
+      rect:
+        serializedVersion: 2
+        x: 2604
+        y: 287
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d927264ef1d2a3d0800000000000000
+      internalID: -3196761895450760752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 267
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf396ac5a77c6470800000000000000
+      internalID: 8389211759833595846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_31
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 275
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016ed1ad5082bcdf0800000000000000
+      internalID: -158989356242180592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 254
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e462136d46b8d810800000000000000
+      internalID: 1790381295370659040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_33
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 258
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4437405f50947870800000000000000
+      internalID: 8679721120892925004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_34
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 231
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf8e1777db8d9d30800000000000000
+      internalID: 4439858565189898177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_35
+      rect:
+        serializedVersion: 2
+        x: 2605
+        y: 202
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc3f617872d158d0800000000000000
+      internalID: -2859272873662530348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_36
+      rect:
+        serializedVersion: 2
+        x: 2606
+        y: 209
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005502d3cd6be9ab0800000000000000
+      internalID: -4999357479300082432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 195
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951732d4c44ebe230800000000000000
+      internalID: 3669277337786216793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 182
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c88da9d629d4db0800000000000000
+      internalID: -4806024227887477709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_39
+      rect:
+        serializedVersion: 2
+        x: 2606
+        y: 178
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4a821ef1d4852d0800000000000000
+      internalID: -3289794728477285160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 169
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12858cbfa52bc3ad0800000000000000
+      internalID: -2721103970997610463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_41
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 171
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2d1f403446a0300800000000000000
+      internalID: 219097770889433777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_42
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 172
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb3443efc0ca3620800000000000000
+      internalID: 2754726121194142712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 162
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fcd900337e6a180800000000000000
+      internalID: -9104335390443188472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_44
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 149
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ebcd30f52523950800000000000000
+      internalID: 6427290186251288190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_45
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9481b9bab3cd640800000000000000
+      internalID: 5106021685758806514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_46
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 0
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456ea40ed32166440800000000000000
+      internalID: 4928646899168896596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_47
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946a09fed19eaa6e0800000000000000
+      internalID: -1825390384162757047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_48
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe49b751f9d0459b0800000000000000
+      internalID: -5092430301737806609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_49
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a75babc679b6790800000000000000
+      internalID: -7535763058229675401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_50
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 2
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d99b707e8845dd30800000000000000
+      internalID: 4455547182962678229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_51
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d895e4bedb7bddd0800000000000000
+      internalID: -2460236574979942190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_52
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 2
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1a4dcc489384640800000000000000
+      internalID: 5064361023513076146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_53
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17b357d2c8b2bb10800000000000000
+      internalID: 1995860731854305051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_54
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b61bfbbd2155fb70800000000000000
+      internalID: 8932134692828419760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_55
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb070874285985e60800000000000000
+      internalID: 7951269528900497598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_56
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9dfa516a54cbe310800000000000000
+      internalID: 1435456798707088799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_57
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b36c21e5d4c9e60800000000000000
+      internalID: 7970330506976181114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_58
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5786fe105efb5c0800000000000000
+      internalID: -4197384531211684423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_59
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747bd3f9e3378d930800000000000000
+      internalID: 4168208167928182599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_60
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e68050df5713cd50800000000000000
+      internalID: 6756269566270146275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_61
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06502bc5f071dff50800000000000000
+      internalID: 6916709957458068832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_62
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2640a2a439ae35030800000000000000
+      internalID: 3482384855212885090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_63
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0dc181415690860800000000000000
+      internalID: 7496634191713194169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_64
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c4005e79fa16800800000000000000
+      internalID: 603956891961281547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_65
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147106312025a3bd0800000000000000
+      internalID: -2649715261885638847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_66
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b3a890ab9f5d240800000000000000
+      internalID: 4816029953961900843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_67
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e62c5a43bd844c30800000000000000
+      internalID: 4342751741878216417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_68
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb3035e4bf216d00800000000000000
+      internalID: 964104249219759049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_69
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6210fc2f63d277e20800000000000000
+      internalID: 3348194561998389542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_70
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452f00c754e768ee0800000000000000
+      internalID: -1259180208905194924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_71
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecfb64330630e3b0800000000000000
+      internalID: -5485324958744970010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_72
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b68795a4d2d181c0800000000000000
+      internalID: -4503086341640714568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_73
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e164fa6e6e41cd180800000000000000
+      internalID: -9089366965995223522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_74
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8a58dfc9a9f80a0800000000000000
+      internalID: -6877108106912487195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_75
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303ce8a4f46b7bfc0800000000000000
+      internalID: -3479111735450877181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_76
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab604acd78f14ee0800000000000000
+      internalID: -1278467600048690265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_77
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffd80534edc53c90800000000000000
+      internalID: -7190614850001117189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_78
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a51ef4beccb54250800000000000000
+      internalID: 5928352080488961442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_79
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2907db19f56a190800000000000000
+      internalID: -7951563012522863960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_80
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a173ddb50389e2d0800000000000000
+      internalID: -3248921595488276061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_81
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b85dd0ee1d2344c0800000000000000
+      internalID: -4304547208191190861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_82
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a269550b0aa0c30800000000000000
+      internalID: 4326447071253375517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_83
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1470294747a2b0f80800000000000000
+      internalID: -8139365221881739455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_84
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a630cd8a7b24450800000000000000
+      internalID: 6071617183522449960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_85
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e31a3b0026c90710800000000000000
+      internalID: 1660075778592347107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_86
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27665c1b36b2676b0800000000000000
+      internalID: -5299000204370549134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_87
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7555c0bb0a744eed0800000000000000
+      internalID: -2385703146941033129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_88
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff00d6ffac46ca210800000000000000
+      internalID: 1345561211708440831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_89
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f64c8821402ed190800000000000000
+      internalID: -7935870029154990345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_90
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926e18d0cf00fc860800000000000000
+      internalID: 7552256182681986601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_91
+      rect:
+        serializedVersion: 2
+        x: 2366
+        y: 0
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ba9c306f84f0200800000000000000
+      internalID: 148417534189218665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_92
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 0
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed31283234d3eb800800000000000000
+      internalID: 630008356446278622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_93
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9cc2ee3636e0940800000000000000
+      internalID: 5264254295291513336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FriendIDInputfield_94
+      rect:
+        serializedVersion: 2
+        x: 2452
+        y: 1
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042b6cbe0b3d57e10800000000000000
+      internalID: 2194893150236357184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d145e73bfd530fa45bd5ebe4b1bf89bc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FriendIDInputfield_0: -3109711086899557327
+      FriendIDInputfield_1: 5572640943691677190
+      FriendIDInputfield_10: 7816113051616953481
+      FriendIDInputfield_11: 5796643001878957898
+      FriendIDInputfield_12: -9122385816208846717
+      FriendIDInputfield_13: 1267607505316742724
+      FriendIDInputfield_14: 26933996556982042
+      FriendIDInputfield_15: -2847696981436287520
+      FriendIDInputfield_16: 3625861657419478523
+      FriendIDInputfield_17: 8913954265521954223
+      FriendIDInputfield_18: 122455528760678297
+      FriendIDInputfield_19: -3831641588946381654
+      FriendIDInputfield_2: 7852932430910720610
+      FriendIDInputfield_20: 7322571141825293409
+      FriendIDInputfield_21: -3885890568308747632
+      FriendIDInputfield_22: -5943688338738030311
+      FriendIDInputfield_23: 7812159757082268609
+      FriendIDInputfield_24: 625115212667822999
+      FriendIDInputfield_25: -4598343774494928252
+      FriendIDInputfield_26: -2217770818817209769
+      FriendIDInputfield_27: 5503127577099647756
+      FriendIDInputfield_28: -5341558198876184649
+      FriendIDInputfield_29: -3196761895450760752
+      FriendIDInputfield_3: 3948696911533913672
+      FriendIDInputfield_30: 8389211759833595846
+      FriendIDInputfield_31: -158989356242180592
+      FriendIDInputfield_32: 1790381295370659040
+      FriendIDInputfield_33: 8679721120892925004
+      FriendIDInputfield_34: 4439858565189898177
+      FriendIDInputfield_35: -2859272873662530348
+      FriendIDInputfield_36: -4999357479300082432
+      FriendIDInputfield_37: 3669277337786216793
+      FriendIDInputfield_38: -4806024227887477709
+      FriendIDInputfield_39: -3289794728477285160
+      FriendIDInputfield_4: 6620913059828884870
+      FriendIDInputfield_40: -2721103970997610463
+      FriendIDInputfield_41: 219097770889433777
+      FriendIDInputfield_42: 2754726121194142712
+      FriendIDInputfield_43: -9104335390443188472
+      FriendIDInputfield_44: 6427290186251288190
+      FriendIDInputfield_45: 5106021685758806514
+      FriendIDInputfield_46: 4928646899168896596
+      FriendIDInputfield_47: -1825390384162757047
+      FriendIDInputfield_48: -5092430301737806609
+      FriendIDInputfield_49: -7535763058229675401
+      FriendIDInputfield_5: 8589773321029115039
+      FriendIDInputfield_50: 4455547182962678229
+      FriendIDInputfield_51: -2460236574979942190
+      FriendIDInputfield_52: 5064361023513076146
+      FriendIDInputfield_53: 1995860731854305051
+      FriendIDInputfield_54: 8932134692828419760
+      FriendIDInputfield_55: 7951269528900497598
+      FriendIDInputfield_56: 1435456798707088799
+      FriendIDInputfield_57: 7970330506976181114
+      FriendIDInputfield_58: -4197384531211684423
+      FriendIDInputfield_59: 4168208167928182599
+      FriendIDInputfield_6: 1170794342789019687
+      FriendIDInputfield_60: 6756269566270146275
+      FriendIDInputfield_61: 6916709957458068832
+      FriendIDInputfield_62: 3482384855212885090
+      FriendIDInputfield_63: 7496634191713194169
+      FriendIDInputfield_64: 603956891961281547
+      FriendIDInputfield_65: -2649715261885638847
+      FriendIDInputfield_66: 4816029953961900843
+      FriendIDInputfield_67: 4342751741878216417
+      FriendIDInputfield_68: 964104249219759049
+      FriendIDInputfield_69: 3348194561998389542
+      FriendIDInputfield_7: 8152071563788639680
+      FriendIDInputfield_70: -1259180208905194924
+      FriendIDInputfield_71: -5485324958744970010
+      FriendIDInputfield_72: -4503086341640714568
+      FriendIDInputfield_73: -9089366965995223522
+      FriendIDInputfield_74: -6877108106912487195
+      FriendIDInputfield_75: -3479111735450877181
+      FriendIDInputfield_76: -1278467600048690265
+      FriendIDInputfield_77: -7190614850001117189
+      FriendIDInputfield_78: 5928352080488961442
+      FriendIDInputfield_79: -7951563012522863960
+      FriendIDInputfield_8: -7769031482823839206
+      FriendIDInputfield_80: -3248921595488276061
+      FriendIDInputfield_81: -4304547208191190861
+      FriendIDInputfield_82: 4326447071253375517
+      FriendIDInputfield_83: -8139365221881739455
+      FriendIDInputfield_84: 6071617183522449960
+      FriendIDInputfield_85: 1660075778592347107
+      FriendIDInputfield_86: -5299000204370549134
+      FriendIDInputfield_87: -2385703146941033129
+      FriendIDInputfield_88: 1345561211708440831
+      FriendIDInputfield_89: -7935870029154990345
+      FriendIDInputfield_9: -6095784583451880200
+      FriendIDInputfield_90: 7552256182681986601
+      FriendIDInputfield_91: 148417534189218665
+      FriendIDInputfield_92: 630008356446278622
+      FriendIDInputfield_93: 5264254295291513336
+      FriendIDInputfield_94: 2194893150236357184
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
