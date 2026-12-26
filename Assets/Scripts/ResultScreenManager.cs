@@ -178,6 +178,8 @@ public class ResultScreenManager : MonoBehaviour
 
     currentRoundData = roundData;
     currentCategories = categories;
+    if (titleText != null && OnlineMatchSeries.IsActive)
+        titleText.text = $"ROUND {roundData.roundNumber}  ·  {AlphabetManager.GetSelectedLetter()}";
 
     if (!gameObject.activeSelf)
     {
@@ -451,9 +453,41 @@ public class ResultScreenManager : MonoBehaviour
 
         yield return StartCoroutine(ShowWinnerEffects());
         yield return new WaitForSeconds(0.5f);
-        yield return StartCoroutine(ShowWinLossOverlay());
+        if (OnlineMatchSeries.IsActive)
+            yield return StartCoroutine(ShowSeriesRoundResults());
+        else
+            yield return StartCoroutine(ShowWinLossOverlay());
 
         animationComplete = true;
+    }
+
+    private IEnumerator ShowSeriesRoundResults()
+    {
+        int round = currentRoundData.roundNumber;
+        OnlineMatchSeries.PublishResult(round, player1TotalScore, player2TotalScore);
+        yield return new WaitUntil(() => !OnlineMatchSeries.IsActive ||
+            OnlineMatchSeries.Scoreboard.CompletedRounds >= round);
+        if (!OnlineMatchSeries.IsActive) yield break;
+
+        var standings = OnlineMatchSeries.Scoreboard;
+        string letters = OnlineMatchSeries.Letters;
+        bool localFirst = OnlineMatchSeries.LocalPlayerIsFirst;
+        int localWins = localFirst ? standings.FirstWins : standings.SecondWins;
+        int opponentWins = localFirst ? standings.SecondWins : standings.FirstWins;
+        int localSlot = localFirst ? 0 : 1;
+        player1TotalScoreText.text = standings.Scores[(round - 1) * 2 + localSlot].ToString();
+        player2TotalScoreText.text = standings.Scores[(round - 1) * 2 + 1 - localSlot].ToString();
+
+        var parent = (RectTransform)resultsScreenPanel.transform;
+        void ExitSeries() => PhotonMatchStateController.Instance.ReturnToMenu();
+        void OpenFinal() => SeriesScoreboardUI.ShowFinal(parent, titleText.font, player1Name, player2Name,
+            standings, letters, localFirst, ExitSeries);
+
+        if (standings.IsFinal)
+            AwardXPForMatch(localWins > opponentWins, localWins == opponentWins, false);
+
+        SeriesScoreboardUI.ShowRoundActions(parent, titleText.font, localWins, opponentWins, standings.IsFinal,
+            standings.IsFinal ? OpenFinal : () => OnlineMatchSeries.ReadyForNextRound(round), ExitSeries);
     }
 
     private IEnumerator AnimateInitialElements()
@@ -760,13 +794,6 @@ public class ResultScreenManager : MonoBehaviour
     {
         yield return StartCoroutine(BlurBackground());
 
-        // LEAVE PHOTON ROOM NOW (before showing overlay, but after all animations)
-        if (isMultiplayerMode && PhotonMatchManager.Instance != null)
-        {
-            Debug.Log("<color=cyan>⚡ Leaving Photon room after results animation...</color>");
-            PhotonMatchManager.Instance.CloseMatch();
-        }
-
         bool playerWon = player1TotalScore > player2TotalScore;
         bool isDraw = false;
         bool isBothLose = false;
@@ -786,6 +813,9 @@ public class ResultScreenManager : MonoBehaviour
         }
         
         AwardXPForMatch(playerWon, isDraw, isBothLose);
+
+        if (isMultiplayerMode && PhotonMatchManager.Instance != null)
+            PhotonMatchManager.Instance.CloseMatch();
 
         int matchesPlayed = 0;
         int matchWins = 0;
@@ -949,8 +979,11 @@ public class ResultScreenManager : MonoBehaviour
     
     if (isMultiplayerMode && PhotonMatchStateController.Instance != null)
     {
-        Debug.Log("<color=cyan>📤 Calling PhotonMatchStateController.FinishMatch()...</color>");
-        PhotonMatchStateController.Instance.FinishMatch();
+        // The two-player results overlay can already be leaving the room when this is clicked.
+        if (currentRoundData != null)
+            PhotonMatchStateController.Instance.ReturnToMenu();
+        else
+            PhotonMatchStateController.Instance.FinishMatch();
     }
     else
     {
@@ -1097,14 +1130,17 @@ public class ResultScreenManager : MonoBehaviour
             var opponent = PhotonMatchManager.Instance.GetOpponentPlayer();
             if (opponent != null)
             {
+                string opponentId = opponent.CustomProperties.TryGetValue("PlayFabId", out object playFabId)
+                    ? playFabId as string
+                    : opponent.UserId;
                 // Pull avatar from cache — it was stored when the match room was joined
                 string cachedAvatar = string.Empty;
-                if (AvatarManager.Instance != null)
-                    cachedAvatar = AvatarManager.Instance.GetCachedPlayerAvatar(opponent.UserId) ?? string.Empty;
+                if (AvatarManager.Instance != null && !string.IsNullOrEmpty(opponentId))
+                    cachedAvatar = AvatarManager.Instance.GetCachedPlayerAvatar(opponentId) ?? string.Empty;
 
                 opponents.Add(new OpponentData
                 {
-                    userId             = opponent.UserId,
+                    userId             = opponentId,
                     username           = opponent.NickName ?? "Opponent",
                     profilePictureUrl  = null,
                     avatarName         = cachedAvatar

@@ -316,11 +316,11 @@ public void JoinMatchByRoomName(string roomName)
     {
         if (!PhotonNetwork.InRoom || PhotonNetwork.CurrentRoom.PlayerCount < 2) return false;
 
-        string room = PhotonNetwork.CurrentRoom.Name;
+        string round = GetFinishToken();
         foreach (Player player in PhotonNetwork.PlayerListOthers)
         {
             if (!player.CustomProperties.TryGetValue(FinishedMatchKey, out object value) ||
-                !(value is string finishedRoom) || finishedRoom != room) return false;
+                !(value is string finishedRound) || finishedRound != round) return false;
         }
         return true;
     }
@@ -330,11 +330,13 @@ public void JoinMatchByRoomName(string roomName)
         if (!PhotonNetwork.InRoom || secondsLeft <= 0f) return false;
 
         int milliseconds = Mathf.CeilToInt(Mathf.Min(secondsLeft, StopGraceSeconds) * 1000f);
+        var expected = new Hashtable { { StopCallerKey, 0 } };
+        if (OnlineMatchSeries.IsActive) expected[OnlineMatchSeries.RoundKey] = OnlineMatchSeries.RoundNumber;
         return PhotonNetwork.CurrentRoom.SetCustomProperties(new Hashtable
         {
             { StopCallerKey, PhotonNetwork.LocalPlayer.ActorNumber },
             { StopDeadlineKey, unchecked(PhotonNetwork.ServerTimestamp + milliseconds) }
-        }, new Hashtable { { StopCallerKey, 0 } });
+        }, expected);
     }
 
     public static bool TryGetStopTime(out float seconds)
@@ -356,7 +358,7 @@ public void JoinMatchByRoomName(string roomName)
         
         Hashtable props = new Hashtable();
         props["finished"] = true;
-        props[FinishedMatchKey] = PhotonNetwork.CurrentRoom.Name;
+        props[FinishedMatchKey] = GetFinishToken();
         props["doubleScore"] = PowerUpManager.Instance != null && PowerUpManager.Instance.isDoubleScoreActive;
         foreach (Category category in DifficultySettings.GetCurrentCategories())
         {
@@ -365,6 +367,12 @@ public void JoinMatchByRoomName(string roomName)
         PhotonNetwork.LocalPlayer.SetCustomProperties(props);
         
         Debug.Log("<color=lime>✓ Marked as finished in Photon</color>");
+    }
+
+    private static string GetFinishToken()
+    {
+        string room = PhotonNetwork.CurrentRoom.Name;
+        return OnlineMatchSeries.IsActive ? room + ":" + OnlineMatchSeries.RoundNumber : room;
     }
     
     public Dictionary<string, string> GetOpponentAnswers()

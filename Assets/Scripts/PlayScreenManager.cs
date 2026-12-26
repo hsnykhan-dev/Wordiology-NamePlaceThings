@@ -63,6 +63,12 @@ public class PlayScreenManager : MonoBehaviour
     private GameDifficulty selectedDifficulty = GameDifficulty.Easy;
     private int selectedPlayerCount = 2;
     private OpponentType selectedOpponent = OpponentType.AI;
+    private bool bestOfThree;
+    private RectTransform formatSelector;
+    private Button singleRoundButton;
+    private Button bestOfThreeButton;
+    private VerticalLayoutGroup playLayout;
+    private float playLayoutSpacing;
     private int currentEnergy = 100;
 
     private void Start()
@@ -70,6 +76,7 @@ public class PlayScreenManager : MonoBehaviour
         Debug.Log($"<color=cyan>🎮 PlayScreenManager.Start() - Photon Status: Connected={PhotonNetwork.IsConnected}, InRoom={PhotonNetwork.InRoom}, CurrentRoom={PhotonNetwork.CurrentRoom?.Name ?? "null"}</color>");
         
         SetupButtons();
+        CreateMatchFormatSelector();
         SetDefaultSelections();
         SetActiveNavigationButton(-1);
         LoadUserData();
@@ -102,6 +109,46 @@ public class PlayScreenManager : MonoBehaviour
         SelectDifficulty(GameDifficulty.Easy);
         SelectPlayerCount(2);
         SelectOpponent(OpponentType.World);
+    }
+
+    private void CreateMatchFormatSelector()
+    {
+        if (startButton == null) return;
+
+        Transform parent = startButton.transform.parent;
+        playLayout = parent.GetComponent<VerticalLayoutGroup>();
+        if (playLayout != null) playLayoutSpacing = playLayout.spacing;
+
+        formatSelector = MatchFormatUI.CreateRect(parent, "Match Format");
+        formatSelector.SetSiblingIndex(startButton.transform.GetSiblingIndex());
+        var layout = formatSelector.gameObject.AddComponent<LayoutElement>();
+        layout.preferredHeight = 82;
+        layout.preferredWidth = 720;
+
+        singleRoundButton = MatchFormatUI.CreateButton(formatSelector, "Single Round", startLabel?.font, 33);
+        bestOfThreeButton = MatchFormatUI.CreateButton(formatSelector, "Best of 3", startLabel?.font, 33);
+        MatchFormatUI.Place((RectTransform)singleRoundButton.transform, new Vector2(348, 82), new Vector2(-182, 0));
+        MatchFormatUI.Place((RectTransform)bestOfThreeButton.transform, new Vector2(348, 82), new Vector2(182, 0));
+        singleRoundButton.onClick.AddListener(() => SelectMatchFormat(false));
+        bestOfThreeButton.onClick.AddListener(() => SelectMatchFormat(true));
+    }
+
+    private void SelectMatchFormat(bool useBestOfThree)
+    {
+        bestOfThree = useBestOfThree;
+        RefreshMatchFormatSelector();
+    }
+
+    private void RefreshMatchFormatSelector()
+    {
+        bool available = selectedPlayerCount == 2 && selectedOpponent != OpponentType.AI;
+        if (!available) bestOfThree = false;
+        if (formatSelector == null) return;
+
+        formatSelector.gameObject.SetActive(available);
+        if (playLayout != null) playLayout.spacing = available ? Mathf.Min(playLayoutSpacing, 24) : playLayoutSpacing;
+        singleRoundButton.image.color = bestOfThree ? MatchFormatUI.InactiveColor : MatchFormatUI.ActiveColor;
+        bestOfThreeButton.image.color = bestOfThree ? MatchFormatUI.ActiveColor : MatchFormatUI.InactiveColor;
     }
 
     private async void LoadUserData()
@@ -162,6 +209,7 @@ public class PlayScreenManager : MonoBehaviour
     
     if (twoPlayersOutline != null) twoPlayersOutline.SetActive(count == 2);
     if (fourPlayersOutline != null) fourPlayersOutline.SetActive(count == 4);
+    RefreshMatchFormatSelector();
     
     // Update start button text based on player count and opponent type
     
@@ -179,6 +227,7 @@ public class PlayScreenManager : MonoBehaviour
     if (aiOutline != null) aiOutline.SetActive(opponent == OpponentType.AI);
     if (friendOutline != null) friendOutline.SetActive(opponent == OpponentType.Friend);
     if (worldOutline != null) worldOutline.SetActive(opponent == OpponentType.World);
+    RefreshMatchFormatSelector();
     
     if (startLabel != null)
     {
@@ -281,7 +330,7 @@ public class PlayScreenManager : MonoBehaviour
     {
         Debug.Log($"<color=lime>✓ Opening Friend Invite Lobby ({selectedPlayerCount} players)</color>");
         FriendInviteLobbyManager.Instance.gameObject.SetActive(true);
-        FriendInviteLobbyManager.Instance.ShowLobbyAsSender(selectedDifficulty, selectedPlayerCount);
+        FriendInviteLobbyManager.Instance.ShowLobbyAsSender(selectedDifficulty, selectedPlayerCount, bestOfThree);
     }
     else
     {
@@ -322,7 +371,7 @@ public class PlayScreenManager : MonoBehaviour
     
     if (PhotonWorldChallengeManager.Instance != null)
     {
-        PhotonWorldChallengeManager.Instance.SendWorldChallenge(selectedDifficulty, selectedPlayerCount);
+        PhotonWorldChallengeManager.Instance.SendWorldChallenge(selectedDifficulty, selectedPlayerCount, bestOfThree);
         
         PlayerPrefs.SetString("GameMode", "World");
         PlayerPrefs.SetString("Difficulty", selectedDifficulty.ToString());

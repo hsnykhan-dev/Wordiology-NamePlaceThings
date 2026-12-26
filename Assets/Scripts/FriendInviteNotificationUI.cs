@@ -158,7 +158,9 @@ public class FriendInviteNotificationUI : MonoBehaviour
         if (messageText != null)
         {
             string mode = invite.playerCount > 2 ? $"{invite.playerCount}-Player" : "2-Player";
-            messageText.text = $"Invites you to a {mode} {invite.difficulty} match!";
+            messageText.text = invite.bestOfThree
+                ? $"Invites you to Best of 3 • {invite.difficulty}"
+                : $"Invites you to a {mode} {invite.difficulty} match!";
         }
 
         LoadSenderAvatar(invite);

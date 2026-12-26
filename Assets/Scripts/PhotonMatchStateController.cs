@@ -20,6 +20,7 @@ public class PhotonMatchStateController : MonoBehaviourPunCallbacks
     private string currentDifficulty;
     private string opponentId;
     private bool isGeneratingGameData = false;
+    private bool isReturningToMenu;
     
     private const string MATCH_STATE_KEY = "MatchState";
     private const string SENDER_ID_KEY = "SenderId";
@@ -48,7 +49,8 @@ public class PhotonMatchStateController : MonoBehaviourPunCallbacks
     public string GetCurrentMatchId() => currentMatchId;
     public string GetCurrentDifficulty() => currentDifficulty;
     
-    public void SenderCreateMatchRoom(string friendPlayFabId, GameDifficulty difficulty, int playerCount, string roomName)
+    public void SenderCreateMatchRoom(string friendPlayFabId, GameDifficulty difficulty, int playerCount, string roomName,
+        bool bestOfThree = false)
     {
         Debug.Log($"<color=cyan>═══ SENDER: Creating match room for {friendPlayFabId} ═══</color>");
         
@@ -74,7 +76,8 @@ public class PhotonMatchStateController : MonoBehaviourPunCallbacks
             {
                 { MATCH_STATE_KEY, (int)MatchState.InviteSent },
                 { SENDER_ID_KEY, PlayFabAuthManager.Instance.PlayFabId },
-                { DIFFICULTY_KEY, currentDifficulty }
+                { DIFFICULTY_KEY, currentDifficulty },
+                { OnlineMatchSeries.FormatKey, playerCount == 2 && bestOfThree }
             },
             CustomRoomPropertiesForLobby = new string[] { MATCH_STATE_KEY, DIFFICULTY_KEY }
         };
@@ -82,15 +85,6 @@ public class PhotonMatchStateController : MonoBehaviourPunCallbacks
         Debug.Log($"<color=yellow>🎯 Creating room with MaxPlayers={playerCount}</color>");
         PhotonNetworkManager.Instance.CreateRoom(currentMatchId, roomOptions);
         Debug.Log($"<color=lime>✓ SENDER: Creating room {currentMatchId} with MatchState=InviteSent</color>");
-        
-        // Set custom properties for sender
-        Hashtable playerProps = new Hashtable
-        {
-            { "PlayFabId", PlayFabAuthManager.Instance.PlayFabId },
-            { "Username", PlayFabAuthManager.Instance.Username }
-        };
-        PhotonNetwork.LocalPlayer.SetCustomProperties(playerProps);
-        Debug.Log($"<color=cyan>SENDER: Set custom properties PlayFabId={PlayFabAuthManager.Instance.PlayFabId}</color>");
     }
     
     public void ReceiverJoinMatchRoom(string matchId, string senderPlayFabId, GameDifficulty difficulty, int playerCount, string gameMode)
@@ -299,6 +293,13 @@ public override void OnPlayerLeftRoom(Photon.Realtime.Player otherPlayer)
 {
     base.OnPlayerLeftRoom(otherPlayer);
 
+    if (OnlineMatchSeries.IsActive && PhotonNetwork.CurrentRoom.CustomProperties.ContainsKey(OnlineMatchSeries.RoundKey))
+    {
+        if (!OnlineMatchSeries.Scoreboard.IsFinal)
+            StartCoroutine(LeaveRoomAndReturnToMenu());
+        return;
+    }
+
     if (PhotonNetwork.CurrentRoom == null ||
         !PhotonNetwork.CurrentRoom.Name.StartsWith("Friend_", StringComparison.Ordinal))
         return;
@@ -343,6 +344,24 @@ public override void OnPlayerLeftRoom(Photon.Realtime.Player otherPlayer)
         }
     }
 }
+
+    public override void OnPlayerPropertiesUpdate(Player targetPlayer, Hashtable changedProps)
+    {
+        if (!changedProps.ContainsKey(OnlineMatchSeries.ReadyKey) || !OnlineMatchSeries.CanAdvance() ||
+            !TryGetSyncedGameData(out _, out List<Category> categories)) return;
+
+        int round = OnlineMatchSeries.RoundNumber;
+        string letters = OnlineMatchSeries.Letters;
+        char letter = AlphabetManager.SelectPlayableLetter(categories, letters);
+        PhotonNetwork.CurrentRoom.SetCustomProperties(new Hashtable
+        {
+            { OnlineMatchSeries.RoundKey, round + 1 },
+            { OnlineMatchSeries.LettersKey, letters + letter },
+            { LETTER_KEY, letter.ToString() },
+            { PhotonMatchManager.StopCallerKey, 0 },
+            { MATCH_STATE_KEY, (int)MatchState.Loading }
+        }, new Hashtable { { OnlineMatchSeries.RoundKey, round } });
+    }
 
     
     public override void OnRoomPropertiesUpdate(Hashtable propertiesThatChanged)
@@ -771,6 +790,14 @@ private IEnumerator GenerateAndSyncGameData(GameDifficulty difficulty)
 {
     Debug.Log($"<color=cyan>🎮 MASTER: GenerateAndSyncGameData coroutine started. Difficulty={difficulty}</color>");
     yield return new WaitForSeconds(3f);
+
+    if (!PhotonNetwork.InRoom || !PhotonNetwork.IsMasterClient ||
+        (OnlineMatchSeries.IsActive &&
+            (PhotonNetwork.CurrentRoom.PlayerCount != 2 || PhotonNetwork.PlayerList.Any(player => player.IsInactive))))
+    {
+        isGeneratingGameData = false;
+        yield break;
+    }
     
     Debug.Log("<color=cyan>🎲 MASTER: Selecting alphabet and categories...</color>");
     
@@ -789,6 +816,14 @@ private IEnumerator GenerateAndSyncGameData(GameDifficulty difficulty)
         { LETTER_KEY, selectedLetter.ToString() },
         { CATEGORIES_KEY, categoriesStr }
     };
+
+    if (OnlineMatchSeries.IsActive)
+    {
+        PhotonNetwork.CurrentRoom.IsOpen = false;
+        gameData[OnlineMatchSeries.RoundKey] = 1;
+        gameData[OnlineMatchSeries.LettersKey] = selectedLetter.ToString();
+        gameData[OnlineMatchSeries.FirstActorKey] = PhotonNetwork.PlayerList.Min(player => player.ActorNumber);
+    }
     
     Debug.Log($"<color=cyan>  Setting room properties: Letter={gameData[LETTER_KEY]}, Categories={gameData[CATEGORIES_KEY]}</color>");
     PhotonNetwork.CurrentRoom.SetCustomProperties(gameData);
@@ -835,6 +870,11 @@ private IEnumerator GenerateAndSyncGameData(GameDifficulty difficulty)
         
         SceneManager.LoadScene("Loading Screen");
     }
+
+    public void ReturnToMenu()
+    {
+        StartCoroutine(LeaveRoomAndReturnToMenu());
+    }
     
     private void HandlePlaying()
     {
@@ -857,6 +897,8 @@ private IEnumerator GenerateAndSyncGameData(GameDifficulty difficulty)
     
     private IEnumerator LeaveRoomAndReturnToMenu()
     {
+        if (isReturningToMenu) yield break;
+        isReturningToMenu = true;
         Debug.Log("<color=cyan>🏁 LeaveRoomAndReturnToMenu coroutine started</color>");
         yield return new WaitForSeconds(2f);
         
@@ -942,6 +984,7 @@ private IEnumerator GenerateAndSyncGameData(GameDifficulty difficulty)
         currentDifficulty = null;
         opponentId = null;
         isGeneratingGameData = false;
+        isReturningToMenu = false;
         
         Debug.Log("<color=lime>✓ Match state reset, loading Main Menu...</color>");
         SceneManager.LoadScene("Main Menu");

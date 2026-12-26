@@ -151,7 +151,7 @@ public class GameManager : MonoBehaviour
 
         if (roundManager != null)
         {
-            roundManager.StartRound(1, true);
+            roundManager.StartRound(OnlineMatchSeries.RoundNumber, true);
         }
     }
 

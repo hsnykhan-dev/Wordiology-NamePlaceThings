@@ -52,7 +52,7 @@ public class FriendInviteLobbyManager : MonoBehaviour
 }
 
     
-    public void ShowLobbyAsSender(GameDifficulty difficulty, int playerCount)
+    public void ShowLobbyAsSender(GameDifficulty difficulty, int playerCount, bool bestOfThree = false)
     {
         maxPlayers = playerCount;
         isSender = true;
@@ -104,10 +104,10 @@ public class FriendInviteLobbyManager : MonoBehaviour
         Debug.Log($"<color=yellow>• Player Count: {playerCount}</color>");
         Debug.Log($"<color=yellow>• Difficulty: {difficulty}</color>");
         
-        CreatePhotonRoomForMatch(difficulty, playerCount);
+        CreatePhotonRoomForMatch(difficulty, playerCount, bestOfThree);
     }
     
-    private void CreatePhotonRoomForMatch(GameDifficulty difficulty, int playerCount)
+    private void CreatePhotonRoomForMatch(GameDifficulty difficulty, int playerCount, bool bestOfThree)
     {
         if (currentInvite == null)
         {
@@ -129,7 +129,8 @@ public class FriendInviteLobbyManager : MonoBehaviour
             PlayFabAuthManager.Instance.PlayFabId,
             difficulty,
             playerCount,
-            roomName
+            roomName,
+            bestOfThree
         );
         
         Debug.Log($"<color=cyan>✓ Room creation initiated. Friends can now join {roomName}</color>");

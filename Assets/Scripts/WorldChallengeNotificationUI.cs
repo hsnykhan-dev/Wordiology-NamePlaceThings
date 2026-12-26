@@ -67,7 +67,9 @@ public class WorldChallengeNotificationUI : MonoBehaviour
         
         if (messageText != null)
         {
-            messageText.text = $"Challenges you to a {challenge.difficulty} mode duel!";
+            messageText.text = challenge.bestOfThree
+                ? $"Challenges you to Best of 3 • {challenge.difficulty}"
+                : $"Challenges you to a {challenge.difficulty} mode duel!";
         }
         
         if (notificationPanel != null)

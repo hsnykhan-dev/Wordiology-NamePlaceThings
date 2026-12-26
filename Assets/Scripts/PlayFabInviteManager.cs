@@ -67,6 +67,7 @@ public class PlayFabInviteManager : MonoBehaviour
             roomName = roomName,
             difficulty = difficulty.ToString(),
             playerCount = playerCount,
+            bestOfThree = OnlineMatchSeries.IsActive && PhotonNetwork.CurrentRoom.Name == existingRoomName,
             status = GameInviteStatus.Pending
         };
         

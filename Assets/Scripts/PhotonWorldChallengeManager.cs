@@ -58,7 +58,7 @@ public class PhotonWorldChallengeManager : MonoBehaviourPunCallbacks
         Debug.Log("<color=cyan>PhotonWorldChallengeManager initialized</color>");
     }
     
-    public void SendWorldChallenge(GameDifficulty difficulty, int playerCount)
+    public void SendWorldChallenge(GameDifficulty difficulty, int playerCount, bool bestOfThree = false)
     {
         if (PlayFabAuthManager.Instance == null || !PlayFabAuthManager.Instance.IsAuthenticated)
         {
@@ -88,6 +88,7 @@ public class PhotonWorldChallengeManager : MonoBehaviourPunCallbacks
             challengerDisplayId = PlayFabAuthManager.Instance.DisplayId,
             difficulty = difficulty.ToString(),
             playerCount = playerCount,
+            bestOfThree = playerCount == 2 && bestOfThree,
             status = WorldChallengeStatus.Pending
         };
         
@@ -217,7 +218,8 @@ public class PhotonWorldChallengeManager : MonoBehaviourPunCallbacks
             CustomRoomProperties = new ExitGames.Client.Photon.Hashtable
             {
                 { "Difficulty", challenge.difficulty },
-                { "Mode", "World" }
+                { "Mode", "World" },
+                { OnlineMatchSeries.FormatKey, challenge.bestOfThree }
             }
         };
         
@@ -482,67 +484,22 @@ public class PhotonWorldChallengeManager : MonoBehaviourPunCallbacks
     
     private IEnumerator DelayedAcceptFlow(WorldChallenge challenge)
     {
-        Debug.Log($"<color=cyan>⏳ ACCEPTOR: Waiting 2s for challenger to create room...</color>");
+        // Give the challenger a head start on creating the private room.
         yield return new WaitForSeconds(2f);
-        
-        Debug.Log($"<color=cyan>🔄 ACCEPTOR: Leaving current room to join match room...</color>");
-        
-        PhotonNetworkManager.Instance?.LeaveRoomWithoutAutoJoin();
-        
-        bool leftRoom = false;
-        System.Action onLeftRoom = null;
-        onLeftRoom = () =>
+
+        if (PhotonMatchStateController.Instance == null || !PhotonNetwork.InRoom ||
+            PhotonNetwork.CurrentRoom.Name != GLOBAL_LOBBY_ROOM_NAME)
         {
-            PhotonNetworkManager.Instance.OnRoomLeft -= onLeftRoom;
-            leftRoom = true;
-        };
-        PhotonNetworkManager.Instance.OnRoomLeft += onLeftRoom;
-        
-        float timeout = 10f;
-        float elapsed = 0f;
-        while (!leftRoom && elapsed < timeout)
-        {
-            yield return new WaitForSeconds(0.1f);
-            elapsed += 0.1f;
-        }
-        
-        if (!leftRoom)
-        {
-            Debug.LogError("<color=red>❌ ACCEPTOR: Failed to leave room!</color>");
+            OnChallengeFailed?.Invoke("Could not join the World match. Please try again.");
+            World2PlayerReceiverWindow.Instance?.HideWindow();
             yield break;
         }
-        
-        Debug.Log("<color=cyan>✓ ACCEPTOR: Left room, now EXPLICITLY joining lobby...</color>");
-        
-        PhotonNetwork.JoinLobby();
-        
-        System.Action onJoinedLobby = null;
-        onJoinedLobby = () =>
-        {
-            PhotonNetworkManager.Instance.OnLobbyJoined -= onJoinedLobby;
-            
-            Debug.Log($"<color=cyan>✓ ACCEPTOR: In lobby, now joining match room: {challenge.matchId}...</color>");
-            
-            if (PhotonMatchStateController.Instance != null)
-            {
-                Debug.Log($"<color=cyan>🌍 WORLD RECEIVER: Joining world challenge room...</color>");
-                PhotonMatchStateController.Instance.ReceiverJoinMatchRoom(
-                    challenge.matchId, 
-                    challenge.challengerId, 
-                    ParseDifficulty(challenge.difficulty), 
-                    challenge.playerCount,
-                    "World"
-                );
-            }
-            else
-            {
-                Debug.LogError("<color=red>❌ PhotonMatchStateController.Instance is NULL!</color>");
-            }
-        };
-        
-        PhotonNetworkManager.Instance.OnLobbyJoined += onJoinedLobby;
+
+        // The network manager leaves the global room and queues the private join for OnJoinedLobby.
+        PhotonMatchStateController.Instance.ReceiverJoinMatchRoom(challenge.matchId, challenge.challengerId,
+            ParseDifficulty(challenge.difficulty), challenge.playerCount, "World");
     }
-    
+
     private void SendAcceptNotificationToChallenger(WorldChallenge challenge)
     {
         Debug.Log($"<color=cyan>📤 ACCEPTOR: Sending accept notification to GLOBAL_LOBBY...</color>");

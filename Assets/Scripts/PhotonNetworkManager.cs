@@ -103,7 +103,7 @@ public class PhotonNetworkManager : MonoBehaviourPunCallbacks
     
     private void CheckPhotonState()
     {
-        if (PhotonNetwork.IsConnectedAndReady && !PhotonNetwork.InLobby && !PhotonNetwork.InRoom)
+        if (PhotonNetwork.NetworkClientState == ClientState.ConnectedToMasterServer)
         {
             Debug.Log("<color=yellow>⚠ Photon connected but not in lobby. Manually joining lobby...</color>");
             PhotonNetwork.JoinLobby();

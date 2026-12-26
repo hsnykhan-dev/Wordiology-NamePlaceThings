@@ -39,25 +39,28 @@ public class AlphabetManager : MonoBehaviour
         return staticSelectedLetter;
     }
 
-    public static char SelectPlayableLetter(IReadOnlyList<Category> categories)
+    public static char SelectPlayableLetter(IReadOnlyList<Category> categories, string excluded = "")
     {
         var letters = new List<char>();
         WordDatabase words = WordDatabase.Instance;
-        if (words == null) return SelectRandomLetter();
-
         foreach (char letter in ALPHABET)
         {
+            if (excluded.IndexOf(letter) >= 0) continue;
             bool playable = true;
             foreach (Category category in categories)
             {
-                if (words.HasWordStartingWith(category, letter)) continue;
+                if (words == null || words.HasWordStartingWith(category, letter)) continue;
                 playable = false;
                 break;
             }
             if (playable) letters.Add(letter);
         }
 
-        if (letters.Count == 0) return SelectRandomLetter();
+        if (letters.Count == 0)
+        {
+            foreach (char letter in ALPHABET)
+                if (excluded.IndexOf(letter) < 0) letters.Add(letter);
+        }
         staticSelectedLetter = letters[Random.Range(0, letters.Count)];
         return staticSelectedLetter;
     }

@@ -203,6 +203,7 @@ public class GameInvite
     public string roomName;
     public string difficulty;
     public int playerCount;
+    public bool bestOfThree;
     public string matchId;
     public GameInviteStatus status;
     public long timestamp;
@@ -273,6 +274,7 @@ public class WorldChallenge
     public int challengerRankTier;
     public string difficulty;
     public int playerCount;
+    public bool bestOfThree;
     public string matchId;
     public string acceptedBy;
     public WorldChallengeStatus status;
