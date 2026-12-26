@@ -47,14 +47,10 @@ public class DifficultySelectionManager : MonoBehaviour
         DifficultySettings.SetDifficulty(difficulty);
         Debug.Log($"Selected difficulty: {difficulty}");
         
-        if (SceneTransitionManager.Instance != null)
-        {
-            SceneTransitionManager.Instance.LoadScene("Loading Screen");
-        }
-        else
-        {
-            SceneManager.LoadScene("Loading Screen", LoadSceneMode.Single);
-        }
+        PlayerPrefs.SetString("GameMode", "AI");
+        PlayerPrefs.SetString("Difficulty", difficulty.ToString());
+        PlayerPrefs.SetInt("PlayerCount", 2);
+        LoadingScreenManager.LoadPractice();
     }
 
     private void OnBackClicked()

@@ -99,6 +99,7 @@ public class FriendInviteLobbyManager : MonoBehaviour
         LoadFriendsList();
         
         lobbyPanel?.SetActive(true);
+        WordiologyCanvas.Lift(lobbyPanel);
         
         Debug.Log($"<color=cyan>═══ Sender Lobby Opened ═══</color>");
         Debug.Log($"<color=yellow>• Player Count: {playerCount}</color>");

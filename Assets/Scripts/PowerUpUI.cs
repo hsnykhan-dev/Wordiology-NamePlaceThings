@@ -23,6 +23,8 @@ public class PowerUpUI : MonoBehaviour
     public Color normalColor = Color.white;
     public Color grayscaleColor = new Color(0.5f, 0.5f, 0.5f, 1f);
 
+    private bool inputEnabled;
+
     private void Start()
     {
         if (doubleScoreButton != null)
@@ -41,6 +43,16 @@ public class PowerUpUI : MonoBehaviour
             PowerUpManager.Instance.OnUsageTrackerUpdated += OnUsageTrackerUpdated;
         }
 
+        UpdateUI();
+    }
+
+    private void Update()
+    {
+        var round = GameManager.Instance != null ? GameManager.Instance.roundManager : null;
+        bool canPlay = round != null && round.IsInputEnabled();
+        if (canPlay == inputEnabled) return;
+
+        inputEnabled = canPlay;
         UpdateUI();
     }
 
@@ -87,7 +99,7 @@ public class PowerUpUI : MonoBehaviour
 
         int usedCount = PowerUpManager.Instance.GetUsedCount(type);
         int limit = PowerUpManager.Instance.GetLimit(type);
-        bool canUse = PowerUpManager.Instance.CanUsePowerUp(type);
+        bool canUse = inputEnabled && PowerUpManager.Instance.CanUsePowerUp(type);
 
         if (countText != null)
         {

@@ -96,6 +96,7 @@ public class World2PlayerSenderWindow : MonoBehaviour
         if (windowPanel != null)
         {
             windowPanel.SetActive(true);
+            WordiologyCanvas.Lift(windowPanel);
         }
         
         Debug.Log($"<color=lime>✓ WORLD CHALLENGER: Waiting window shown for challenge {challenge.challengeId}</color>");

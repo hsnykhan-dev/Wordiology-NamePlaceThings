@@ -98,6 +98,7 @@ public class ResultScreenManager : MonoBehaviour
     private List<Category> currentCategories;
     private bool animationComplete = false;
     private bool isMultiplayerMode = false;
+    private WordiologyResults presentation;
 
     private string player1Name = "Player";
     private string player2Name = "Opponent";
@@ -293,6 +294,8 @@ public class ResultScreenManager : MonoBehaviour
     private IEnumerator ShowResultsSequence()
     {
         DeterminePlayerNames();
+        presentation = WordiologyResults.Show(resultsScreenPanel.transform, currentRoundData, currentCategories,
+            player1Name, player2Name, OnMainMenuClicked);
 
         if (isMultiplayerMode)
         {
@@ -478,16 +481,20 @@ public class ResultScreenManager : MonoBehaviour
         player1TotalScoreText.text = standings.Scores[(round - 1) * 2 + localSlot].ToString();
         player2TotalScoreText.text = standings.Scores[(round - 1) * 2 + 1 - localSlot].ToString();
 
-        var parent = (RectTransform)resultsScreenPanel.transform;
         void ExitSeries() => PhotonMatchStateController.Instance.ReturnToMenu();
-        void OpenFinal() => SeriesScoreboardUI.ShowFinal(parent, titleText.font, player1Name, player2Name,
-            standings, letters, localFirst, ExitSeries);
+        void OpenFinal() => presentation.ShowFinal(resultsScreenPanel.transform, standings, letters, localFirst,
+            player1Name, player2Name, ExitSeries);
+        void NextRound()
+        {
+            OnlineMatchSeries.ReadyForNextRound(round);
+            presentation.WaitForOpponent();
+        }
 
         if (standings.IsFinal)
             AwardXPForMatch(localWins > opponentWins, localWins == opponentWins, false);
 
-        SeriesScoreboardUI.ShowRoundActions(parent, titleText.font, localWins, opponentWins, standings.IsFinal,
-            standings.IsFinal ? OpenFinal : () => OnlineMatchSeries.ReadyForNextRound(round), ExitSeries);
+        presentation.SetAction($"Series {localWins}–{opponentWins}", standings.IsFinal ? "Final Results" : "Next Round",
+            standings.IsFinal ? OpenFinal : NextRound);
     }
 
     private IEnumerator AnimateInitialElements()
@@ -817,6 +824,14 @@ public class ResultScreenManager : MonoBehaviour
         if (isMultiplayerMode && PhotonMatchManager.Instance != null)
             PhotonMatchManager.Instance.CloseMatch();
 
+        if (presentation != null)
+        {
+            string summary = playerWon ? "You win!" : isDraw ? "Draw" : isBothLose ? "Both lose" : "Round lost";
+            presentation.SetAction(summary, isMultiplayerMode ? "Home" : "Play Again",
+                isMultiplayerMode ? OnMainMenuClicked : HandleAIRematch);
+            yield break;
+        }
+
         int matchesPlayed = 0;
         int matchWins = 0;
         
@@ -956,15 +971,7 @@ public class ResultScreenManager : MonoBehaviour
     private void HandleAIRematch()
     {
         Debug.Log("<color=cyan>Starting AI rematch with same difficulty...</color>");
-
-        if (SceneTransitionManager.Instance != null)
-        {
-            SceneTransitionManager.Instance.LoadScene("Loading Screen");
-        }
-        else
-        {
-            SceneManager.LoadScene("Loading Screen");
-        }
+        LoadingScreenManager.LoadPractice();
     }
 
     private void HandleMultiplayerRematch()
@@ -973,7 +980,7 @@ public class ResultScreenManager : MonoBehaviour
         OnMainMenuClicked();
     }
 
-    private void OnMainMenuClicked()
+    internal void OnMainMenuClicked()
 {
     Debug.Log($"<color=magenta>🏠 OnMainMenuClicked() - isMultiplayerMode={isMultiplayerMode}, PhotonMatchStateController.Instance={PhotonMatchStateController.Instance != null}</color>");
     

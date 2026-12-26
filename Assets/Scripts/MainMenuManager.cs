@@ -70,6 +70,7 @@ public class MainMenuManager : MonoBehaviour
         LoadBadgeDatabase();
         
         SetupButtons();
+        WordiologyMatchSetup.ShowHome(transform, OnProfileClicked, OnPlayClicked, OnLeaderboardClicked, OnSocialCircleClicked);
         SetActiveNavigationButton(0);
         
         WaitForPlayFabAndLoad();

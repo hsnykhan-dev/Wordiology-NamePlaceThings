@@ -44,6 +44,7 @@ public class ConfirmationDialog : MonoBehaviour
         if (dialogPanel != null)
         {
             dialogPanel.SetActive(true);
+            WordiologyCanvas.Lift(dialogPanel);
         }
         
         if (messageText != null)

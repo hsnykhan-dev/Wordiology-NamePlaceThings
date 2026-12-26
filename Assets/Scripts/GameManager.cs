@@ -54,9 +54,10 @@ public class GameManager : MonoBehaviour
     {
         Debug.LogWarning("No active categories from DifficultySettings! Defaulting to Easy difficulty.");
         DifficultySettings.SetDifficulty(Difficulty.Easy);
-        activeCategories = DifficultySettings.GetRoundCategories(Difficulty.Easy);
+        var round = DifficultySettings.CreateRound(Difficulty.Easy);
+        activeCategories = round.Categories;
         DifficultySettings.SetCategories(activeCategories);
-        AlphabetManager.SelectPlayableLetter(activeCategories);
+        AlphabetManager.SetSelectedLetter(round.Letter);
     }
     
     Debug.Log($"<color=cyan>Game initialized with {activeCategories.Count} categories: {string.Join(", ", activeCategories)}</color>");

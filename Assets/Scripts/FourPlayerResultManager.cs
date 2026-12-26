@@ -39,6 +39,7 @@ public class FourPlayerResultManager : MonoBehaviour
     [SerializeField] private float overlayDelay = 1.0f;
     
     private FourPlayerMatchResult matchResult;
+    private WordiologyResults presentation;
     private int[] currentTotalScores = new int[4];
     
     private void Awake()
@@ -70,6 +71,8 @@ public class FourPlayerResultManager : MonoBehaviour
         
         HideGameScreen();
         ShowResultsPanel();
+        if (resultScreenManager != null)
+            presentation = WordiologyResults.ShowFour(resultsPanel.transform, result, resultScreenManager.OnMainMenuClicked);
         
         StartCoroutine(AnimateResultsSequence());
     }
@@ -359,7 +362,17 @@ public class FourPlayerResultManager : MonoBehaviour
         RecordFourPlayerMatchHistory(matchResult);
         
         // Use shared overlay from ResultScreenManager
-        resultScreenManager.ShowOverlayForResult(matchResult, isSharedVictory);
+        if (presentation != null)
+        {
+            string summary = matchResult == MatchResult.Draw ? "Draw" :
+                matchResult == MatchResult.Win ? (isSharedVictory ? "Shared victory" : "You win!") :
+                this.matchResult.allLose ? "All players lose" : "Round lost";
+            presentation.SetAction(summary, "Home", resultScreenManager.OnMainMenuClicked);
+        }
+        else
+        {
+            resultScreenManager.ShowOverlayForResult(matchResult, isSharedVictory);
+        }
     }
 
     /// <summary>Builds opponent list from match result player scores and saves to MatchHistoryManager.</summary>

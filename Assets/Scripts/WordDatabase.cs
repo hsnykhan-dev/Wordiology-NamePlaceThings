@@ -38,6 +38,8 @@ public class WordDatabase : MonoBehaviour
     [Header("Person")]
     public TextAsset anyNameDatabase;
     public TextAsset historicalFiguresDatabase;
+    public TextAsset authorsDatabase;
+    public TextAsset actorsActressesDatabase;
     public TextAsset politiciansDatabase;
     public TextAsset athletesDatabase;
 
@@ -56,6 +58,7 @@ public class WordDatabase : MonoBehaviour
     public TextAsset mammalsDatabase;
     public TextAsset birdsDatabase;
     public TextAsset insectsDatabase;
+    public TextAsset reptilesDatabase;
     public TextAsset seaCreaturesDatabase;
 
     [Header("Entertainment Sub-Categories")]
@@ -66,6 +69,8 @@ public class WordDatabase : MonoBehaviour
     [Header("Brands Sub-Categories")]
     public TextAsset clothingBrandDatabase;
     public TextAsset shoesBrandDatabase;
+    public TextAsset watchesBrandDatabase;
+    public TextAsset electronicsBrandDatabase;
     public TextAsset automobileBrandDatabase;
     public TextAsset perfumeBrandDatabase;
 
@@ -80,7 +85,7 @@ public class WordDatabase : MonoBehaviour
     public TextAsset toolsDatabase;
 
     private Dictionary<Category, HashSet<string>> wordDictionaries;
-    private Dictionary<Category, List<Category>> mainCategoryToSubCategories;
+    private Dictionary<Category, HashSet<char>> startingLetters;
     private const int LEVENSHTEIN_THRESHOLD = 2;
 
     private void Awake()
@@ -89,7 +94,6 @@ public class WordDatabase : MonoBehaviour
         {
             instance = this;
             DontDestroyOnLoad(gameObject);
-            InitializeSubCategoryMappings();
             LoadDatabases();
         }
         else
@@ -98,73 +102,14 @@ public class WordDatabase : MonoBehaviour
         }
     }
 
-    private void InitializeSubCategoryMappings()
-    {
-        mainCategoryToSubCategories = new Dictionary<Category, List<Category>>
-        {
-            { 
-                Category.Place, 
-                new List<Category> 
-                { 
-                    Category.Countries, Category.Cities, Category.Landmarks
-                } 
-            },
-            { 
-                Category.Food, 
-                new List<Category> 
-                { 
-                    Category.Vegetables, Category.Fruits, Category.CuisineDishes, 
-                    Category.SweetBakery
-                } 
-            },
-            { 
-                Category.AnimalBirds, 
-                new List<Category> 
-                { 
-                    Category.Mammals, Category.Birds, Category.Insects, 
-                    Category.SeaCreatures
-                } 
-            },
-            { 
-                Category.Entertainment, 
-                new List<Category> 
-                { 
-                    Category.Movies, Category.TVShows
-                } 
-            },
-            { 
-                Category.Brands, 
-                new List<Category> 
-                { 
-                    Category.ClothingBrand, Category.ShoesBrand, Category.AutomobileBrand, 
-                    Category.PerfumeBrand
-                } 
-            },
-            { 
-                Category.Sports, 
-                new List<Category> 
-                { 
-                    Category.IndoorSports, Category.OutdoorSports, Category.VideoGames
-                } 
-            },
-            { 
-                Category.Things, 
-                new List<Category> 
-                { 
-                    Category.HouseholdItems, Category.Electronics, Category.Tools
-                } 
-            }
-        };
-    }
-
     private void LoadDatabases()
     {
         wordDictionaries = new Dictionary<Category, HashSet<string>>();
 
-        wordDictionaries[Category.Person] = LoadWordsFromFile(anyNameDatabase);
-        wordDictionaries[Category.Person].UnionWith(LoadWordsFromFile(historicalFiguresDatabase));
-        wordDictionaries[Category.Person].UnionWith(LoadWordsFromFile(politiciansDatabase));
-        wordDictionaries[Category.Person].UnionWith(LoadWordsFromFile(athletesDatabase));
+        wordDictionaries[Category.CommonName] = LoadWordsFromFile(anyNameDatabase);
+        wordDictionaries[Category.Authors] = LoadWordsFromFile(authorsDatabase);
+        wordDictionaries[Category.HistoricalFigures] = LoadWordsFromFile(historicalFiguresDatabase);
+        wordDictionaries[Category.Actors] = LoadWordsFromFile(actorsActressesDatabase);
 
         wordDictionaries[Category.Countries] = LoadWordsFromFile(countriesDatabase);
         wordDictionaries[Category.Cities] = LoadWordsFromFile(citiesDatabase);
@@ -178,13 +123,16 @@ public class WordDatabase : MonoBehaviour
         wordDictionaries[Category.Mammals] = LoadWordsFromFile(mammalsDatabase);
         wordDictionaries[Category.Birds] = LoadWordsFromFile(birdsDatabase);
         wordDictionaries[Category.Insects] = LoadWordsFromFile(insectsDatabase);
+        wordDictionaries[Category.Reptiles] = LoadWordsFromFile(reptilesDatabase);
         wordDictionaries[Category.SeaCreatures] = LoadWordsFromFile(seaCreaturesDatabase);
 
-        wordDictionaries[Category.Movies] = LoadWordsFromFile(moviesDatabase);
+        wordDictionaries[Category.Movies] = LoadWordsFromFile(moviesDatabase != null ? moviesDatabase : entertainmentDatabase);
         wordDictionaries[Category.TVShows] = LoadWordsFromFile(tvShowsDatabase);
 
         wordDictionaries[Category.ClothingBrand] = LoadWordsFromFile(clothingBrandDatabase);
         wordDictionaries[Category.ShoesBrand] = LoadWordsFromFile(shoesBrandDatabase);
+        wordDictionaries[Category.WatchesBrand] = LoadWordsFromFile(watchesBrandDatabase);
+        wordDictionaries[Category.ElectronicsBrand] = LoadWordsFromFile(electronicsBrandDatabase);
         wordDictionaries[Category.AutomobileBrand] = LoadWordsFromFile(automobileBrandDatabase);
         wordDictionaries[Category.PerfumeBrand] = LoadWordsFromFile(perfumeBrandDatabase);
 
@@ -196,55 +144,26 @@ public class WordDatabase : MonoBehaviour
         wordDictionaries[Category.Electronics] = LoadWordsFromFile(electronicsDatabase);
         wordDictionaries[Category.Tools] = LoadWordsFromFile(toolsDatabase);
 
-        wordDictionaries[Category.Place] = CombineSubCategories(
-            Category.Countries, Category.Cities, Category.Landmarks
-        );
+        foreach (Category category in System.Enum.GetValues(typeof(Category)).Cast<Category>().Where(DifficultySettings.IsMainCategory))
+        {
+            var words = new HashSet<string>();
+            foreach (Category subCategory in DifficultySettings.GetSubCategories(category))
+                words.UnionWith(wordDictionaries[subCategory]);
+            wordDictionaries[category] = words;
+        }
 
-        wordDictionaries[Category.Food] = CombineSubCategories(
-            Category.Vegetables, Category.Fruits, Category.CuisineDishes, Category.SweetBakery
-        );
-
-        wordDictionaries[Category.AnimalBirds] = CombineSubCategories(
-            Category.Mammals, Category.Birds, Category.Insects, Category.SeaCreatures
-        );
-
-        wordDictionaries[Category.Entertainment] = CombineSubCategories(
-            Category.Movies, Category.TVShows
-        );
+        wordDictionaries[Category.Person].UnionWith(LoadWordsFromFile(politiciansDatabase));
+        wordDictionaries[Category.Person].UnionWith(LoadWordsFromFile(athletesDatabase));
+        wordDictionaries[Category.AnimalBirds].UnionWith(wordDictionaries[Category.Insects]);
+        wordDictionaries[Category.Brands].UnionWith(wordDictionaries[Category.ShoesBrand]);
         wordDictionaries[Category.Entertainment].UnionWith(LoadWordsFromFile(entertainmentDatabase));
 
-        wordDictionaries[Category.Brands] = CombineSubCategories(
-            Category.ClothingBrand, Category.ShoesBrand, Category.AutomobileBrand, Category.PerfumeBrand
-        );
-
-        wordDictionaries[Category.Sports] = CombineSubCategories(
-            Category.IndoorSports, Category.OutdoorSports, Category.VideoGames
-        );
-
-        wordDictionaries[Category.Things] = CombineSubCategories(
-            Category.HouseholdItems, Category.Electronics, Category.Tools
-        );
-
+        startingLetters = wordDictionaries.ToDictionary(
+            entry => entry.Key,
+            entry => entry.Value.Select(word => char.ToUpperInvariant(word[0])).ToHashSet());
         LogDatabaseStats();
     }
 
-    private HashSet<string> CombineSubCategories(params Category[] subCategories)
-    {
-        HashSet<string> combined = new HashSet<string>();
-        
-        foreach (Category subCategory in subCategories)
-        {
-            if (wordDictionaries.ContainsKey(subCategory))
-            {
-                foreach (string word in wordDictionaries[subCategory])
-                {
-                    combined.Add(word);
-                }
-            }
-        }
-        
-        return combined;
-    }
 
     private void LogDatabaseStats()
     {
@@ -287,7 +206,9 @@ public class WordDatabase : MonoBehaviour
         string[] lines = textAsset.text.Split('\n');
         foreach (string line in lines)
         {
-            string word = line.Trim().ToLower();
+            string word = line.Trim().ToLowerInvariant();
+            int annotation = word.IndexOf(" (also ", System.StringComparison.Ordinal);
+            if (annotation >= 0) word = word.Substring(0, annotation);
             if (!string.IsNullOrEmpty(word))
             {
                 words.Add(word);
@@ -299,12 +220,7 @@ public class WordDatabase : MonoBehaviour
 
     public bool HasWordStartingWith(Category category, char letter)
     {
-        if (!wordDictionaries.TryGetValue(category, out HashSet<string> words)) return false;
-        foreach (string word in words)
-        {
-            if (char.ToUpperInvariant(word[0]) == letter) return true;
-        }
-        return false;
+        return startingLetters.TryGetValue(category, out var letters) && letters.Contains(letter);
     }
 
     public bool IsValidWord(Category category, string word)
@@ -312,7 +228,7 @@ public class WordDatabase : MonoBehaviour
         if (string.IsNullOrEmpty(word)) return false;
         if (!wordDictionaries.ContainsKey(category)) return false;
 
-        string normalizedWord = word.Trim().ToLower();
+        string normalizedWord = word.Trim().ToLowerInvariant();
         return wordDictionaries[category].Contains(normalizedWord);
     }
 
@@ -322,7 +238,7 @@ public class WordDatabase : MonoBehaviour
         if (string.IsNullOrEmpty(word)) return false;
         if (!wordDictionaries.ContainsKey(category)) return false;
 
-        string normalizedWord = word.Trim().ToLower();
+        string normalizedWord = word.Trim().ToLowerInvariant();
 
         if (wordDictionaries[category].Contains(normalizedWord))
         {
@@ -375,33 +291,12 @@ public class WordDatabase : MonoBehaviour
 
     public string GetRandomWord(Category category)
     {
-        if (DifficultySettings.IsMainCategory(category))
+        if (category != Category.Person && DifficultySettings.IsMainCategory(category))
         {
-            if (mainCategoryToSubCategories.ContainsKey(category))
-            {
-                List<Category> subCategories = mainCategoryToSubCategories[category];
-                List<Category> availableSubCategories = new List<Category>();
-
-                foreach (Category subCat in subCategories)
-                {
-                    if (wordDictionaries.ContainsKey(subCat) && wordDictionaries[subCat].Count > 0)
-                    {
-                        availableSubCategories.Add(subCat);
-                    }
-                }
-
-                if (availableSubCategories.Count == 0)
-                {
-                    Debug.LogWarning($"No available sub-categories with words for {category}");
-                    return null;
-                }
-
-                Category randomSubCategory = availableSubCategories[Random.Range(0, availableSubCategories.Count)];
-                HashSet<string> words = wordDictionaries[randomSubCategory];
-                string randomWord = words.ElementAt(Random.Range(0, words.Count));
-                Debug.Log($"<color=green>AI selected '{randomWord}' from {randomSubCategory} for {category}</color>");
-                return randomWord;
-            }
+            var availableSubCategories = DifficultySettings.GetSubCategories(category)
+                .Where(subCategory => wordDictionaries[subCategory].Count > 0).ToList();
+            if (availableSubCategories.Count > 0)
+                category = availableSubCategories[Random.Range(0, availableSubCategories.Count)];
         }
 
         if (!wordDictionaries.ContainsKey(category)) return null;

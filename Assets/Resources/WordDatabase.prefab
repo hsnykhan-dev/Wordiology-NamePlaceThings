@@ -47,11 +47,11 @@ MonoBehaviour:
   anyNameDatabase: {fileID: 4900000, guid: 174647ccac72b564483c6b7a48fc060f, type: 3}
   historicalFiguresDatabase: {fileID: 4900000, guid: 36a543efab043bf4bb4e153ced5d69fe, type: 3}
   politiciansDatabase: {fileID: 4900000, guid: 61ea627621d392b468b14ed61492b667, type: 3}
-  authorsDatabase: {fileID: 0}
+  authorsDatabase: {fileID: 4900000, guid: fcb19b3134f24de780d7af0497bbc537, type: 3}
   youtubersDatabase: {fileID: 0}
   athletesDatabase: {fileID: 4900000, guid: 3bf246cfa8825a441ae8148890d88a17, type: 3}
   influencersDatabase: {fileID: 0}
-  actorsActressesDatabase: {fileID: 0}
+  actorsActressesDatabase: {fileID: 4900000, guid: 88a804617dcd4a4a9d76b630a00f1ff8, type: 3}
   directorsDatabase: {fileID: 0}
   musiciansDatabase: {fileID: 0}
   citiesDatabase: {fileID: 4900000, guid: 28aee392698b2664d9b6f9c5994faba9, type: 3}
@@ -68,14 +68,14 @@ MonoBehaviour:
   spicesDatabase: {fileID: 4900000, guid: dffd4d5a51af78c43af786f11328f991, type: 3}
   stationeryDatabase: {fileID: 0}
   householdDatabase: {fileID: 4900000, guid: 9c9edccb0ad70124ba64b235092c7654, type: 3}
-  electronicsDatabase: {fileID: 0}
-  toolsDatabase: {fileID: 0}
+  electronicsDatabase: {fileID: 4900000, guid: fc50a5ae34ab491198d043a9707c1347, type: 3}
+  toolsDatabase: {fileID: 4900000, guid: 41de5c0a55b24141be7884c963fbe5f7, type: 3}
   furnitureDatabase: {fileID: 0}
   vehiclesDatabase: {fileID: 0}
   kitchenwareDatabase: {fileID: 0}
   entertainmentDatabase: {fileID: 4900000, guid: abf7f4bfc82642340b134478ba16ca08, type: 3}
   moviesDatabase: {fileID: 0}
-  tvShowsDatabase: {fileID: 0}
+  tvShowsDatabase: {fileID: 4900000, guid: 1413e728bd6c44b0abbb7275a8ad2f5d, type: 3}
   famousCharactersDatabase: {fileID: 0}
   mammalsDatabase: {fileID: 4900000, guid: f7c8ed1d2c2712a46b71a22760dbf38f, type: 3}
   birdsDatabase: {fileID: 4900000, guid: c9882a9731e960d4fbbfac1c6e110ca5, type: 3}

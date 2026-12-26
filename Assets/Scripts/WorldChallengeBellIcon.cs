@@ -81,6 +81,7 @@ public class WorldChallengeBellIcon : MonoBehaviour
         if (bellContainer != null)
         {
             bellContainer.SetActive(true);
+            WordiologyCanvas.Lift(bellContainer);
         }
     }
     

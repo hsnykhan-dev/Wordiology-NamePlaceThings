@@ -16,6 +16,9 @@ public class PlayFabFriendsManager : MonoBehaviour
     
     private const string FRIEND_REQUESTS_KEY = "FriendRequests";
     
+    private int nextFriendsListRequest;
+    private int publishedFriendsListRequest;
+
     private List<FriendData> friendsList = new List<FriendData>();
     private List<FriendRequest> incomingFriendRequests = new List<FriendRequest>();
     private List<FriendRequest> outgoingFriendRequests = new List<FriendRequest>();
@@ -692,108 +695,101 @@ public class PlayFabFriendsManager : MonoBehaviour
         return tcs.Task;
     }
     
-   public void LoadFriendsList()
-{
-    Debug.Log("<color=cyan>Loading friends list with online status...</color>");
-
-    var friendsRequest = new GetFriendsListRequest
+    public void LoadFriendsList()
     {
-        ProfileConstraints = new PlayerProfileViewConstraints
-        {
-            ShowDisplayName = true,
-            ShowAvatarUrl = true,
-            ShowStatistics = true
-        }
-    };
+        Debug.Log("<color=cyan>Loading friends list with online status...</color>");
 
-    PlayFabClientAPI.GetFriendsList(friendsRequest, async result =>
-    {
-        friendsList.Clear();
-        incomingFriendRequests.Clear();
-        
-        Debug.Log($"<color=yellow>Fetched {result.Friends.Count} friends, checking online status...</color>");
-        
-        foreach (var friend in result.Friends)
+        int request = ++nextFriendsListRequest;
+        var friendsRequest = new GetFriendsListRequest
         {
-            bool isPendingRequest = friend.Tags != null && friend.Tags.Contains("pending_request");
-            
-            var friendData = new FriendData
+            ProfileConstraints = new PlayerProfileViewConstraints
             {
-                playFabId = friend.FriendPlayFabId,
-                username = friend.Profile?.DisplayName ?? "Player",
-                isOnline = false
-            };
-            
-            if (friend.Profile?.Statistics != null)
+                ShowDisplayName = true,
+                ShowAvatarUrl = true,
+                ShowStatistics = true
+            }
+        };
+
+        PlayFabClientAPI.GetFriendsList(friendsRequest, async result =>
+        {
+            var refreshedFriends = new List<FriendData>();
+            var refreshedRequests = new List<FriendRequest>();
+            Debug.Log($"<color=yellow>Fetched {result.Friends.Count} friends, checking online status...</color>");
+
+            foreach (var friend in result.Friends)
             {
-                foreach (var stat in friend.Profile.Statistics)
+                bool isPendingRequest = friend.Tags != null && friend.Tags.Contains("pending_request");
+                var friendData = new FriendData
                 {
-                    if (stat.Name == "Level")
-                        friendData.level = stat.Value;
-                    else if (stat.Name == "RankTier")
+                    playFabId = friend.FriendPlayFabId,
+                    username = friend.Profile?.DisplayName ?? "Player"
+                };
+
+                if (friend.Profile?.Statistics != null)
+                {
+                    foreach (var stat in friend.Profile.Statistics)
                     {
-                        friendData.rankTier = stat.Value;
-                        friendData.rank = GetRankFromTier(stat.Value);
+                        if (stat.Name == "Level")
+                            friendData.level = stat.Value;
+                        else if (stat.Name == "RankTier")
+                        {
+                            friendData.rankTier = stat.Value;
+                            friendData.rank = GetRankFromTier(stat.Value);
+                        }
                     }
                 }
-            }
-            
-            if (isPendingRequest)
-            {
-                incomingFriendRequests.Add(new FriendRequest
+
+                if (isPendingRequest)
                 {
-                    senderId = friend.FriendPlayFabId,
-                    senderUsername = friendData.username,
-                    receiverId = PlayFabAuthManager.Instance.PlayFabId,
-                    status = FriendRequestStatus.Pending
-                });
+                    refreshedRequests.Add(new FriendRequest
+                    {
+                        senderId = friend.FriendPlayFabId,
+                        senderUsername = friendData.username,
+                        receiverId = PlayFabAuthManager.Instance.PlayFabId,
+                        status = FriendRequestStatus.Pending
+                    });
+                }
+                else
+                {
+                    refreshedFriends.Add(friendData);
+                }
             }
-            else
+
+            await FetchFriendsOnlineStatus(refreshedFriends);
+            if (request < publishedFriendsListRequest) return;
+
+            publishedFriendsListRequest = request;
+            friendsList.Clear();
+            friendsList.AddRange(refreshedFriends);
+            incomingFriendRequests.Clear();
+            incomingFriendRequests.AddRange(refreshedRequests);
+            OnFriendsListUpdated?.Invoke(friendsList);
+
+            if (PhotonFriendInviteManager.Instance != null)
             {
-                friendsList.Add(friendData);
+                var profiles = refreshedFriends.Select(friend => new UserPublicProfile
+                {
+                    userId = friend.playFabId,
+                    username = friend.username,
+                    displayId = friend.displayId,
+                    avatarName = friend.avatarName,
+                    level = friend.level,
+                    rank = friend.rank,
+                    rankTier = friend.rankTier,
+                    isOnline = friend.isOnline
+                }).ToList();
+                PhotonFriendInviteManager.Instance.SetFriendsList(profiles);
             }
-        }
-        
-        await FetchFriendsOnlineStatus();
-        
-        OnFriendsListUpdated?.Invoke(friendsList);
-        
-        if (PhotonFriendInviteManager.Instance != null)
-{
-    List<UserPublicProfile> profiles = friendsList.Select(f => new UserPublicProfile
-    {
-        userId = f.playFabId,
-        username = f.username,
-        displayId = f.displayId,
-        avatarName = f.avatarName,
-        level = f.level,
-        rank = f.rank,
-        rankTier = f.rankTier,
-        isOnline = f.isOnline
-    }).ToList();
-    
-    PhotonFriendInviteManager.Instance.SetFriendsList(profiles);
-}
-        Debug.Log($"<color=cyan>✓ Loaded {friendsList.Count} friends and {incomingFriendRequests.Count} requests</color>");
-    },
-    error =>
-    {
-        Debug.LogError($"Failed to load friends list: {error.ErrorMessage}");
-    });
-}
 
-
-    public async Task FetchFriendsOnlineStatus()
-    {
-        var tasks = new List<Task>();
-        
-        foreach (var friend in friendsList)
-        {
-            tasks.Add(FetchSingleFriendOnlineStatus(friend));
-        }
-        
-        await Task.WhenAll(tasks);
+            Debug.Log($"<color=cyan>✓ Loaded {friendsList.Count} friends and {incomingFriendRequests.Count} requests</color>");
+        },
+        error => Debug.LogError($"Failed to load friends list: {error.ErrorMessage}"));
     }
+
+    public Task FetchFriendsOnlineStatus() => FetchFriendsOnlineStatus(friendsList);
+
+    private Task FetchFriendsOnlineStatus(IEnumerable<FriendData> friends) =>
+        Task.WhenAll(friends.Select(FetchSingleFriendOnlineStatus));
 
     private Task FetchSingleFriendOnlineStatus(FriendData friend)
     {

@@ -70,6 +70,7 @@ public class PlayScreenManager : MonoBehaviour
     private VerticalLayoutGroup playLayout;
     private float playLayoutSpacing;
     private int currentEnergy = 100;
+    private WordiologyMatchSetup presentation;
 
     private void Start()
     {
@@ -77,6 +78,8 @@ public class PlayScreenManager : MonoBehaviour
         
         SetupButtons();
         CreateMatchFormatSelector();
+        presentation = new WordiologyMatchSetup(transform, OnBackClicked, SelectOpponent, SelectDifficulty,
+            SelectPlayerCount, SelectMatchFormat, OnStartClicked);
         SetDefaultSelections();
         SetActiveNavigationButton(-1);
         LoadUserData();
@@ -143,6 +146,7 @@ public class PlayScreenManager : MonoBehaviour
     {
         bool available = selectedPlayerCount == 2 && selectedOpponent != OpponentType.AI;
         if (!available) bestOfThree = false;
+        RefreshPresentation();
         if (formatSelector == null) return;
 
         formatSelector.gameObject.SetActive(available);
@@ -150,6 +154,9 @@ public class PlayScreenManager : MonoBehaviour
         singleRoundButton.image.color = bestOfThree ? MatchFormatUI.InactiveColor : MatchFormatUI.ActiveColor;
         bestOfThreeButton.image.color = bestOfThree ? MatchFormatUI.ActiveColor : MatchFormatUI.InactiveColor;
     }
+
+    private void RefreshPresentation() =>
+        presentation?.SetSelections(selectedOpponent, selectedDifficulty, selectedPlayerCount, bestOfThree);
 
     private async void LoadUserData()
     {
@@ -199,6 +206,7 @@ public class PlayScreenManager : MonoBehaviour
         if (easyOutline != null) easyOutline.SetActive(difficulty == GameDifficulty.Easy);
         if (mediumOutline != null) mediumOutline.SetActive(difficulty == GameDifficulty.Medium);
         if (hardOutline != null) hardOutline.SetActive(difficulty == GameDifficulty.Hard);
+        RefreshPresentation();
         
         Debug.Log($"Selected Difficulty: {difficulty}");
     }
@@ -245,11 +253,13 @@ public class PlayScreenManager : MonoBehaviour
         if (selectedOpponent != OpponentType.AI && !PhotonNetwork.IsConnectedAndReady)
         {
             if (startLabel != null) startLabel.text = "Online unavailable";
+            presentation?.ShowStatus("Online unavailable");
             return;
         }
 
         if (currentEnergy < energyCostPerGame)
         {
+            presentation?.ShowStatus("Low energy");
             Debug.LogWarning("Not enough energy to start game!");
             return;
         }
@@ -317,7 +327,7 @@ public class PlayScreenManager : MonoBehaviour
         
         Debug.Log($"<color=lime>✓ AI Match Setup: Difficulty={selectedDifficulty}, PlayerCount={selectedPlayerCount}</color>");
         
-        LoadScene(loadingSceneName);
+        LoadingScreenManager.LoadPractice(loadingSceneName);
     }
 
     private void OpenFriendList()

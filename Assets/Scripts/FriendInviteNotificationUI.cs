@@ -85,6 +85,7 @@ public class FriendInviteNotificationUI : MonoBehaviour
         currentInvite = invite;
         PopulateUI(invite);
         notificationPanel?.SetActive(true);
+        WordiologyCanvas.Lift(notificationPanel);
 
         Debug.Log($"<color=lime>✓ FriendInviteNotificationUI: Showing invite from '{invite.senderUsername}'</color>");
     }

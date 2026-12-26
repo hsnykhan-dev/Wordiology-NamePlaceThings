@@ -75,6 +75,7 @@ public class WorldChallengeNotificationUI : MonoBehaviour
         if (notificationPanel != null)
         {
             notificationPanel.SetActive(true);
+            WordiologyCanvas.Lift(notificationPanel);
         }
         
         Debug.Log($"<color=lime>🌍 Showing challenge from {challenge.challengerUsername}</color>");

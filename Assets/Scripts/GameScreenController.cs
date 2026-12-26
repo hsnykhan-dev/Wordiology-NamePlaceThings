@@ -79,6 +79,7 @@ public class GameScreenController : MonoBehaviour
         if (countdownContainer != null && countdownText != null)
         {
             countdownContainer.SetActive(true);
+            WordiologyCanvas.Lift(countdownContainer);
             
             yield return StartCoroutine(ShowCountdownNumber(3));
             yield return StartCoroutine(ShowCountdownNumber(2));
@@ -184,12 +185,6 @@ public class GameScreenController : MonoBehaviour
     private void CompleteInitialization()
     {
         isReady = true;
-        
-        RoundManager roundManager = GetComponent<RoundManager>();
-        if (roundManager != null)
-        {
-            roundManager.EnableGameInput();
-        }
     }
 
     public bool IsReady()

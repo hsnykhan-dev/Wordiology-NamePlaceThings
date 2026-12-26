@@ -347,17 +347,17 @@ public override void OnPlayerLeftRoom(Photon.Realtime.Player otherPlayer)
 
     public override void OnPlayerPropertiesUpdate(Player targetPlayer, Hashtable changedProps)
     {
-        if (!changedProps.ContainsKey(OnlineMatchSeries.ReadyKey) || !OnlineMatchSeries.CanAdvance() ||
-            !TryGetSyncedGameData(out _, out List<Category> categories)) return;
+        if (!changedProps.ContainsKey(OnlineMatchSeries.ReadyKey) || !OnlineMatchSeries.CanAdvance()) return;
 
         int round = OnlineMatchSeries.RoundNumber;
         string letters = OnlineMatchSeries.Letters;
-        char letter = AlphabetManager.SelectPlayableLetter(categories, letters);
+        var next = DifficultySettings.CreateRound(DifficultySettings.GetCurrentDifficulty(), letters);
         PhotonNetwork.CurrentRoom.SetCustomProperties(new Hashtable
         {
             { OnlineMatchSeries.RoundKey, round + 1 },
-            { OnlineMatchSeries.LettersKey, letters + letter },
-            { LETTER_KEY, letter.ToString() },
+            { OnlineMatchSeries.LettersKey, letters + next.Letter },
+            { LETTER_KEY, next.Letter.ToString() },
+            { CATEGORIES_KEY, string.Join(",", next.Categories) },
             { PhotonMatchManager.StopCallerKey, 0 },
             { MATCH_STATE_KEY, (int)MatchState.Loading }
         }, new Hashtable { { OnlineMatchSeries.RoundKey, round } });
@@ -741,8 +741,7 @@ private void Show4PlayerWaitingScreen()
         
         Debug.Log("<color=cyan>🎲 MASTER: Selecting alphabet and categories...</color>");
         
-        var selectedCategories = GenerateCategories(currentDifficulty);
-        char selectedLetter = AlphabetManager.SelectPlayableLetter(selectedCategories);
+        var (selectedCategories, selectedLetter) = DifficultySettings.CreateRound(ParseCategoryDifficulty(currentDifficulty));
         Debug.Log($"<color=cyan>  Selected Letter: {selectedLetter}</color>");
         
         Debug.Log($"<color=cyan>  Generated {selectedCategories.Count} categories: {string.Join(", ", selectedCategories)}</color>");
@@ -801,8 +800,7 @@ private IEnumerator GenerateAndSyncGameData(GameDifficulty difficulty)
     
     Debug.Log("<color=cyan>🎲 MASTER: Selecting alphabet and categories...</color>");
     
-    var selectedCategories = GenerateCategories(difficulty.ToString());
-    char selectedLetter = AlphabetManager.SelectPlayableLetter(selectedCategories);
+    var (selectedCategories, selectedLetter) = DifficultySettings.CreateRound(ParseCategoryDifficulty(difficulty.ToString()));
     Debug.Log($"<color=cyan>  Selected Letter: {selectedLetter}</color>");
     
     Debug.Log($"<color=cyan>  Generated {selectedCategories.Count} categories: {string.Join(", ", selectedCategories)}</color>");
@@ -1093,10 +1091,10 @@ private IEnumerator GenerateAndSyncGameData(GameDifficulty difficulty)
         return true;
     }
     
-    private List<Category> GenerateCategories(string difficulty)
+    private static Difficulty ParseCategoryDifficulty(string difficulty)
     {
         System.Enum.TryParse(difficulty, true, out Difficulty selected);
-        return DifficultySettings.GetRoundCategories(selected);
+        return selected;
     }
 
     private void OnDestroy()

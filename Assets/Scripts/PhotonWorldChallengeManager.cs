@@ -608,7 +608,8 @@ public class PhotonWorldChallengeManager : MonoBehaviourPunCallbacks
         
         if (mySentChallenge != null && mySentChallenge.challengeId == challengeId)
         {
-            mySentChallenge = null;
+            CancelChallenge(mySentChallenge);
+            World2PlayerSenderWindow.Instance?.HideWindow();
             Debug.Log($"<color=yellow>Challenge expired after {delay} seconds</color>");
             OnChallengeFailed?.Invoke("No one accepted the challenge");
         }

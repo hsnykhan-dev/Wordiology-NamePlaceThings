@@ -402,17 +402,19 @@ public void JoinMatchByRoomName(string roomName)
             return answers;
         }
         
-        foreach (var kvp in opponent.CustomProperties)
-        {
-            string key = kvp.Key.ToString();
-            if (key.StartsWith("answer_") && kvp.Value is string answer)
-            {
-                string category = key.Replace("answer_", "");
-                answers[category] = answer;
-            }
-        }
-        
+        answers = ReadCurrentRoundAnswers(opponent);
         Debug.Log($"<color=lime>✓ Retrieved {answers.Count} opponent answers from Photon</color>");
+        return answers;
+    }
+
+    private static Dictionary<string, string> ReadCurrentRoundAnswers(Player player)
+    {
+        var answers = new Dictionary<string, string>();
+        foreach (Category category in DifficultySettings.GetCurrentCategories())
+        {
+            if (player.CustomProperties.TryGetValue($"answer_{category}", out object value) && value is string answer)
+                answers[category.ToString()] = answer;
+        }
         return answers;
     }
     
@@ -571,26 +573,15 @@ public Dictionary<string, Dictionary<string, string>> GetAllPlayersAnswers(IRead
             continue;
         }
         
-        var playerAnswers = new Dictionary<string, string>();
-
         if (player.IsLocal)
         {
+            var playerAnswers = new Dictionary<string, string>();
             foreach (var answer in localAnswers) playerAnswers[answer.Key.ToString()] = answer.Value;
             allAnswers[playerId] = playerAnswers;
             continue;
         }
         
-        foreach (var kvp in player.CustomProperties)
-        {
-            string key = kvp.Key.ToString();
-            if (key.StartsWith("answer_") && kvp.Value is string answer)
-            {
-                string category = key.Replace("answer_", "");
-                playerAnswers[category] = answer;
-            }
-        }
-        
-        allAnswers[playerId] = playerAnswers;
+        allAnswers[playerId] = ReadCurrentRoundAnswers(player);
     }
     
     Debug.Log($"<color=lime>✓ Retrieved answers from {allAnswers.Count} players</color>");

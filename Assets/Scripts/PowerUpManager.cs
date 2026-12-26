@@ -118,31 +118,24 @@ public class PowerUpManager : MonoBehaviour
         string mode = PlayerPrefs.GetString("GameMode", "AI");
         if (type == PowerUpType.TimeFreeze && (mode == "Friend" || mode == "World")) return false;
 
-        if (GetInventoryCount(type) <= 0)
-        {
-            Debug.LogWarning($"<color=yellow>Cannot use {type}: No power-ups in inventory</color>");
-            return false;
-        }
-
-        if (!usageTracker.CanUse(type))
-        {
-            Debug.LogWarning($"<color=yellow>Cannot use {type}: Usage limit reached for this game</color>");
-            return false;
-        }
-
-        return true;
+        return usageTracker.CanUse(type) &&
+            (IsGuestPractice || (IsSignedIn && GetInventoryCount(type) > 0));
     }
+
+    private static bool IsSignedIn => PlayFabAuthManager.Instance != null && PlayFabAuthManager.Instance.IsAuthenticated;
+    private static bool IsGuestPractice => !IsSignedIn && PlayerPrefs.GetString("GameMode", "AI") == "AI";
 
     public async void UsePowerUp(PowerUpType type)
     {
-        if (!CanUsePowerUp(type))
+        var round = GameManager.Instance != null ? GameManager.Instance.roundManager : null;
+        if (round == null || !round.IsInputEnabled() || !CanUsePowerUp(type))
         {
             return;
         }
 
-        bool deducted = await DeductPowerUp(type);
+        bool canActivate = IsGuestPractice || await DeductPowerUp(type);
 
-        if (deducted)
+        if (canActivate)
         {
             usageTracker.MarkUsed(type);
 

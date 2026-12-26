@@ -44,6 +44,7 @@ public class NewGameUI : MonoBehaviour
     private Vector3 timerRestScale;
     private Color timerRestColor;
     private bool lastInputEnabled;
+    private WordiologyRound presentation;
     
     private void Awake()
     {
@@ -147,6 +148,14 @@ public class NewGameUI : MonoBehaviour
         }
         
         playerAnswers.Clear();
+        if (presentation == null && categoryGrid != null && gameScreenObject != null && doneButton != null)
+        {
+            if (dynamicInput != null) dynamicInput.OnAnswerSubmitted -= HandleInputSubmit;
+            presentation = WordiologyRound.Create(gameScreenObject.transform, roundManager, categoryGrid, doneButton, activeCategories);
+            dynamicInput = presentation.Entry;
+            dynamicInput.OnAnswerSubmitted += HandleInputSubmit;
+        }
+        dynamicInput?.Clear();
         roundEnded = false;
         UpdateDoneButton();
         
@@ -277,13 +286,8 @@ public class NewGameUI : MonoBehaviour
     {
         if (dynamicInput == null || roundEnded || roundManager == null || !roundManager.IsInputEnabled()) return;
         
-        string categoryName = selectedCard.Category.ToString().Replace("_", " ").Replace("NameOfPerson", "Person Name");
-        dynamicInput.SetCategory(selectedCard.Category, categoryName);
-        
-        if (selectedCard.HasAnswer)
-        {
-            dynamicInput.LoadExistingAnswer(selectedCard.SubmittedAnswer);
-        }
+        string categoryName = DifficultySettings.GetCategoryDisplayName(selectedCard.Category);
+        dynamicInput.Open(categoryName, selectedCard.SubmittedAnswer);
     }
     
     private void HandleInputSubmit(string answer)

@@ -18,6 +18,7 @@ public class RoundManager : MonoBehaviour
     public float roundDuration = 60f;
 
     [Header("Countdown Settings")]
+    [SerializeField] private GameScreenController screenController;
     public float countdownDuration = 3f;
     public GameObject countdownOverlay;
     public TextMeshProUGUI countdownText;
@@ -76,9 +77,9 @@ public class RoundManager : MonoBehaviour
 
     private IEnumerator WaitForCountdownComplete()
     {
-        GameScreenController controller = GetComponent<GameScreenController>();
+        GameScreenController controller = screenController != null ? screenController : GetComponent<GameScreenController>();
 
-        if (controller != null)
+        if (controller != null && controller.isActiveAndEnabled)
         {
             while (!controller.IsCountdownComplete())
             {

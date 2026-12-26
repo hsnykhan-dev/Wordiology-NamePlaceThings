@@ -42,7 +42,15 @@ public enum Category
     
     HouseholdItems,
     Electronics,
-    Tools
+    Tools,
+
+    CommonName,
+    Authors,
+    HistoricalFigures,
+    Actors,
+    Reptiles,
+    WatchesBrand,
+    ElectronicsBrand
 }
 
 [Serializable]

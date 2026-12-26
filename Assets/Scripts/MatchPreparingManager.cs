@@ -100,8 +100,7 @@ public class MatchPreparingManager : MonoBehaviourPunCallbacks
     {
         string difficulty = PlayerPrefs.GetString("Difficulty", "Easy");
         
-        var selectedCategories = GenerateCategories(difficulty);
-        char selectedLetter = AlphabetManager.SelectPlayableLetter(selectedCategories);
+        var (selectedCategories, selectedLetter) = DifficultySettings.CreateRound(ParseCategoryDifficulty(difficulty));
         
         string categoriesStr = string.Join(",", selectedCategories.Select(c => c.ToString()));
         
@@ -174,10 +173,10 @@ public class MatchPreparingManager : MonoBehaviourPunCallbacks
         }
     }
     
-    private List<Category> GenerateCategories(string difficulty)
+    private static Difficulty ParseCategoryDifficulty(string difficulty)
     {
         System.Enum.TryParse(difficulty, true, out Difficulty selected);
-        return DifficultySettings.GetRoundCategories(selected);
+        return selected;
     }
 
 }

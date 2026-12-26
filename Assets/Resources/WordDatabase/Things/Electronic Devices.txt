@@ -1,0 +1,66 @@
+Alarm Clock
+Amplifier
+Action Camera
+Audio Interface
+Baby Monitor
+Barcode Scanner
+Bluetooth Speaker
+Blu-ray Player
+Calculator
+Camcorder
+Camera
+Computer
+Digital Clock
+Digital Thermometer
+Drone
+DVD Player
+E-reader
+Electric Guitar
+Electronic Drum Kit
+Fitness Tracker
+Flash Drive
+Flatbed Scanner
+Game Console
+Game Controller
+GPS Receiver
+Graphics Tablet
+Headphones
+Hearing Aid
+Home Theater Receiver
+Intercom
+Interactive Whiteboard
+Inkjet Printer
+Joystick
+Keyboard
+Karaoke Machine
+Laptop
+Laser Printer
+LED Display
+Microphone
+Modem
+Monitor
+Notebook Computer
+Oscilloscope
+Overhead Projector
+Pager
+Portable Radio
+Projector
+Power Bank
+Radio
+Remote Control
+Router
+Satellite Receiver
+Smartphone
+Smartwatch
+Speaker
+Tablet
+Television
+Thermostat
+Trackpad
+USB Hub
+USB Flash Drive
+Video Camera
+Video Doorbell
+Walkie-talkie
+Webcam
+Wireless Mouse

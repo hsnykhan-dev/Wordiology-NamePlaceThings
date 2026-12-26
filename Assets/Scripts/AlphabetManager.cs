@@ -1,5 +1,4 @@
 using UnityEngine;
-using System.Collections.Generic;
 
 public class AlphabetManager : MonoBehaviour
 {
@@ -9,7 +8,7 @@ public class AlphabetManager : MonoBehaviour
     private char selectedLetter;
     private static char staticSelectedLetter = 'A';
 
-    private const string ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    internal const string Letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
     private void Awake()
     {
@@ -29,40 +28,6 @@ public class AlphabetManager : MonoBehaviour
         {
             instance = null;
         }
-    }
-
-    public static char SelectRandomLetter()
-    {
-        int randomIndex = Random.Range(0, ALPHABET.Length);
-        staticSelectedLetter = ALPHABET[randomIndex];
-        Debug.Log($"<color=yellow>Random letter selected: {staticSelectedLetter}</color>");
-        return staticSelectedLetter;
-    }
-
-    public static char SelectPlayableLetter(IReadOnlyList<Category> categories, string excluded = "")
-    {
-        var letters = new List<char>();
-        WordDatabase words = WordDatabase.Instance;
-        foreach (char letter in ALPHABET)
-        {
-            if (excluded.IndexOf(letter) >= 0) continue;
-            bool playable = true;
-            foreach (Category category in categories)
-            {
-                if (words == null || words.HasWordStartingWith(category, letter)) continue;
-                playable = false;
-                break;
-            }
-            if (playable) letters.Add(letter);
-        }
-
-        if (letters.Count == 0)
-        {
-            foreach (char letter in ALPHABET)
-                if (excluded.IndexOf(letter) < 0) letters.Add(letter);
-        }
-        staticSelectedLetter = letters[Random.Range(0, letters.Count)];
-        return staticSelectedLetter;
     }
 
     public static void SetSelectedLetter(char letter)

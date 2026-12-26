@@ -93,6 +93,7 @@ public class World2PlayerReceiverWindow : MonoBehaviour
         if (windowPanel != null)
         {
             windowPanel.SetActive(true);
+            WordiologyCanvas.Lift(windowPanel);
         }
         
         Debug.Log($"<color=lime>✓ WORLD ACCEPTOR: Match ready window shown for challenge {challenge.challengeId}</color>");
